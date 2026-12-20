@@ -1,0 +1,7155 @@
+{
+  "instrument": "drums",
+  "source": "drum_analysis.json",
+  "tempo_bpm": 144.23,
+  "beats_per_bar": 4,
+  "beat_count": 684,
+  "grouped_hit_count": 1107,
+  "rhythm_statistics": {
+    "active_beats": 632,
+    "beat_hit_ratio": 0.924,
+    "kick_beats": 243,
+    "snare_beats": 303,
+    "hat_beats": 595
+  },
+  "bars": [
+    {
+      "bar": 1,
+      "start": 13.653,
+      "end": 14.901,
+      "events": 2,
+      "kick_count": 1,
+      "snare_count": 0,
+      "hat_count": 1,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . . H"
+    },
+    {
+      "bar": 2,
+      "start": 15.328,
+      "end": 16.576,
+      "events": 1,
+      "kick_count": 1,
+      "snare_count": 0,
+      "hat_count": 0,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        }
+      ],
+      "pattern": "K . . ."
+    },
+    {
+      "bar": 3,
+      "start": 16.992,
+      "end": 18.24,
+      "events": 1,
+      "kick_count": 1,
+      "snare_count": 0,
+      "hat_count": 0,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        }
+      ],
+      "pattern": "K . . ."
+    },
+    {
+      "bar": 4,
+      "start": 18.656,
+      "end": 19.904,
+      "events": 2,
+      "kick_count": 1,
+      "snare_count": 0,
+      "hat_count": 1,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . . H"
+    },
+    {
+      "bar": 5,
+      "start": 20.32,
+      "end": 21.568,
+      "events": 2,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        }
+      ],
+      "pattern": "X . S ."
+    },
+    {
+      "bar": 6,
+      "start": 21.995,
+      "end": 23.243,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S H"
+    },
+    {
+      "bar": 7,
+      "start": 23.659,
+      "end": 24.907,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 8,
+      "start": 25.323,
+      "end": 26.571,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S H"
+    },
+    {
+      "bar": 9,
+      "start": 26.987,
+      "end": 28.235,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 10,
+      "start": 28.661,
+      "end": 29.909,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S H"
+    },
+    {
+      "bar": 11,
+      "start": 30.325,
+      "end": 31.573,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 12,
+      "start": 31.989,
+      "end": 33.237,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S K"
+    },
+    {
+      "bar": 13,
+      "start": 33.664,
+      "end": 34.901,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 14,
+      "start": 35.328,
+      "end": 36.565,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S H"
+    },
+    {
+      "bar": 15,
+      "start": 36.992,
+      "end": 38.24,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 16,
+      "start": 38.656,
+      "end": 39.904,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S H"
+    },
+    {
+      "bar": 17,
+      "start": 40.331,
+      "end": 41.568,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 18,
+      "start": 41.995,
+      "end": 43.232,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S H"
+    },
+    {
+      "bar": 19,
+      "start": 43.659,
+      "end": 44.896,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 20,
+      "start": 45.323,
+      "end": 46.571,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 21,
+      "start": 46.987,
+      "end": 48.235,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 22,
+      "start": 48.661,
+      "end": 49.909,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 23,
+      "start": 50.325,
+      "end": 51.563,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 24,
+      "start": 51.989,
+      "end": 53.237,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 25,
+      "start": 53.653,
+      "end": 54.901,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 26,
+      "start": 55.317,
+      "end": 56.576,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 27,
+      "start": 56.992,
+      "end": 58.24,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 28,
+      "start": 58.656,
+      "end": 59.904,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 29,
+      "start": 60.32,
+      "end": 61.568,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 30,
+      "start": 61.984,
+      "end": 63.232,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "B H S H"
+    },
+    {
+      "bar": 31,
+      "start": 63.659,
+      "end": 64.896,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 32,
+      "start": 65.323,
+      "end": 66.571,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 33,
+      "start": 66.997,
+      "end": 68.235,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 34,
+      "start": 68.661,
+      "end": 69.899,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S H"
+    },
+    {
+      "bar": 35,
+      "start": 70.325,
+      "end": 71.573,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 36,
+      "start": 71.989,
+      "end": 73.237,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 37,
+      "start": 73.653,
+      "end": 74.901,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 38,
+      "start": 75.328,
+      "end": 76.565,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 39,
+      "start": 76.992,
+      "end": 78.24,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 40,
+      "start": 78.656,
+      "end": 79.904,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 41,
+      "start": 80.331,
+      "end": 81.568,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 42,
+      "start": 81.995,
+      "end": 83.232,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "B H S H"
+    },
+    {
+      "bar": 43,
+      "start": 83.659,
+      "end": 84.907,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 44,
+      "start": 85.323,
+      "end": 86.571,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 45,
+      "start": 86.997,
+      "end": 88.235,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 46,
+      "start": 88.661,
+      "end": 89.899,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 47,
+      "start": 90.325,
+      "end": 91.573,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 48,
+      "start": 91.989,
+      "end": 93.237,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 49,
+      "start": 93.664,
+      "end": 94.901,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 50,
+      "start": 95.328,
+      "end": 96.565,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 51,
+      "start": 96.992,
+      "end": 98.24,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 52,
+      "start": 98.656,
+      "end": 99.904,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 53,
+      "start": 100.331,
+      "end": 101.568,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S S"
+    },
+    {
+      "bar": 54,
+      "start": 101.995,
+      "end": 103.232,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 55,
+      "start": 103.659,
+      "end": 104.907,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 56,
+      "start": 105.323,
+      "end": 106.571,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 57,
+      "start": 106.987,
+      "end": 108.235,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 58,
+      "start": 108.661,
+      "end": 109.899,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 59,
+      "start": 110.325,
+      "end": 111.563,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 60,
+      "start": 111.989,
+      "end": 113.237,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 61,
+      "start": 113.653,
+      "end": 114.901,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S S"
+    },
+    {
+      "bar": 62,
+      "start": 115.328,
+      "end": 116.565,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 3,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "B H S S"
+    },
+    {
+      "bar": 63,
+      "start": 116.992,
+      "end": 118.24,
+      "events": 2,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        }
+      ],
+      "pattern": "X . S ."
+    },
+    {
+      "bar": 64,
+      "start": 118.667,
+      "end": 119.904,
+      "events": 2,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 1,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        }
+      ],
+      "pattern": "K . S ."
+    },
+    {
+      "bar": 65,
+      "start": 120.32,
+      "end": 121.568,
+      "events": 2,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        }
+      ],
+      "pattern": "X . S ."
+    },
+    {
+      "bar": 66,
+      "start": 121.995,
+      "end": 123.232,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S H"
+    },
+    {
+      "bar": 67,
+      "start": 123.659,
+      "end": 124.896,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 68,
+      "start": 125.323,
+      "end": 126.571,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 69,
+      "start": 126.987,
+      "end": 128.235,
+      "events": 4,
+      "kick_count": 3,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X K H X"
+    },
+    {
+      "bar": 70,
+      "start": 128.64,
+      "end": 129.909,
+      "events": 2,
+      "kick_count": 0,
+      "snare_count": 2,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S . . S"
+    },
+    {
+      "bar": 71,
+      "start": 130.315,
+      "end": 131.563,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 72,
+      "start": 131.957,
+      "end": 133.237,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S K"
+    },
+    {
+      "bar": 73,
+      "start": 133.643,
+      "end": 134.901,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 3,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S . S X"
+    },
+    {
+      "bar": 74,
+      "start": 135.296,
+      "end": 136.565,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S K"
+    },
+    {
+      "bar": 75,
+      "start": 136.971,
+      "end": 138.229,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 76,
+      "start": 138.624,
+      "end": 139.904,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S K"
+    },
+    {
+      "bar": 77,
+      "start": 140.309,
+      "end": 141.568,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 78,
+      "start": 141.963,
+      "end": 143.232,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S K"
+    },
+    {
+      "bar": 79,
+      "start": 143.637,
+      "end": 144.896,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S X"
+    },
+    {
+      "bar": 80,
+      "start": 145.291,
+      "end": 146.571,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S K"
+    },
+    {
+      "bar": 81,
+      "start": 146.976,
+      "end": 148.235,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 82,
+      "start": 148.651,
+      "end": 149.899,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 83,
+      "start": 150.304,
+      "end": 151.563,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 84,
+      "start": 151.979,
+      "end": 153.237,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 85,
+      "start": 153.643,
+      "end": 154.891,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 86,
+      "start": 155.307,
+      "end": 156.565,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S X"
+    },
+    {
+      "bar": 87,
+      "start": 156.981,
+      "end": 158.229,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 88,
+      "start": 158.635,
+      "end": 159.904,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 89,
+      "start": 160.309,
+      "end": 161.557,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 90,
+      "start": 161.973,
+      "end": 163.232,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S X"
+    },
+    {
+      "bar": 91,
+      "start": 163.648,
+      "end": 164.896,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 92,
+      "start": 165.312,
+      "end": 166.571,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 93,
+      "start": 166.987,
+      "end": 168.235,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S K"
+    },
+    {
+      "bar": 94,
+      "start": 168.661,
+      "end": 169.909,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 95,
+      "start": 170.325,
+      "end": 171.573,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S K"
+    },
+    {
+      "bar": 96,
+      "start": 171.989,
+      "end": 173.237,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 97,
+      "start": 173.664,
+      "end": 174.912,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "S H S K"
+    },
+    {
+      "bar": 98,
+      "start": 175.328,
+      "end": 176.565,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 99,
+      "start": 176.992,
+      "end": 178.24,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 100,
+      "start": 178.656,
+      "end": 179.904,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 101,
+      "start": 180.32,
+      "end": 181.568,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 102,
+      "start": 181.984,
+      "end": 183.243,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 103,
+      "start": 183.659,
+      "end": 184.885,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 104,
+      "start": 185.333,
+      "end": 186.571,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 105,
+      "start": 186.997,
+      "end": 188.224,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 106,
+      "start": 188.64,
+      "end": 189.899,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 107,
+      "start": 190.325,
+      "end": 191.552,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 108,
+      "start": 191.989,
+      "end": 193.237,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 109,
+      "start": 193.653,
+      "end": 194.891,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 110,
+      "start": 195.317,
+      "end": 196.565,
+      "events": 4,
+      "kick_count": 0,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "H H S H"
+    },
+    {
+      "bar": 111,
+      "start": 196.992,
+      "end": 198.219,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 112,
+      "start": 198.656,
+      "end": 199.904,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S H"
+    },
+    {
+      "bar": 113,
+      "start": 200.32,
+      "end": 201.568,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 114,
+      "start": 201.984,
+      "end": 203.243,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 115,
+      "start": 203.659,
+      "end": 204.907,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 116,
+      "start": 205.323,
+      "end": 206.571,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 117,
+      "start": 206.987,
+      "end": 208.235,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 118,
+      "start": 208.651,
+      "end": 209.909,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 119,
+      "start": 210.325,
+      "end": 211.563,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 120,
+      "start": 211.989,
+      "end": 213.237,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 121,
+      "start": 213.653,
+      "end": 214.901,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 122,
+      "start": 215.317,
+      "end": 216.576,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 123,
+      "start": 216.992,
+      "end": 218.24,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 124,
+      "start": 218.656,
+      "end": 219.904,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 125,
+      "start": 220.32,
+      "end": 221.568,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 126,
+      "start": 221.984,
+      "end": 223.243,
+      "events": 4,
+      "kick_count": 3,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X K S K"
+    },
+    {
+      "bar": 127,
+      "start": 223.669,
+      "end": 224.907,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 128,
+      "start": 225.323,
+      "end": 226.581,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 129,
+      "start": 226.987,
+      "end": 228.235,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 130,
+      "start": 228.651,
+      "end": 229.909,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 131,
+      "start": 230.325,
+      "end": 231.573,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 132,
+      "start": 231.989,
+      "end": 233.237,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 133,
+      "start": 233.632,
+      "end": 234.912,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 134,
+      "start": 235.317,
+      "end": 236.587,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S K"
+    },
+    {
+      "bar": 135,
+      "start": 237.003,
+      "end": 238.251,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S H"
+    },
+    {
+      "bar": 136,
+      "start": 238.667,
+      "end": 239.915,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S X"
+    },
+    {
+      "bar": 137,
+      "start": 240.331,
+      "end": 241.579,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S K"
+    },
+    {
+      "bar": 138,
+      "start": 241.995,
+      "end": 243.253,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 139,
+      "start": 243.669,
+      "end": 244.907,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 140,
+      "start": 245.323,
+      "end": 246.581,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "H H S X"
+    },
+    {
+      "bar": 141,
+      "start": 246.997,
+      "end": 248.245,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S H"
+    },
+    {
+      "bar": 142,
+      "start": 248.672,
+      "end": 249.909,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S X"
+    },
+    {
+      "bar": 143,
+      "start": 250.325,
+      "end": 251.573,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 144,
+      "start": 252.0,
+      "end": 253.248,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 145,
+      "start": 253.664,
+      "end": 254.901,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 146,
+      "start": 255.328,
+      "end": 256.576,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 147,
+      "start": 257.003,
+      "end": 258.251,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 148,
+      "start": 258.667,
+      "end": 259.904,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 149,
+      "start": 260.331,
+      "end": 261.579,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S K"
+    },
+    {
+      "bar": 150,
+      "start": 261.995,
+      "end": 263.253,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 151,
+      "start": 263.669,
+      "end": 264.917,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 152,
+      "start": 265.333,
+      "end": 266.581,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 153,
+      "start": 266.997,
+      "end": 268.245,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 154,
+      "start": 268.672,
+      "end": 269.92,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 155,
+      "start": 270.325,
+      "end": 271.552,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 156,
+      "start": 271.968,
+      "end": 273.237,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "H H S K"
+    },
+    {
+      "bar": 157,
+      "start": 273.664,
+      "end": 274.923,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 158,
+      "start": 275.339,
+      "end": 276.587,
+      "events": 3,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "H . S K"
+    },
+    {
+      "bar": 159,
+      "start": 277.003,
+      "end": 278.24,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 160,
+      "start": 278.656,
+      "end": 279.915,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S K"
+    },
+    {
+      "bar": 161,
+      "start": 280.331,
+      "end": 281.579,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 3,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S X"
+    },
+    {
+      "bar": 162,
+      "start": 281.995,
+      "end": 283.253,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "H H S X"
+    },
+    {
+      "bar": 163,
+      "start": 283.659,
+      "end": 284.896,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 164,
+      "start": 285.301,
+      "end": 286.56,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 1,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S K"
+    },
+    {
+      "bar": 165,
+      "start": 286.997,
+      "end": 288.224,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S K"
+    },
+    {
+      "bar": 166,
+      "start": 288.651,
+      "end": 289.899,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 2,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": false,
+          "hit": true
+        }
+      ],
+      "pattern": "K . S K"
+    },
+    {
+      "bar": 167,
+      "start": 290.325,
+      "end": 291.563,
+      "events": 3,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 3,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": false,
+          "hit": false
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X . S K"
+    },
+    {
+      "bar": 168,
+      "start": 291.979,
+      "end": 293.237,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "K H S K"
+    },
+    {
+      "bar": 169,
+      "start": 293.664,
+      "end": 294.891,
+      "events": 4,
+      "kick_count": 2,
+      "snare_count": 2,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": true,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "X H S K"
+    },
+    {
+      "bar": 170,
+      "start": 295.317,
+      "end": 296.565,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "H H S K"
+    },
+    {
+      "bar": 171,
+      "start": 296.992,
+      "end": 298.251,
+      "events": 4,
+      "kick_count": 1,
+      "snare_count": 1,
+      "hat_count": 4,
+      "beat_pattern": [
+        {
+          "beat": 1,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 2,
+          "kick": false,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 3,
+          "kick": false,
+          "snare": true,
+          "hat": true,
+          "hit": true
+        },
+        {
+          "beat": 4,
+          "kick": true,
+          "snare": false,
+          "hat": true,
+          "hit": true
+        }
+      ],
+      "pattern": "H H S K"
+    }
+  ],
+  "repeating_patterns": [
+    {
+      "pattern": "X H S K",
+      "bars": 34
+    },
+    {
+      "pattern": "X H S H",
+      "bars": 29
+    },
+    {
+      "pattern": "K H S H",
+      "bars": 19
+    },
+    {
+      "pattern": "X . S H",
+      "bars": 12
+    },
+    {
+      "pattern": "X H S X",
+      "bars": 12
+    },
+    {
+      "pattern": "K H S K",
+      "bars": 11
+    },
+    {
+      "pattern": "K . S H",
+      "bars": 8
+    },
+    {
+      "pattern": "S H S K",
+      "bars": 8
+    },
+    {
+      "pattern": "X . S K",
+      "bars": 5
+    },
+    {
+      "pattern": "K . S K",
+      "bars": 4
+    },
+    {
+      "pattern": "X . S .",
+      "bars": 3
+    },
+    {
+      "pattern": "K H S X",
+      "bars": 3
+    },
+    {
+      "pattern": "H H S K",
+      "bars": 3
+    },
+    {
+      "pattern": "K . . H",
+      "bars": 2
+    },
+    {
+      "pattern": "K . . .",
+      "bars": 2
+    },
+    {
+      "pattern": "B H S H",
+      "bars": 2
+    },
+    {
+      "pattern": "X H S S",
+      "bars": 2
+    },
+    {
+      "pattern": "H H S X",
+      "bars": 2
+    },
+    {
+      "pattern": "B H S S",
+      "bars": 1
+    },
+    {
+      "pattern": "K . S .",
+      "bars": 1
+    },
+    {
+      "pattern": "X K H X",
+      "bars": 1
+    },
+    {
+      "pattern": "S . . S",
+      "bars": 1
+    },
+    {
+      "pattern": "S . S X",
+      "bars": 1
+    },
+    {
+      "pattern": "S H S X",
+      "bars": 1
+    },
+    {
+      "pattern": "H H S H",
+      "bars": 1
+    },
+    {
+      "pattern": "X K S K",
+      "bars": 1
+    },
+    {
+      "pattern": "K . S X",
+      "bars": 1
+    },
+    {
+      "pattern": "H . S K",
+      "bars": 1
+    }
+  ],
+  "rhythmic_regions": [
+    {
+      "start": 13.653,
+      "end": 14.901,
+      "bars": [
+        1
+      ]
+    },
+    {
+      "start": 18.656,
+      "end": 298.251,
+      "bars": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171
+      ]
+    }
+  ],
+  "warning": "Drum rhythm is estimated from frequency-band events aligned to the detected beat grid. It should be presented as rhythmic evidence, not as perfect drum transcription."
+}

@@ -1,0 +1,254 @@
+{
+  "source": {
+    "guitar": "guitar_harmony_timeline.json",
+    "bass": "bass_analysis.json"
+  },
+  "summary": {
+    "guitar_sections": 13,
+    "validated_sections": 13,
+    "strong_sections": 6,
+    "supporting_sections": 2,
+    "guitar_only_sections": 5
+  },
+  "candidate_progression": [
+    "A",
+    "F#m",
+    "A",
+    "F#m",
+    "A",
+    "E",
+    "D",
+    "A"
+  ],
+  "sections": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "guitar_chord": "A",
+      "guitar_root": "A",
+      "guitar_similarity": 0.759,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [
+        "A"
+      ],
+      "bass_overlap_seconds": 9.64,
+      "matching_bass_overlap_seconds": 9.64,
+      "evidence": "strong",
+      "evidence_score": 0.931
+    },
+    {
+      "start": 12.0,
+      "end": 21.0,
+      "guitar_chord": "A",
+      "guitar_root": "A",
+      "guitar_similarity": 0.788,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [
+        "A",
+        "A"
+      ],
+      "bass_overlap_seconds": 2.81,
+      "matching_bass_overlap_seconds": 2.81,
+      "evidence": "strong",
+      "evidence_score": 0.775
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "guitar_chord": "F#m",
+      "guitar_root": "F#",
+      "guitar_similarity": 0.767,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [],
+      "bass_overlap_seconds": 2.43,
+      "matching_bass_overlap_seconds": 0,
+      "evidence": "guitar_only",
+      "evidence_score": 0.692
+    },
+    {
+      "start": 62.0,
+      "end": 88.0,
+      "guitar_chord": "A",
+      "guitar_root": "A",
+      "guitar_similarity": 0.766,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "bass_overlap_seconds": 19.36,
+      "matching_bass_overlap_seconds": 19.36,
+      "evidence": "strong",
+      "evidence_score": 0.878
+    },
+    {
+      "start": 170.0,
+      "end": 184.0,
+      "guitar_chord": "A",
+      "guitar_root": "A",
+      "guitar_similarity": 0.76,
+      "bass_notes": [
+        "A",
+        "F#"
+      ],
+      "bass_root_agreements": [
+        "A"
+      ],
+      "bass_overlap_seconds": 0.93,
+      "matching_bass_overlap_seconds": 0.05,
+      "evidence": "supporting",
+      "evidence_score": 0.691
+    },
+    {
+      "start": 186.0,
+      "end": 200.0,
+      "guitar_chord": "F#m",
+      "guitar_root": "F#",
+      "guitar_similarity": 0.692,
+      "bass_notes": [],
+      "bass_root_agreements": [],
+      "bass_overlap_seconds": 0.0,
+      "matching_bass_overlap_seconds": 0,
+      "evidence": "guitar_only",
+      "evidence_score": 0.673
+    },
+    {
+      "start": 220.0,
+      "end": 226.0,
+      "guitar_chord": "F#m",
+      "guitar_root": "F#",
+      "guitar_similarity": 0.68,
+      "bass_notes": [],
+      "bass_root_agreements": [],
+      "bass_overlap_seconds": 0.0,
+      "matching_bass_overlap_seconds": 0,
+      "evidence": "guitar_only",
+      "evidence_score": 0.67
+    },
+    {
+      "start": 232.0,
+      "end": 250.0,
+      "guitar_chord": "A",
+      "guitar_root": "A",
+      "guitar_similarity": 0.752,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "bass_overlap_seconds": 12.12,
+      "matching_bass_overlap_seconds": 12.12,
+      "evidence": "strong",
+      "evidence_score": 0.856
+    },
+    {
+      "start": 252.0,
+      "end": 256.0,
+      "guitar_chord": "A",
+      "guitar_root": "A",
+      "guitar_similarity": 0.658,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [
+        "A"
+      ],
+      "bass_overlap_seconds": 0.53,
+      "matching_bass_overlap_seconds": 0.53,
+      "evidence": "supporting",
+      "evidence_score": 0.698
+    },
+    {
+      "start": 272.0,
+      "end": 277.0,
+      "guitar_chord": "A",
+      "guitar_root": "A",
+      "guitar_similarity": 0.745,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [
+        "A",
+        "A"
+      ],
+      "bass_overlap_seconds": 3.89,
+      "matching_bass_overlap_seconds": 3.89,
+      "evidence": "strong",
+      "evidence_score": 0.881
+    },
+    {
+      "start": 277.0,
+      "end": 279.0,
+      "guitar_chord": "E",
+      "guitar_root": "E",
+      "guitar_similarity": 0.748,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [],
+      "bass_overlap_seconds": 1.88,
+      "matching_bass_overlap_seconds": 0,
+      "evidence": "guitar_only",
+      "evidence_score": 0.687
+    },
+    {
+      "start": 279.0,
+      "end": 285.0,
+      "guitar_chord": "D",
+      "guitar_root": "D",
+      "guitar_similarity": 0.738,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [],
+      "bass_overlap_seconds": 5.8,
+      "matching_bass_overlap_seconds": 0,
+      "evidence": "guitar_only",
+      "evidence_score": 0.684
+    },
+    {
+      "start": 285.0,
+      "end": 300.0,
+      "guitar_chord": "A",
+      "guitar_root": "A",
+      "guitar_similarity": 0.759,
+      "bass_notes": [
+        "A"
+      ],
+      "bass_root_agreements": [
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "bass_overlap_seconds": 8.53,
+      "matching_bass_overlap_seconds": 8.53,
+      "evidence": "strong",
+      "evidence_score": 0.832
+    }
+  ],
+  "interpretation": {
+    "strong": "Guitar harmony is supported by bass root evidence in the same time region.",
+    "supporting": "Bass evidence overlaps the guitar harmony but provides limited root support.",
+    "guitar_only": "Guitar harmony is present, but the bass stem does not independently confirm the chord root in this region."
+  },
+  "warning": "Cross-instrument evidence strengthens harmony estimates but does not establish ground truth. Bass notes may include passing tones, inversions, or melodic movement."
+}

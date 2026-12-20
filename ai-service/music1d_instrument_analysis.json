@@ -1,0 +1,511 @@
+{
+  "app": {
+    "name": "Music1D",
+    "module": "Instrument Analysis",
+    "version": "1.0"
+  },
+  "song": {
+    "file": "test-song.mp3",
+    "duration_seconds": 308.5809791666667,
+    "duration": "05:08",
+    "sample_rate": 48000
+  },
+  "tempo": {
+    "bpm": 144.23076923076923,
+    "description": "Fast",
+    "source": "Drum Stem",
+    "beat_count": 685,
+    "confidence": 1.0,
+    "confidence_label": "High"
+  },
+  "key": {
+    "root": "A",
+    "mode": "Major",
+    "name": "A Major",
+    "source": "Separated Stems",
+    "confidence": 0.3874941317241376,
+    "confidence_label": "Low"
+  },
+  "instruments": {
+    "vocals": {
+      "instrument": "vocals",
+      "detected": true,
+      "classification": "detected",
+      "confidence": "high",
+      "evidence_score": 1.0,
+      "activity_percent": 79.3,
+      "duration_seconds": 308.581,
+      "reason": "strong sustained vocal-stem activity; strong pitched/voiced content; meaningful mixture dominance; vocal-like spectral range",
+      "melody": {
+        "available": true,
+        "confidence": "low",
+        "median_note": "D4",
+        "pitch_range": {
+          "min_note": "A3",
+          "max_note": "E5"
+        },
+        "refined_note_events": 186,
+        "ascending_movements": 73,
+        "descending_movements": 73,
+        "same_note_movements": 39,
+        "large_jump_count": 1,
+        "voiced_ratio_percent": 24.1,
+        "pitch_confidence_percent": 82.7,
+        "unique_notes": [
+          "A3",
+          "B3",
+          "C4",
+          "C#4",
+          "D4",
+          "E4",
+          "F#4",
+          "G4",
+          "G#4",
+          "A4",
+          "B4",
+          "C5",
+          "C#5",
+          "D5",
+          "E5"
+        ],
+        "raw_note_events": 285,
+        "vocal_regions": 38,
+        "interpretation": "Candidate vocal melody estimated from the isolated vocal stem using pitch tracking and stability filtering.",
+        "warning": "Melody confidence is low. Vocal pitch tracking can be affected by breath, consonants, vibrato, effects and overlapping voices."
+      }
+    },
+    "guitar": {
+      "instrument": "guitar",
+      "detected": true,
+      "classification": "detected",
+      "confidence": "high",
+      "evidence_score": 1.0,
+      "activity_percent": 53.3,
+      "duration_seconds": 308.581,
+      "reason": "substantial guitar-stem activity; clear pitched material; spectral characteristics compatible with guitar; guitar sometimes contributes strongly; guitar becomes dominant in some passages",
+      "harmony": {
+        "available": true,
+        "candidate_chords": [
+          "A",
+          "D",
+          "E",
+          "F#m"
+        ],
+        "candidate_progression": [
+          "A",
+          "F#m",
+          "A",
+          "F#m",
+          "A",
+          "E",
+          "D",
+          "A"
+        ],
+        "coverage_percent": 42.8,
+        "timeline_sections": 13,
+        "method": "Overlap resolution and timeline cleanup of guitar harmony estimates",
+        "warning": "Estimated guitar harmony timeline. Chord labels are candidates, not guaranteed ground truth."
+      },
+      "harmony_validation": {
+        "validated_sections": 13,
+        "strong_guitar_bass_agreement": 6,
+        "supporting_bass_evidence": 2,
+        "guitar_only_sections": 5,
+        "warning": "Bass evidence is supporting evidence only. Guitar harmony is not forced to agree with bass movement."
+      }
+    },
+    "bass": {
+      "instrument": "bass",
+      "detected": true,
+      "classification": "detected",
+      "confidence": "high",
+      "evidence_score": 1.0,
+      "activity_percent": 63.5,
+      "duration_seconds": 308.581,
+      "reason": "substantial bass-stem activity; low median pitch supports bass interpretation; strong pitched bass content; low spectral center supports bass; bass contributes strongly in active regions",
+      "harmony": {
+        "primary_note": "A",
+        "median_note": "A1",
+        "primary_usage_percent": null,
+        "main_movement": [
+          "C#",
+          "D",
+          "E"
+        ],
+        "unique_pitch_classes": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#"
+        ],
+        "stable_note_regions": 72,
+        "interpretation": "Bass analysis reports pitch-class movement. Bass notes are not automatically converted into chords."
+      }
+    },
+    "drums": {
+      "instrument": "drums",
+      "detected": true,
+      "classification": "detected",
+      "confidence": "high",
+      "evidence_score": 1.0,
+      "activity_percent": 72.8,
+      "duration_seconds": 308.581,
+      "reason": "very high drum-stem activity; broad/high-frequency percussion spectrum; percussive spectral behavior; drums contribute strongly to mixture energy; drums dominate some passages",
+      "rhythm": {
+        "bpm": 144.23,
+        "beats_per_bar": 4,
+        "beat_count": 684,
+        "grouped_hits": 1107,
+        "active_beats": 632,
+        "beat_hit_ratio_percent": 92.4,
+        "kick_beats": 243,
+        "snare_beats": 303,
+        "hat_beats": 595,
+        "rhythmic_regions": [
+          {
+            "start": 13.653,
+            "end": 14.901,
+            "bars": [
+              1
+            ]
+          },
+          {
+            "start": 18.656,
+            "end": 298.251,
+            "bars": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              155,
+              156,
+              157,
+              158,
+              159,
+              160,
+              161,
+              162,
+              163,
+              164,
+              165,
+              166,
+              167,
+              168,
+              169,
+              170,
+              171
+            ]
+          }
+        ],
+        "repeating_patterns": [
+          {
+            "pattern": "X H S K",
+            "bars": 34
+          },
+          {
+            "pattern": "X H S H",
+            "bars": 29
+          },
+          {
+            "pattern": "K H S H",
+            "bars": 19
+          },
+          {
+            "pattern": "X . S H",
+            "bars": 12
+          },
+          {
+            "pattern": "X H S X",
+            "bars": 12
+          },
+          {
+            "pattern": "K H S K",
+            "bars": 11
+          },
+          {
+            "pattern": "K . S H",
+            "bars": 8
+          },
+          {
+            "pattern": "S H S K",
+            "bars": 8
+          },
+          {
+            "pattern": "X . S K",
+            "bars": 5
+          },
+          {
+            "pattern": "K . S K",
+            "bars": 4
+          },
+          {
+            "pattern": "X . S .",
+            "bars": 3
+          },
+          {
+            "pattern": "K H S X",
+            "bars": 3
+          },
+          {
+            "pattern": "H H S K",
+            "bars": 3
+          },
+          {
+            "pattern": "K . . H",
+            "bars": 2
+          },
+          {
+            "pattern": "K . . .",
+            "bars": 2
+          },
+          {
+            "pattern": "B H S H",
+            "bars": 2
+          },
+          {
+            "pattern": "X H S S",
+            "bars": 2
+          },
+          {
+            "pattern": "H H S X",
+            "bars": 2
+          },
+          {
+            "pattern": "B H S S",
+            "bars": 1
+          },
+          {
+            "pattern": "K . S .",
+            "bars": 1
+          },
+          {
+            "pattern": "X K H X",
+            "bars": 1
+          },
+          {
+            "pattern": "S . . S",
+            "bars": 1
+          },
+          {
+            "pattern": "S . S X",
+            "bars": 1
+          },
+          {
+            "pattern": "S H S X",
+            "bars": 1
+          },
+          {
+            "pattern": "H H S H",
+            "bars": 1
+          },
+          {
+            "pattern": "X K S K",
+            "bars": 1
+          },
+          {
+            "pattern": "K . S X",
+            "bars": 1
+          },
+          {
+            "pattern": "H . S K",
+            "bars": 1
+          }
+        ],
+        "interpretation": "Rhythm is estimated from grouped drum-stem events aligned to the detected beat grid. It is rhythmic evidence, not perfect drum transcription.",
+        "warning": "Drum rhythm is estimated from frequency-band events aligned to the detected beat grid. It should be presented as rhythmic evidence, not as perfect drum transcription."
+      }
+    },
+    "piano": {
+      "instrument": "piano",
+      "detected": false,
+      "classification": "weak",
+      "confidence": "low",
+      "evidence_score": 0.1,
+      "activity_percent": 1.3,
+      "duration_seconds": 308.581,
+      "reason": "spectral range is compatible with piano",
+      "analysis": {
+        "available": false,
+        "reason": "Piano evidence is weak. Music1D does not currently have enough evidence to claim reliable piano chords or piano note transcription."
+      }
+    },
+    "other": {
+      "instrument": "other",
+      "detected": false,
+      "classification": "residual",
+      "confidence": "low",
+      "evidence_score": 0.5,
+      "activity_percent": 60.0,
+      "duration_seconds": 308.581,
+      "reason": "residual stem is substantially active; residual stem contains pitched material; residual material is not treated as a specific instrument",
+      "analysis": {
+        "available": false,
+        "reason": "Residual Demucs material is kept as 'other' rather than being assigned to a specific instrument without sufficient evidence."
+      }
+    }
+  },
+  "analysis_sources": [
+    "analysis.json",
+    "instrument_evidence.json",
+    "guitar_harmony_timeline.json",
+    "guitar_harmony_analysis.json",
+    "harmony_validation.json",
+    "bass_analysis.json",
+    "bass_harmony_analysis.json",
+    "drum_analysis.json",
+    "drum_rhythm_analysis.json",
+    "vocal_melody_analysis.json",
+    "vocal_melody_refined.json",
+    "vocal_regions.json"
+  ],
+  "global_warning": "Music1D instrument classifications and musical interpretations combine separated-stem evidence, signal analysis and heuristic estimates. Evidence scores are not machine-learning probabilities. Candidate chords, notes and rhythm patterns should be presented as estimates rather than guaranteed transcriptions."
+}

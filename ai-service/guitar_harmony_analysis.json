@@ -1,0 +1,156 @@
+{
+  "instrument": "guitar",
+  "method": "Chroma CQT + major/minor chord templates + temporal stabilization",
+  "audio": "separated\\htdemucs_6s\\test-song\\guitar.wav",
+  "duration_seconds": 308.581,
+  "candidate_chords": [
+    "A",
+    "Bm",
+    "C#m",
+    "D",
+    "E",
+    "F#m"
+  ],
+  "window_seconds": 4.0,
+  "hop_seconds": 2.0,
+  "harmonic_windows": 57,
+  "usable_windows": 57,
+  "final_sections": 13,
+  "progression": [
+    "A",
+    "F#m",
+    "A",
+    "F#m",
+    "A",
+    "E",
+    "D",
+    "A"
+  ],
+  "unique_chords": [
+    "A",
+    "D",
+    "E",
+    "F#m"
+  ],
+  "coverage": 0.454,
+  "sections": [
+    {
+      "chord": "A",
+      "start": 0.0,
+      "end": 10.0,
+      "duration": 10.0,
+      "similarity": 0.759,
+      "margin": 0.154,
+      "confidence": "high"
+    },
+    {
+      "chord": "A",
+      "start": 12.0,
+      "end": 22.0,
+      "duration": 10.0,
+      "similarity": 0.788,
+      "margin": 0.192,
+      "confidence": "high"
+    },
+    {
+      "chord": "F#m",
+      "start": 20.0,
+      "end": 24.0,
+      "duration": 4.0,
+      "similarity": 0.767,
+      "margin": 0.025,
+      "confidence": "medium"
+    },
+    {
+      "chord": "A",
+      "start": 62.0,
+      "end": 88.0,
+      "duration": 26.0,
+      "similarity": 0.766,
+      "margin": 0.134,
+      "confidence": "high"
+    },
+    {
+      "chord": "A",
+      "start": 170.0,
+      "end": 184.0,
+      "duration": 14.0,
+      "similarity": 0.76,
+      "margin": 0.13,
+      "confidence": "high"
+    },
+    {
+      "chord": "F#m",
+      "start": 186.0,
+      "end": 200.0,
+      "duration": 14.0,
+      "similarity": 0.692,
+      "margin": 0.065,
+      "confidence": "high"
+    },
+    {
+      "chord": "F#m",
+      "start": 220.0,
+      "end": 226.0,
+      "duration": 6.0,
+      "similarity": 0.68,
+      "margin": 0.026,
+      "confidence": "medium"
+    },
+    {
+      "chord": "A",
+      "start": 232.0,
+      "end": 250.0,
+      "duration": 18.0,
+      "similarity": 0.752,
+      "margin": 0.11,
+      "confidence": "high"
+    },
+    {
+      "chord": "A",
+      "start": 252.0,
+      "end": 256.0,
+      "duration": 4.0,
+      "similarity": 0.658,
+      "margin": 0.01,
+      "confidence": "medium"
+    },
+    {
+      "chord": "A",
+      "start": 272.0,
+      "end": 278.0,
+      "duration": 6.0,
+      "similarity": 0.745,
+      "margin": 0.099,
+      "confidence": "high"
+    },
+    {
+      "chord": "E",
+      "start": 276.0,
+      "end": 280.0,
+      "duration": 4.0,
+      "similarity": 0.748,
+      "margin": 0.063,
+      "confidence": "high"
+    },
+    {
+      "chord": "D",
+      "start": 278.0,
+      "end": 286.0,
+      "duration": 8.0,
+      "similarity": 0.738,
+      "margin": 0.02,
+      "confidence": "medium"
+    },
+    {
+      "chord": "A",
+      "start": 284.0,
+      "end": 300.0,
+      "duration": 16.0,
+      "similarity": 0.759,
+      "margin": 0.108,
+      "confidence": "high"
+    }
+  ],
+  "warning": "Estimated guitar harmony. Chord labels should be treated as candidates and validated against the original recording."
+}

@@ -1,0 +1,2131 @@
+{
+    "artist": "A. R. Rahman",
+    "title": "Tere Bina",
+    "album": "Guru",
+    "duration_seconds": 307.493,
+    "language": "hi",
+    "source": "LRCLIB + vocal stem",
+    "alignment_method": "vocal-energy constrained alignment",
+    "production_ready": false,
+    "audio_file": "D:\\app\\Music1D\\ai-service\\separated_upload_test\\htdemucs\\test-song\\vocals.wav",
+    "lyrics_file": "D:\\app\\Music1D\\ai-service\\lyrics.json",
+    "lines": [
+        {
+            "line_number": 1,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 0.33,
+            "lrclib_next_start": 4.11,
+            "lrclib_gap": 3.78,
+            "extended_gap": false,
+            "acoustic_start": 0.33,
+            "acoustic_end": 4.11,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 0.33,
+                    "end": 0.674
+                },
+                {
+                    "word": "दरा",
+                    "start": 0.674,
+                    "end": 1.189
+                },
+                {
+                    "word": "दम",
+                    "start": 1.189,
+                    "end": 1.533
+                },
+                {
+                    "word": "दरा",
+                    "start": 1.533,
+                    "end": 2.048
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 2.048,
+                    "end": 3.595
+                },
+                {
+                    "word": "दरा",
+                    "start": 3.595,
+                    "end": 4.11
+                }
+            ]
+        },
+        {
+            "line_number": 2,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 4.11,
+            "lrclib_next_start": 7.71,
+            "lrclib_gap": 3.6,
+            "extended_gap": false,
+            "acoustic_start": 4.11,
+            "acoustic_end": 7.71,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 4.11,
+                    "end": 4.437
+                },
+                {
+                    "word": "दरा",
+                    "start": 4.437,
+                    "end": 4.928
+                },
+                {
+                    "word": "दम",
+                    "start": 4.928,
+                    "end": 5.255
+                },
+                {
+                    "word": "दरा",
+                    "start": 5.255,
+                    "end": 5.746
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 5.746,
+                    "end": 7.219
+                },
+                {
+                    "word": "दरा",
+                    "start": 7.219,
+                    "end": 7.71
+                }
+            ]
+        },
+        {
+            "line_number": 3,
+            "text": "दम दरा, दम-दम",
+            "lrclib_start": 7.71,
+            "lrclib_next_start": 9.88,
+            "lrclib_gap": 2.17,
+            "extended_gap": false,
+            "acoustic_start": 7.71,
+            "acoustic_end": 9.88,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 7.71,
+                    "end": 8.144
+                },
+                {
+                    "word": "दरा",
+                    "start": 8.144,
+                    "end": 8.795
+                },
+                {
+                    "word": "दम-दम",
+                    "start": 8.795,
+                    "end": 9.88
+                }
+            ]
+        },
+        {
+            "line_number": 4,
+            "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+            "lrclib_start": 9.88,
+            "lrclib_next_start": 14.4,
+            "lrclib_gap": 4.52,
+            "extended_gap": false,
+            "acoustic_start": 9.88,
+            "acoustic_end": 14.4,
+            "words": [
+                {
+                    "word": "ओ",
+                    "start": 9.88,
+                    "end": 10.095
+                },
+                {
+                    "word": "हम-दम",
+                    "start": 10.095,
+                    "end": 11.171
+                },
+                {
+                    "word": "बिन",
+                    "start": 11.171,
+                    "end": 11.817
+                },
+                {
+                    "word": "तेरे",
+                    "start": 11.817,
+                    "end": 12.678
+                },
+                {
+                    "word": "क्या",
+                    "start": 12.678,
+                    "end": 13.539
+                },
+                {
+                    "word": "जीना",
+                    "start": 13.539,
+                    "end": 14.4
+                }
+            ]
+        },
+        {
+            "line_number": 5,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 14.4,
+            "lrclib_next_start": 17.65,
+            "lrclib_gap": 3.25,
+            "extended_gap": false,
+            "acoustic_start": 14.4,
+            "acoustic_end": 17.65,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 14.4,
+                    "end": 14.695
+                },
+                {
+                    "word": "दरा",
+                    "start": 14.695,
+                    "end": 15.139
+                },
+                {
+                    "word": "दम",
+                    "start": 15.139,
+                    "end": 15.434
+                },
+                {
+                    "word": "दरा",
+                    "start": 15.434,
+                    "end": 15.877
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 15.877,
+                    "end": 17.207
+                },
+                {
+                    "word": "दरा",
+                    "start": 17.207,
+                    "end": 17.65
+                }
+            ]
+        },
+        {
+            "line_number": 6,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 17.65,
+            "lrclib_next_start": 20.95,
+            "lrclib_gap": 3.3,
+            "extended_gap": false,
+            "acoustic_start": 17.65,
+            "acoustic_end": 20.95,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 17.65,
+                    "end": 17.95
+                },
+                {
+                    "word": "दरा",
+                    "start": 17.95,
+                    "end": 18.4
+                },
+                {
+                    "word": "दम",
+                    "start": 18.4,
+                    "end": 18.7
+                },
+                {
+                    "word": "दरा",
+                    "start": 18.7,
+                    "end": 19.15
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 19.15,
+                    "end": 20.5
+                },
+                {
+                    "word": "दरा",
+                    "start": 20.5,
+                    "end": 20.95
+                }
+            ]
+        },
+        {
+            "line_number": 7,
+            "text": "दम दरा, दम-दम",
+            "lrclib_start": 20.95,
+            "lrclib_next_start": 23.25,
+            "lrclib_gap": 2.3,
+            "extended_gap": false,
+            "acoustic_start": 20.95,
+            "acoustic_end": 23.25,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 20.95,
+                    "end": 21.41
+                },
+                {
+                    "word": "दरा",
+                    "start": 21.41,
+                    "end": 22.1
+                },
+                {
+                    "word": "दम-दम",
+                    "start": 22.1,
+                    "end": 23.25
+                }
+            ]
+        },
+        {
+            "line_number": 8,
+            "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+            "lrclib_start": 23.25,
+            "lrclib_next_start": 28.05,
+            "lrclib_gap": 4.8,
+            "extended_gap": false,
+            "acoustic_start": 23.25,
+            "acoustic_end": 28.05,
+            "words": [
+                {
+                    "word": "ओ",
+                    "start": 23.25,
+                    "end": 23.479
+                },
+                {
+                    "word": "हम-दम",
+                    "start": 23.479,
+                    "end": 24.621
+                },
+                {
+                    "word": "बिन",
+                    "start": 24.621,
+                    "end": 25.307
+                },
+                {
+                    "word": "तेरे",
+                    "start": 25.307,
+                    "end": 26.221
+                },
+                {
+                    "word": "क्या",
+                    "start": 26.221,
+                    "end": 27.136
+                },
+                {
+                    "word": "जीना",
+                    "start": 27.136,
+                    "end": 28.05
+                }
+            ]
+        },
+        {
+            "line_number": 9,
+            "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+            "lrclib_start": 28.05,
+            "lrclib_next_start": 34.28,
+            "lrclib_gap": 6.23,
+            "extended_gap": false,
+            "acoustic_start": 28.05,
+            "acoustic_end": 34.28,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 28.05,
+                    "end": 28.742
+                },
+                {
+                    "word": "बिना",
+                    "start": 28.742,
+                    "end": 29.434
+                },
+                {
+                    "word": "बेस्वादी-बेस्वादी",
+                    "start": 29.434,
+                    "end": 32.376
+                },
+                {
+                    "word": "रतियाँ",
+                    "start": 32.376,
+                    "end": 33.415
+                },
+                {
+                    "word": "ओ",
+                    "start": 33.415,
+                    "end": 33.588
+                },
+                {
+                    "word": "सजना",
+                    "start": 33.588,
+                    "end": 34.28
+                }
+            ]
+        },
+        {
+            "line_number": 10,
+            "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना, हो",
+            "lrclib_start": 34.28,
+            "lrclib_next_start": 41.12,
+            "lrclib_gap": 6.84,
+            "extended_gap": false,
+            "acoustic_start": 34.28,
+            "acoustic_end": 41.12,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 34.28,
+                    "end": 35.0
+                },
+                {
+                    "word": "बिना",
+                    "start": 35.0,
+                    "end": 35.72
+                },
+                {
+                    "word": "बेस्वादी-बेस्वादी",
+                    "start": 35.72,
+                    "end": 38.78
+                },
+                {
+                    "word": "रतियाँ",
+                    "start": 38.78,
+                    "end": 39.86
+                },
+                {
+                    "word": "ओ",
+                    "start": 39.86,
+                    "end": 40.04
+                },
+                {
+                    "word": "सजना",
+                    "start": 40.04,
+                    "end": 40.76
+                },
+                {
+                    "word": "हो",
+                    "start": 40.76,
+                    "end": 41.12
+                }
+            ]
+        },
+        {
+            "line_number": 11,
+            "text": "रूखी रे, वो रूखी रे, काटूँ रे काटे कटेना",
+            "lrclib_start": 41.12,
+            "lrclib_next_start": 50.82,
+            "lrclib_gap": 9.7,
+            "extended_gap": false,
+            "acoustic_start": 41.12,
+            "acoustic_end": 50.82,
+            "words": [
+                {
+                    "word": "रूखी",
+                    "start": 41.12,
+                    "end": 42.413
+                },
+                {
+                    "word": "रे",
+                    "start": 42.413,
+                    "end": 43.06
+                },
+                {
+                    "word": "वो",
+                    "start": 43.06,
+                    "end": 43.707
+                },
+                {
+                    "word": "रूखी",
+                    "start": 43.707,
+                    "end": 45.0
+                },
+                {
+                    "word": "रे",
+                    "start": 45.0,
+                    "end": 45.647
+                },
+                {
+                    "word": "काटूँ",
+                    "start": 45.647,
+                    "end": 47.263
+                },
+                {
+                    "word": "रे",
+                    "start": 47.263,
+                    "end": 47.91
+                },
+                {
+                    "word": "काटे",
+                    "start": 47.91,
+                    "end": 49.203
+                },
+                {
+                    "word": "कटेना",
+                    "start": 49.203,
+                    "end": 50.82
+                }
+            ]
+        },
+        {
+            "line_number": 12,
+            "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+            "lrclib_start": 50.82,
+            "lrclib_next_start": 57.23,
+            "lrclib_gap": 6.41,
+            "extended_gap": false,
+            "acoustic_start": 50.82,
+            "acoustic_end": 56.22,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 50.82,
+                    "end": 51.42
+                },
+                {
+                    "word": "बिना",
+                    "start": 51.42,
+                    "end": 52.02
+                },
+                {
+                    "word": "बेस्वादी-बेस्वादी",
+                    "start": 52.02,
+                    "end": 54.57
+                },
+                {
+                    "word": "रतियाँ",
+                    "start": 54.57,
+                    "end": 55.47
+                },
+                {
+                    "word": "ओ",
+                    "start": 55.47,
+                    "end": 55.62
+                },
+                {
+                    "word": "सजना",
+                    "start": 55.62,
+                    "end": 56.22
+                }
+            ]
+        },
+        {
+            "line_number": 13,
+            "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+            "lrclib_start": 57.23,
+            "lrclib_next_start": 63.98,
+            "lrclib_gap": 6.75,
+            "extended_gap": false,
+            "acoustic_start": 57.291,
+            "acoustic_end": 63.98,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 57.291,
+                    "end": 58.034
+                },
+                {
+                    "word": "बिना",
+                    "start": 58.034,
+                    "end": 58.777
+                },
+                {
+                    "word": "बेस्वादी-बेस्वादी",
+                    "start": 58.777,
+                    "end": 61.936
+                },
+                {
+                    "word": "रतियाँ",
+                    "start": 61.936,
+                    "end": 63.051
+                },
+                {
+                    "word": "ओ",
+                    "start": 63.051,
+                    "end": 63.237
+                },
+                {
+                    "word": "सजना",
+                    "start": 63.237,
+                    "end": 63.98
+                }
+            ]
+        },
+        {
+            "line_number": 14,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 63.98,
+            "lrclib_next_start": 67.63,
+            "lrclib_gap": 3.65,
+            "extended_gap": false,
+            "acoustic_start": 63.98,
+            "acoustic_end": 67.63,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 63.98,
+                    "end": 64.312
+                },
+                {
+                    "word": "दरा",
+                    "start": 64.312,
+                    "end": 64.81
+                },
+                {
+                    "word": "दम",
+                    "start": 64.81,
+                    "end": 65.141
+                },
+                {
+                    "word": "दरा",
+                    "start": 65.141,
+                    "end": 65.639
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 65.639,
+                    "end": 67.132
+                },
+                {
+                    "word": "दरा",
+                    "start": 67.132,
+                    "end": 67.63
+                }
+            ]
+        },
+        {
+            "line_number": 15,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 67.63,
+            "lrclib_next_start": 70.71,
+            "lrclib_gap": 3.08,
+            "extended_gap": false,
+            "acoustic_start": 67.63,
+            "acoustic_end": 70.71,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 67.63,
+                    "end": 67.91
+                },
+                {
+                    "word": "दरा",
+                    "start": 67.91,
+                    "end": 68.33
+                },
+                {
+                    "word": "दम",
+                    "start": 68.33,
+                    "end": 68.61
+                },
+                {
+                    "word": "दरा",
+                    "start": 68.61,
+                    "end": 69.03
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 69.03,
+                    "end": 70.29
+                },
+                {
+                    "word": "दरा",
+                    "start": 70.29,
+                    "end": 70.71
+                }
+            ]
+        },
+        {
+            "line_number": 16,
+            "text": "दम दरा, दम-दम",
+            "lrclib_start": 70.71,
+            "lrclib_next_start": 72.92,
+            "lrclib_gap": 2.21,
+            "extended_gap": false,
+            "acoustic_start": 70.71,
+            "acoustic_end": 72.92,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 70.71,
+                    "end": 71.152
+                },
+                {
+                    "word": "दरा",
+                    "start": 71.152,
+                    "end": 71.815
+                },
+                {
+                    "word": "दम-दम",
+                    "start": 71.815,
+                    "end": 72.92
+                }
+            ]
+        },
+        {
+            "line_number": 17,
+            "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+            "lrclib_start": 72.92,
+            "lrclib_next_start": 77.63,
+            "lrclib_gap": 4.71,
+            "extended_gap": false,
+            "acoustic_start": 72.92,
+            "acoustic_end": 77.63,
+            "words": [
+                {
+                    "word": "ओ",
+                    "start": 72.92,
+                    "end": 73.144
+                },
+                {
+                    "word": "हम-दम",
+                    "start": 73.144,
+                    "end": 74.266
+                },
+                {
+                    "word": "बिन",
+                    "start": 74.266,
+                    "end": 74.939
+                },
+                {
+                    "word": "तेरे",
+                    "start": 74.939,
+                    "end": 75.836
+                },
+                {
+                    "word": "क्या",
+                    "start": 75.836,
+                    "end": 76.733
+                },
+                {
+                    "word": "जीना",
+                    "start": 76.733,
+                    "end": 77.63
+                }
+            ]
+        },
+        {
+            "line_number": 18,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 77.63,
+            "lrclib_next_start": 81.58,
+            "lrclib_gap": 3.95,
+            "extended_gap": false,
+            "acoustic_start": 77.63,
+            "acoustic_end": 81.58,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 77.63,
+                    "end": 77.989
+                },
+                {
+                    "word": "दरा",
+                    "start": 77.989,
+                    "end": 78.528
+                },
+                {
+                    "word": "दम",
+                    "start": 78.528,
+                    "end": 78.887
+                },
+                {
+                    "word": "दरा",
+                    "start": 78.887,
+                    "end": 79.425
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 79.425,
+                    "end": 81.041
+                },
+                {
+                    "word": "दरा",
+                    "start": 81.041,
+                    "end": 81.58
+                }
+            ]
+        },
+        {
+            "line_number": 19,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 81.58,
+            "lrclib_next_start": 84.87,
+            "lrclib_gap": 3.29,
+            "extended_gap": false,
+            "acoustic_start": 81.58,
+            "acoustic_end": 84.87,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 81.58,
+                    "end": 81.879
+                },
+                {
+                    "word": "दरा",
+                    "start": 81.879,
+                    "end": 82.328
+                },
+                {
+                    "word": "दम",
+                    "start": 82.328,
+                    "end": 82.627
+                },
+                {
+                    "word": "दरा",
+                    "start": 82.627,
+                    "end": 83.075
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 83.075,
+                    "end": 84.421
+                },
+                {
+                    "word": "दरा",
+                    "start": 84.421,
+                    "end": 84.87
+                }
+            ]
+        },
+        {
+            "line_number": 20,
+            "text": "दम दरा, दम-दम",
+            "lrclib_start": 84.87,
+            "lrclib_next_start": 86.55,
+            "lrclib_gap": 1.68,
+            "extended_gap": false,
+            "acoustic_start": 84.87,
+            "acoustic_end": 86.55,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 84.87,
+                    "end": 85.206
+                },
+                {
+                    "word": "दरा",
+                    "start": 85.206,
+                    "end": 85.71
+                },
+                {
+                    "word": "दम-दम",
+                    "start": 85.71,
+                    "end": 86.55
+                }
+            ]
+        },
+        {
+            "line_number": 21,
+            "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+            "lrclib_start": 86.55,
+            "lrclib_next_start": 129.59,
+            "lrclib_gap": 43.04,
+            "extended_gap": true,
+            "acoustic_start": 86.55,
+            "acoustic_end": 98.469,
+            "words": [
+                {
+                    "word": "ओ",
+                    "start": 86.55,
+                    "end": 87.118
+                },
+                {
+                    "word": "हम-दम",
+                    "start": 87.118,
+                    "end": 89.955
+                },
+                {
+                    "word": "बिन",
+                    "start": 89.955,
+                    "end": 91.658
+                },
+                {
+                    "word": "तेरे",
+                    "start": 91.658,
+                    "end": 93.928
+                },
+                {
+                    "word": "क्या",
+                    "start": 93.928,
+                    "end": 96.199
+                },
+                {
+                    "word": "जीना",
+                    "start": 96.199,
+                    "end": 98.469
+                }
+            ]
+        },
+        {
+            "line_number": 22,
+            "text": "ना जा चकरी के मारे, ना जा सौतन पुकारे",
+            "lrclib_start": 129.59,
+            "lrclib_next_start": 137.53,
+            "lrclib_gap": 7.94,
+            "extended_gap": false,
+            "acoustic_start": 129.59,
+            "acoustic_end": 137.53,
+            "words": [
+                {
+                    "word": "ना",
+                    "start": 129.59,
+                    "end": 130.157
+                },
+                {
+                    "word": "जा",
+                    "start": 130.157,
+                    "end": 130.724
+                },
+                {
+                    "word": "चकरी",
+                    "start": 130.724,
+                    "end": 131.859
+                },
+                {
+                    "word": "के",
+                    "start": 131.859,
+                    "end": 132.426
+                },
+                {
+                    "word": "मारे",
+                    "start": 132.426,
+                    "end": 133.56
+                },
+                {
+                    "word": "ना",
+                    "start": 133.56,
+                    "end": 134.127
+                },
+                {
+                    "word": "जा",
+                    "start": 134.127,
+                    "end": 134.694
+                },
+                {
+                    "word": "सौतन",
+                    "start": 134.694,
+                    "end": 135.829
+                },
+                {
+                    "word": "पुकारे",
+                    "start": 135.829,
+                    "end": 137.53
+                }
+            ]
+        },
+        {
+            "line_number": 23,
+            "text": "सावन आएगा तो पूछेगा ना जा रेे",
+            "lrclib_start": 137.53,
+            "lrclib_next_start": 145.37,
+            "lrclib_gap": 7.84,
+            "extended_gap": false,
+            "acoustic_start": 137.53,
+            "acoustic_end": 145.37,
+            "words": [
+                {
+                    "word": "सावन",
+                    "start": 137.53,
+                    "end": 138.893
+                },
+                {
+                    "word": "आएगा",
+                    "start": 138.893,
+                    "end": 140.257
+                },
+                {
+                    "word": "तो",
+                    "start": 140.257,
+                    "end": 140.939
+                },
+                {
+                    "word": "पूछेगा",
+                    "start": 140.939,
+                    "end": 142.984
+                },
+                {
+                    "word": "ना",
+                    "start": 142.984,
+                    "end": 143.666
+                },
+                {
+                    "word": "जा",
+                    "start": 143.666,
+                    "end": 144.347
+                },
+                {
+                    "word": "रेे",
+                    "start": 144.347,
+                    "end": 145.37
+                }
+            ]
+        },
+        {
+            "line_number": 24,
+            "text": "फीकी-फीकी बेस्वादी ये रतीयाँ",
+            "lrclib_start": 145.37,
+            "lrclib_next_start": 148.26,
+            "lrclib_gap": 2.89,
+            "extended_gap": false,
+            "acoustic_start": 145.37,
+            "acoustic_end": 148.26,
+            "words": [
+                {
+                    "word": "फीकी-फीकी",
+                    "start": 145.37,
+                    "end": 146.41
+                },
+                {
+                    "word": "बेस्वादी",
+                    "start": 146.41,
+                    "end": 147.335
+                },
+                {
+                    "word": "ये",
+                    "start": 147.335,
+                    "end": 147.566
+                },
+                {
+                    "word": "रतीयाँ",
+                    "start": 147.566,
+                    "end": 148.26
+                }
+            ]
+        },
+        {
+            "line_number": 25,
+            "text": "काटूँ रे कटे ना, कटे ना",
+            "lrclib_start": 148.26,
+            "lrclib_next_start": 151.65,
+            "lrclib_gap": 3.39,
+            "extended_gap": false,
+            "acoustic_start": 148.26,
+            "acoustic_end": 151.65,
+            "words": [
+                {
+                    "word": "काटूँ",
+                    "start": 148.26,
+                    "end": 149.257
+                },
+                {
+                    "word": "रे",
+                    "start": 149.257,
+                    "end": 149.656
+                },
+                {
+                    "word": "कटे",
+                    "start": 149.656,
+                    "end": 150.254
+                },
+                {
+                    "word": "ना",
+                    "start": 150.254,
+                    "end": 150.653
+                },
+                {
+                    "word": "कटे",
+                    "start": 150.653,
+                    "end": 151.251
+                },
+                {
+                    "word": "ना",
+                    "start": 151.251,
+                    "end": 151.65
+                }
+            ]
+        },
+        {
+            "line_number": 26,
+            "text": "अब तेरे बिना सजना-सजना काटे कटे ना",
+            "lrclib_start": 151.65,
+            "lrclib_next_start": 157.03,
+            "lrclib_gap": 5.38,
+            "extended_gap": false,
+            "acoustic_start": 151.65,
+            "acoustic_end": 156.519,
+            "words": [
+                {
+                    "word": "अब",
+                    "start": 151.65,
+                    "end": 151.998
+                },
+                {
+                    "word": "तेरे",
+                    "start": 151.998,
+                    "end": 152.693
+                },
+                {
+                    "word": "बिना",
+                    "start": 152.693,
+                    "end": 153.389
+                },
+                {
+                    "word": "सजना-सजना",
+                    "start": 153.389,
+                    "end": 154.954
+                },
+                {
+                    "word": "काटे",
+                    "start": 154.954,
+                    "end": 155.649
+                },
+                {
+                    "word": "कटे",
+                    "start": 155.649,
+                    "end": 156.171
+                },
+                {
+                    "word": "ना",
+                    "start": 156.171,
+                    "end": 156.519
+                }
+            ]
+        },
+        {
+            "line_number": 27,
+            "text": "कटे ना, कटे ना तेरे बिना",
+            "lrclib_start": 157.03,
+            "lrclib_next_start": 161.85,
+            "lrclib_gap": 4.82,
+            "extended_gap": false,
+            "acoustic_start": 157.293,
+            "acoustic_end": 161.85,
+            "words": [
+                {
+                    "word": "कटे",
+                    "start": 157.293,
+                    "end": 158.053
+                },
+                {
+                    "word": "ना",
+                    "start": 158.053,
+                    "end": 158.559
+                },
+                {
+                    "word": "कटे",
+                    "start": 158.559,
+                    "end": 159.318
+                },
+                {
+                    "word": "ना",
+                    "start": 159.318,
+                    "end": 159.825
+                },
+                {
+                    "word": "तेरे",
+                    "start": 159.825,
+                    "end": 160.837
+                },
+                {
+                    "word": "बिना",
+                    "start": 160.837,
+                    "end": 161.85
+                }
+            ]
+        },
+        {
+            "line_number": 28,
+            "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना, हो",
+            "lrclib_start": 161.85,
+            "lrclib_next_start": 167.94,
+            "lrclib_gap": 6.09,
+            "extended_gap": false,
+            "acoustic_start": 161.85,
+            "acoustic_end": 167.94,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 161.85,
+                    "end": 162.508
+                },
+                {
+                    "word": "बिना",
+                    "start": 162.508,
+                    "end": 163.167
+                },
+                {
+                    "word": "बेस्वादी",
+                    "start": 163.167,
+                    "end": 164.484
+                },
+                {
+                    "word": "बेस्वादी",
+                    "start": 164.484,
+                    "end": 165.8
+                },
+                {
+                    "word": "रतियाँ",
+                    "start": 165.8,
+                    "end": 166.788
+                },
+                {
+                    "word": "ओ",
+                    "start": 166.788,
+                    "end": 166.952
+                },
+                {
+                    "word": "सजना",
+                    "start": 166.952,
+                    "end": 167.611
+                },
+                {
+                    "word": "हो",
+                    "start": 167.611,
+                    "end": 167.94
+                }
+            ]
+        },
+        {
+            "line_number": 29,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 167.94,
+            "lrclib_next_start": 171.2,
+            "lrclib_gap": 3.26,
+            "extended_gap": false,
+            "acoustic_start": 167.94,
+            "acoustic_end": 171.2,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 167.94,
+                    "end": 168.236
+                },
+                {
+                    "word": "दरा",
+                    "start": 168.236,
+                    "end": 168.681
+                },
+                {
+                    "word": "दम",
+                    "start": 168.681,
+                    "end": 168.977
+                },
+                {
+                    "word": "दरा",
+                    "start": 168.977,
+                    "end": 169.422
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 169.422,
+                    "end": 170.755
+                },
+                {
+                    "word": "दरा",
+                    "start": 170.755,
+                    "end": 171.2
+                }
+            ]
+        },
+        {
+            "line_number": 30,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 171.2,
+            "lrclib_next_start": 174.66,
+            "lrclib_gap": 3.46,
+            "extended_gap": false,
+            "acoustic_start": 171.2,
+            "acoustic_end": 174.66,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 171.2,
+                    "end": 171.515
+                },
+                {
+                    "word": "दरा",
+                    "start": 171.515,
+                    "end": 171.986
+                },
+                {
+                    "word": "दम",
+                    "start": 171.986,
+                    "end": 172.301
+                },
+                {
+                    "word": "दरा",
+                    "start": 172.301,
+                    "end": 172.773
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 172.773,
+                    "end": 174.188
+                },
+                {
+                    "word": "दरा",
+                    "start": 174.188,
+                    "end": 174.66
+                }
+            ]
+        },
+        {
+            "line_number": 31,
+            "text": "दम दरा, दम-दम",
+            "lrclib_start": 174.66,
+            "lrclib_next_start": 176.87,
+            "lrclib_gap": 2.21,
+            "extended_gap": false,
+            "acoustic_start": 174.66,
+            "acoustic_end": 176.87,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 174.66,
+                    "end": 175.102
+                },
+                {
+                    "word": "दरा",
+                    "start": 175.102,
+                    "end": 175.765
+                },
+                {
+                    "word": "दम-दम",
+                    "start": 175.765,
+                    "end": 176.87
+                }
+            ]
+        },
+        {
+            "line_number": 32,
+            "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+            "lrclib_start": 176.87,
+            "lrclib_next_start": 204.71,
+            "lrclib_gap": 27.84,
+            "extended_gap": true,
+            "acoustic_start": 176.87,
+            "acoustic_end": 179.884,
+            "words": [
+                {
+                    "word": "ओ",
+                    "start": 176.87,
+                    "end": 177.014
+                },
+                {
+                    "word": "हम-दम",
+                    "start": 177.014,
+                    "end": 177.731
+                },
+                {
+                    "word": "बिन",
+                    "start": 177.731,
+                    "end": 178.162
+                },
+                {
+                    "word": "तेरे",
+                    "start": 178.162,
+                    "end": 178.736
+                },
+                {
+                    "word": "क्या",
+                    "start": 178.736,
+                    "end": 179.31
+                },
+                {
+                    "word": "जीना",
+                    "start": 179.31,
+                    "end": 179.884
+                }
+            ]
+        },
+        {
+            "line_number": 33,
+            "text": "तेरे बिना, तेरे बिना चाँद का सोना खोटा रे",
+            "lrclib_start": 204.71,
+            "lrclib_next_start": 216.38,
+            "lrclib_gap": 11.67,
+            "extended_gap": false,
+            "acoustic_start": 204.71,
+            "acoustic_end": 216.38,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 204.71,
+                    "end": 206.169
+                },
+                {
+                    "word": "बिना",
+                    "start": 206.169,
+                    "end": 207.628
+                },
+                {
+                    "word": "तेरे",
+                    "start": 207.628,
+                    "end": 209.086
+                },
+                {
+                    "word": "बिना",
+                    "start": 209.086,
+                    "end": 210.545
+                },
+                {
+                    "word": "चाँद",
+                    "start": 210.545,
+                    "end": 212.004
+                },
+                {
+                    "word": "का",
+                    "start": 212.004,
+                    "end": 212.733
+                },
+                {
+                    "word": "सोना",
+                    "start": 212.733,
+                    "end": 214.192
+                },
+                {
+                    "word": "खोटा",
+                    "start": 214.192,
+                    "end": 215.651
+                },
+                {
+                    "word": "रे",
+                    "start": 215.651,
+                    "end": 216.38
+                }
+            ]
+        },
+        {
+            "line_number": 34,
+            "text": "पीली-पीली धूल उड़ावे वे झूटा रे",
+            "lrclib_start": 216.38,
+            "lrclib_next_start": 222.75,
+            "lrclib_gap": 6.37,
+            "extended_gap": false,
+            "acoustic_start": 216.38,
+            "acoustic_end": 222.75,
+            "words": [
+                {
+                    "word": "पीली-पीली",
+                    "start": 216.38,
+                    "end": 218.585
+                },
+                {
+                    "word": "धूल",
+                    "start": 218.585,
+                    "end": 219.32
+                },
+                {
+                    "word": "उड़ावे",
+                    "start": 219.32,
+                    "end": 220.79
+                },
+                {
+                    "word": "वे",
+                    "start": 220.79,
+                    "end": 221.28
+                },
+                {
+                    "word": "झूटा",
+                    "start": 221.28,
+                    "end": 222.26
+                },
+                {
+                    "word": "रे",
+                    "start": 222.26,
+                    "end": 222.75
+                }
+            ]
+        },
+        {
+            "line_number": 35,
+            "text": "तेरे संग सोना पीतल, तेरे संग कीकर पीपल",
+            "lrclib_start": 222.75,
+            "lrclib_next_start": 229.11,
+            "lrclib_gap": 6.36,
+            "extended_gap": false,
+            "acoustic_start": 222.75,
+            "acoustic_end": 229.11,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 222.75,
+                    "end": 223.598
+                },
+                {
+                    "word": "संग",
+                    "start": 223.598,
+                    "end": 224.234
+                },
+                {
+                    "word": "सोना",
+                    "start": 224.234,
+                    "end": 225.082
+                },
+                {
+                    "word": "पीतल",
+                    "start": 225.082,
+                    "end": 225.93
+                },
+                {
+                    "word": "तेरे",
+                    "start": 225.93,
+                    "end": 226.778
+                },
+                {
+                    "word": "संग",
+                    "start": 226.778,
+                    "end": 227.414
+                },
+                {
+                    "word": "कीकर",
+                    "start": 227.414,
+                    "end": 228.262
+                },
+                {
+                    "word": "पीपल",
+                    "start": 228.262,
+                    "end": 229.11
+                }
+            ]
+        },
+        {
+            "line_number": 36,
+            "text": "आजा, कटे ना रतियाँ",
+            "lrclib_start": 229.11,
+            "lrclib_next_start": 235.03,
+            "lrclib_gap": 5.92,
+            "extended_gap": false,
+            "acoustic_start": 229.11,
+            "acoustic_end": 234.967,
+            "words": [
+                {
+                    "word": "आजा",
+                    "start": 229.11,
+                    "end": 230.365
+                },
+                {
+                    "word": "कटे",
+                    "start": 230.365,
+                    "end": 231.62
+                },
+                {
+                    "word": "ना",
+                    "start": 231.62,
+                    "end": 232.457
+                },
+                {
+                    "word": "रतियाँ",
+                    "start": 232.457,
+                    "end": 234.967
+                }
+            ]
+        },
+        {
+            "line_number": 37,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 235.03,
+            "lrclib_next_start": 239.01,
+            "lrclib_gap": 3.98,
+            "extended_gap": false,
+            "acoustic_start": 235.196,
+            "acoustic_end": 239.01,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 235.196,
+                    "end": 235.543
+                },
+                {
+                    "word": "दरा",
+                    "start": 235.543,
+                    "end": 236.063
+                },
+                {
+                    "word": "दम",
+                    "start": 236.063,
+                    "end": 236.41
+                },
+                {
+                    "word": "दरा",
+                    "start": 236.41,
+                    "end": 236.93
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 236.93,
+                    "end": 238.49
+                },
+                {
+                    "word": "दरा",
+                    "start": 238.49,
+                    "end": 239.01
+                }
+            ]
+        },
+        {
+            "line_number": 38,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 239.01,
+            "lrclib_next_start": 242.27,
+            "lrclib_gap": 3.26,
+            "extended_gap": false,
+            "acoustic_start": 239.01,
+            "acoustic_end": 242.27,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 239.01,
+                    "end": 239.306
+                },
+                {
+                    "word": "दरा",
+                    "start": 239.306,
+                    "end": 239.751
+                },
+                {
+                    "word": "दम",
+                    "start": 239.751,
+                    "end": 240.047
+                },
+                {
+                    "word": "दरा",
+                    "start": 240.047,
+                    "end": 240.492
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 240.492,
+                    "end": 241.825
+                },
+                {
+                    "word": "दरा",
+                    "start": 241.825,
+                    "end": 242.27
+                }
+            ]
+        },
+        {
+            "line_number": 39,
+            "text": "दम दरा, दम-दम",
+            "lrclib_start": 242.27,
+            "lrclib_next_start": 244.49,
+            "lrclib_gap": 2.22,
+            "extended_gap": false,
+            "acoustic_start": 242.27,
+            "acoustic_end": 244.49,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 242.27,
+                    "end": 242.714
+                },
+                {
+                    "word": "दरा",
+                    "start": 242.714,
+                    "end": 243.38
+                },
+                {
+                    "word": "दम-दम",
+                    "start": 243.38,
+                    "end": 244.49
+                }
+            ]
+        },
+        {
+            "line_number": 40,
+            "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+            "lrclib_start": 244.49,
+            "lrclib_next_start": 249.29,
+            "lrclib_gap": 4.8,
+            "extended_gap": false,
+            "acoustic_start": 244.49,
+            "acoustic_end": 249.29,
+            "words": [
+                {
+                    "word": "ओ",
+                    "start": 244.49,
+                    "end": 244.719
+                },
+                {
+                    "word": "हम-दम",
+                    "start": 244.719,
+                    "end": 245.861
+                },
+                {
+                    "word": "बिन",
+                    "start": 245.861,
+                    "end": 246.547
+                },
+                {
+                    "word": "तेरे",
+                    "start": 246.547,
+                    "end": 247.461
+                },
+                {
+                    "word": "क्या",
+                    "start": 247.461,
+                    "end": 248.376
+                },
+                {
+                    "word": "जीना",
+                    "start": 248.376,
+                    "end": 249.29
+                }
+            ]
+        },
+        {
+            "line_number": 41,
+            "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना",
+            "lrclib_start": 249.29,
+            "lrclib_next_start": 254.99,
+            "lrclib_gap": 5.7,
+            "extended_gap": false,
+            "acoustic_start": 249.29,
+            "acoustic_end": 254.745,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 249.29,
+                    "end": 249.913
+                },
+                {
+                    "word": "बिना",
+                    "start": 249.913,
+                    "end": 250.537
+                },
+                {
+                    "word": "बेस्वादी",
+                    "start": 250.537,
+                    "end": 251.784
+                },
+                {
+                    "word": "बेस्वादी",
+                    "start": 251.784,
+                    "end": 253.03
+                },
+                {
+                    "word": "रतियाँ",
+                    "start": 253.03,
+                    "end": 253.966
+                },
+                {
+                    "word": "ओ",
+                    "start": 253.966,
+                    "end": 254.121
+                },
+                {
+                    "word": "सजना",
+                    "start": 254.121,
+                    "end": 254.745
+                }
+            ]
+        },
+        {
+            "line_number": 42,
+            "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना, हो",
+            "lrclib_start": 254.99,
+            "lrclib_next_start": 262.72,
+            "lrclib_gap": 7.73,
+            "extended_gap": false,
+            "acoustic_start": 255.63,
+            "acoustic_end": 262.72,
+            "words": [
+                {
+                    "word": "तेरे",
+                    "start": 255.63,
+                    "end": 256.396
+                },
+                {
+                    "word": "बिना",
+                    "start": 256.396,
+                    "end": 257.163
+                },
+                {
+                    "word": "बेस्वादी",
+                    "start": 257.163,
+                    "end": 258.696
+                },
+                {
+                    "word": "बेस्वादी",
+                    "start": 258.696,
+                    "end": 260.229
+                },
+                {
+                    "word": "रतियाँ",
+                    "start": 260.229,
+                    "end": 261.379
+                },
+                {
+                    "word": "ओ",
+                    "start": 261.379,
+                    "end": 261.57
+                },
+                {
+                    "word": "सजना",
+                    "start": 261.57,
+                    "end": 262.337
+                },
+                {
+                    "word": "हो",
+                    "start": 262.337,
+                    "end": 262.72
+                }
+            ]
+        },
+        {
+            "line_number": 43,
+            "text": "रूखी रे, ओ रूखी रे, काटूँ रे काटे कटे ना",
+            "lrclib_start": 262.72,
+            "lrclib_next_start": 272.13,
+            "lrclib_gap": 9.41,
+            "extended_gap": false,
+            "acoustic_start": 262.72,
+            "acoustic_end": 272.13,
+            "words": [
+                {
+                    "word": "रूखी",
+                    "start": 262.72,
+                    "end": 264.018
+                },
+                {
+                    "word": "रे",
+                    "start": 264.018,
+                    "end": 264.667
+                },
+                {
+                    "word": "ओ",
+                    "start": 264.667,
+                    "end": 264.991
+                },
+                {
+                    "word": "रूखी",
+                    "start": 264.991,
+                    "end": 266.289
+                },
+                {
+                    "word": "रे",
+                    "start": 266.289,
+                    "end": 266.938
+                },
+                {
+                    "word": "काटूँ",
+                    "start": 266.938,
+                    "end": 268.561
+                },
+                {
+                    "word": "रे",
+                    "start": 268.561,
+                    "end": 269.21
+                },
+                {
+                    "word": "काटे",
+                    "start": 269.21,
+                    "end": 270.508
+                },
+                {
+                    "word": "कटे",
+                    "start": 270.508,
+                    "end": 271.481
+                },
+                {
+                    "word": "ना",
+                    "start": 271.481,
+                    "end": 272.13
+                }
+            ]
+        },
+        {
+            "line_number": 44,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 272.13,
+            "lrclib_next_start": 276.08,
+            "lrclib_gap": 3.95,
+            "extended_gap": false,
+            "acoustic_start": 272.13,
+            "acoustic_end": 276.08,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 272.13,
+                    "end": 272.489
+                },
+                {
+                    "word": "दरा",
+                    "start": 272.489,
+                    "end": 273.028
+                },
+                {
+                    "word": "दम",
+                    "start": 273.028,
+                    "end": 273.387
+                },
+                {
+                    "word": "दरा",
+                    "start": 273.387,
+                    "end": 273.925
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 273.925,
+                    "end": 275.541
+                },
+                {
+                    "word": "दरा",
+                    "start": 275.541,
+                    "end": 276.08
+                }
+            ]
+        },
+        {
+            "line_number": 45,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 276.08,
+            "lrclib_next_start": 279.35,
+            "lrclib_gap": 3.27,
+            "extended_gap": false,
+            "acoustic_start": 276.08,
+            "acoustic_end": 279.35,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 276.08,
+                    "end": 276.377
+                },
+                {
+                    "word": "दरा",
+                    "start": 276.377,
+                    "end": 276.823
+                },
+                {
+                    "word": "दम",
+                    "start": 276.823,
+                    "end": 277.12
+                },
+                {
+                    "word": "दरा",
+                    "start": 277.12,
+                    "end": 277.566
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 277.566,
+                    "end": 278.904
+                },
+                {
+                    "word": "दरा",
+                    "start": 278.904,
+                    "end": 279.35
+                }
+            ]
+        },
+        {
+            "line_number": 46,
+            "text": "दम दरा, दम-दम",
+            "lrclib_start": 279.35,
+            "lrclib_next_start": 281.74,
+            "lrclib_gap": 2.39,
+            "extended_gap": false,
+            "acoustic_start": 279.35,
+            "acoustic_end": 281.74,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 279.35,
+                    "end": 279.828
+                },
+                {
+                    "word": "दरा",
+                    "start": 279.828,
+                    "end": 280.545
+                },
+                {
+                    "word": "दम-दम",
+                    "start": 280.545,
+                    "end": 281.74
+                }
+            ]
+        },
+        {
+            "line_number": 47,
+            "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+            "lrclib_start": 281.74,
+            "lrclib_next_start": 286.2,
+            "lrclib_gap": 4.46,
+            "extended_gap": false,
+            "acoustic_start": 281.74,
+            "acoustic_end": 286.2,
+            "words": [
+                {
+                    "word": "ओ",
+                    "start": 281.74,
+                    "end": 281.952
+                },
+                {
+                    "word": "हम-दम",
+                    "start": 281.952,
+                    "end": 283.014
+                },
+                {
+                    "word": "बिन",
+                    "start": 283.014,
+                    "end": 283.651
+                },
+                {
+                    "word": "तेरे",
+                    "start": 283.651,
+                    "end": 284.501
+                },
+                {
+                    "word": "क्या",
+                    "start": 284.501,
+                    "end": 285.35
+                },
+                {
+                    "word": "जीना",
+                    "start": 285.35,
+                    "end": 286.2
+                }
+            ]
+        },
+        {
+            "line_number": 48,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 286.2,
+            "lrclib_next_start": 289.89,
+            "lrclib_gap": 3.69,
+            "extended_gap": false,
+            "acoustic_start": 286.2,
+            "acoustic_end": 289.89,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 286.2,
+                    "end": 286.535
+                },
+                {
+                    "word": "दरा",
+                    "start": 286.535,
+                    "end": 287.039
+                },
+                {
+                    "word": "दम",
+                    "start": 287.039,
+                    "end": 287.374
+                },
+                {
+                    "word": "दरा",
+                    "start": 287.374,
+                    "end": 287.877
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 287.877,
+                    "end": 289.387
+                },
+                {
+                    "word": "दरा",
+                    "start": 289.387,
+                    "end": 289.89
+                }
+            ]
+        },
+        {
+            "line_number": 49,
+            "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+            "lrclib_start": 289.89,
+            "lrclib_next_start": 293.22,
+            "lrclib_gap": 3.33,
+            "extended_gap": false,
+            "acoustic_start": 289.89,
+            "acoustic_end": 293.22,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 289.89,
+                    "end": 290.193
+                },
+                {
+                    "word": "दरा",
+                    "start": 290.193,
+                    "end": 290.647
+                },
+                {
+                    "word": "दम",
+                    "start": 290.647,
+                    "end": 290.95
+                },
+                {
+                    "word": "दरा",
+                    "start": 290.95,
+                    "end": 291.404
+                },
+                {
+                    "word": "मस्त-मस्त",
+                    "start": 291.404,
+                    "end": 292.766
+                },
+                {
+                    "word": "दरा",
+                    "start": 292.766,
+                    "end": 293.22
+                }
+            ]
+        },
+        {
+            "line_number": 50,
+            "text": "दम दरा, दम-दम",
+            "lrclib_start": 293.22,
+            "lrclib_next_start": 295.38,
+            "lrclib_gap": 2.16,
+            "extended_gap": false,
+            "acoustic_start": 293.22,
+            "acoustic_end": 295.38,
+            "words": [
+                {
+                    "word": "दम",
+                    "start": 293.22,
+                    "end": 293.652
+                },
+                {
+                    "word": "दरा",
+                    "start": 293.652,
+                    "end": 294.3
+                },
+                {
+                    "word": "दम-दम",
+                    "start": 294.3,
+                    "end": 295.38
+                }
+            ]
+        },
+        {
+            "line_number": 51,
+            "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+            "lrclib_start": 295.38,
+            "lrclib_next_start": 308.581,
+            "lrclib_gap": 13.201,
+            "extended_gap": true,
+            "acoustic_start": 295.38,
+            "acoustic_end": 298.642,
+            "words": [
+                {
+                    "word": "ओ",
+                    "start": 295.38,
+                    "end": 295.535
+                },
+                {
+                    "word": "हम-दम",
+                    "start": 295.535,
+                    "end": 296.312
+                },
+                {
+                    "word": "बिन",
+                    "start": 296.312,
+                    "end": 296.778
+                },
+                {
+                    "word": "तेरे",
+                    "start": 296.778,
+                    "end": 297.399
+                },
+                {
+                    "word": "क्या",
+                    "start": 297.399,
+                    "end": 298.021
+                },
+                {
+                    "word": "जीना",
+                    "start": 298.021,
+                    "end": 298.642
+                }
+            ]
+        }
+    ]
+}

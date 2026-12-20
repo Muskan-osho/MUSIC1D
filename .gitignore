@@ -1,0 +1,32 @@
+﻿# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets & local env (all depths)
+.env
+.env.*
+!.env.example
+
+# Generated / audio / job artifacts
+ai-service/api_jobs/
+ai-service/jobs/
+ai-service/processed/
+ai-service/separated/
+ai-service/separated_upload_test/
+ai-service/uploads/
+
+# Build outputs & OS files
+dist/
+build/
+.next/
+*.log
+.DS_Store
+Thumbs.db
+
+# Test & instrument audio stems
+ai-service/instrument-test/
+ai-service/test-audio/*.wav
+ai-service/whisper_test_30s.wav

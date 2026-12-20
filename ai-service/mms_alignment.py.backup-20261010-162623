@@ -1,0 +1,563 @@
+
+import json
+import os
+import re
+from pathlib import Path
+
+import librosa
+import torch
+import torchaudio
+import uroman
+
+
+# ============================================================
+# MUSIC1D - MMS HINDI LYRIC ALIGNMENT
+# ============================================================
+
+BASE_DIR = Path(__file__).resolve().parent
+
+
+def get_configured_path(environment_variable, default_path):
+    configured_value = os.environ.get(
+        environment_variable,
+        default_path
+    )
+
+    path = Path(configured_value)
+
+    if not path.is_absolute():
+        path = BASE_DIR / path
+
+    return path
+
+
+LYRICS_FILE = get_configured_path(
+    "MUSIC1D_LYRICS_FILE",
+    "lyrics.json"
+)
+
+ACOUSTIC_FILE = get_configured_path(
+    "MUSIC1D_WORD_TIMESTAMPS_FILE",
+    "word_timestamps.json"
+)
+
+AUDIO_FILE = get_configured_path(
+    "MUSIC1D_VOCALS_FILE",
+    "separated/htdemucs/test-song/vocals.wav"
+)
+
+OUTPUT_FILE = get_configured_path(
+    "MUSIC1D_MMS_OUTPUT_FILE",
+    "mms_word_timestamps.json"
+)
+
+
+# ============================================================
+# TEST MODE
+# ============================================================
+
+TEST_LINES = 51
+
+
+# ============================================================
+# VALIDATE INPUT FILES
+# ============================================================
+
+for input_file in (
+    LYRICS_FILE,
+    ACOUSTIC_FILE,
+    AUDIO_FILE
+):
+    if not input_file.is_file():
+        raise FileNotFoundError(
+            f"Required input file not found: {input_file}"
+        )
+
+
+OUTPUT_FILE.parent.mkdir(
+    parents=True,
+    exist_ok=True
+)
+
+
+# ============================================================
+# LOAD LYRICS
+# ============================================================
+
+with open(
+    LYRICS_FILE,
+    "r",
+    encoding="utf-8"
+) as f:
+    lyrics_data = json.load(f)
+
+
+lyrics = lyrics_data["lines"]
+
+
+print("=" * 60)
+print("MUSIC1D - MMS HINDI LYRIC ALIGNMENT")
+print("=" * 60)
+
+print(f"Lyrics file: {LYRICS_FILE}")
+print(f"Acoustic file: {ACOUSTIC_FILE}")
+print(f"Vocal file: {AUDIO_FILE}")
+print(f"Output file: {OUTPUT_FILE}")
+print(f"Lyric lines: {len(lyrics)}")
+
+
+# ============================================================
+# LOAD ACOUSTIC TIMINGS
+# ============================================================
+
+with open(
+    ACOUSTIC_FILE,
+    "r",
+    encoding="utf-8"
+) as f:
+    acoustic_data = json.load(f)
+
+
+acoustic_lines = acoustic_data["lines"]
+
+print(f"Acoustic lines: {len(acoustic_lines)}")
+
+
+# ============================================================
+# VALIDATE LINE COUNTS
+# ============================================================
+
+if len(lyrics) != len(acoustic_lines):
+    raise ValueError(
+        "Lyrics and acoustic alignment have different line counts: "
+        f"{len(lyrics)} lyrics lines versus "
+        f"{len(acoustic_lines)} acoustic lines. "
+        "Make sure both files belong to the same song."
+    )
+
+
+# ============================================================
+# UROMAN
+# ============================================================
+
+uro = uroman.Uroman()
+
+print("uroman ready")
+
+
+# ============================================================
+# CLEAN ROMANIZED WORD
+# ============================================================
+
+def clean_mms_word(word):
+    word = word.lower()
+    word = re.sub(r"[^a-z]+", "", word)
+    return word
+
+
+# ============================================================
+# ROMANIZE ONE WORD
+# ============================================================
+
+def romanize_word(word):
+    result = uro.romanize_string(
+        word,
+        lcode="hin"
+    )
+
+    return result.strip()
+
+
+# ============================================================
+# PREPARE LINE
+# ============================================================
+
+def prepare_line(text):
+    original_words = text.split()
+
+    display_words = []
+    alignment_words = []
+
+    for original_word in original_words:
+        romanized = romanize_word(original_word)
+
+        if not romanized:
+            continue
+
+        parts = romanized.split()
+        clean_parts = []
+
+        for part in parts:
+            clean_part = clean_mms_word(part)
+
+            if clean_part:
+                clean_parts.append(clean_part)
+
+        if not clean_parts:
+            continue
+
+        combined = "".join(clean_parts)
+
+        display_words.append(original_word)
+        alignment_words.append(combined)
+
+    return display_words, alignment_words
+
+
+# ============================================================
+# LOAD MMS MODEL
+# ============================================================
+
+device = torch.device("cpu")
+
+print("Device:", device)
+print("Loading MMS model...")
+
+bundle = torchaudio.pipelines.MMS_FA
+
+model = bundle.get_model().to(device)
+model.eval()
+
+print("MMS model ready")
+
+tokenizer = bundle.get_tokenizer()
+aligner = bundle.get_aligner()
+
+print("MMS tokenizer ready")
+print("MMS aligner ready")
+
+
+# ============================================================
+# LOAD VOCALS
+# ============================================================
+
+print()
+print("Loading vocals...")
+
+audio, original_sample_rate = librosa.load(
+    AUDIO_FILE,
+    sr=None,
+    mono=True
+)
+
+if len(audio) == 0:
+    raise ValueError(
+        f"The vocal file contains no audio: {AUDIO_FILE}"
+    )
+
+print(f"Original sample rate: {original_sample_rate} Hz")
+
+mms_sample_rate = bundle.sample_rate
+
+print(f"MMS sample rate: {mms_sample_rate} Hz")
+print(f"Audio samples: {len(audio)}")
+
+
+# ============================================================
+# RESAMPLE AUDIO
+# ============================================================
+
+if original_sample_rate != mms_sample_rate:
+    print("Resampling vocals for MMS...")
+
+    audio = librosa.resample(
+        audio,
+        orig_sr=original_sample_rate,
+        target_sr=mms_sample_rate
+    )
+
+sample_rate = mms_sample_rate
+
+print(f"Final sample rate: {sample_rate} Hz")
+
+
+# ============================================================
+# CREATE TORCH WAVEFORM
+# ============================================================
+
+waveform = torch.from_numpy(
+    audio
+).float().unsqueeze(0)
+
+
+# ============================================================
+# ALIGN ONE LYRIC LINE
+# ============================================================
+
+def align_line(text, start, end):
+
+    display_words, roman_words = prepare_line(text)
+
+    if not roman_words:
+        return []
+
+    audio_duration = waveform.shape[1] / sample_rate
+
+    start = max(0.0, float(start))
+    end = min(float(end), audio_duration)
+
+    if end <= start:
+        return []
+
+    context_padding = 0.40
+
+    context_start_seconds = max(
+        0.0,
+        start - context_padding
+    )
+
+    context_end_seconds = min(
+        audio_duration,
+        end + context_padding
+    )
+
+    sample_start = int(
+        context_start_seconds * sample_rate
+    )
+
+    sample_end = int(
+        context_end_seconds * sample_rate
+    )
+
+    audio_chunk = waveform[:, sample_start:sample_end]
+
+    if audio_chunk.numel() == 0:
+        return []
+
+    # MMS model
+    with torch.inference_mode():
+        emissions, _ = model(audio_chunk)
+
+    # Tokenize romanized words
+    tokenized = tokenizer(roman_words)
+
+    total_tokens = sum(
+        len(word_tokens)
+        for word_tokens in tokenized
+    )
+
+    print(f"   MMS tokens: {total_tokens}")
+
+    # Forced alignment
+    try:
+        token_spans = aligner(
+            emissions[0],
+            tokenized
+        )
+
+    except Exception as error:
+        print("Alignment error:", error)
+        return []
+
+    num_frames = emissions.shape[1]
+
+    chunk_duration = (
+        audio_chunk.shape[1] / sample_rate
+    )
+
+    seconds_per_frame = (
+        chunk_duration / num_frames
+    )
+
+    words = []
+
+    for word_index, spans in enumerate(token_spans):
+
+        if word_index >= len(display_words):
+            break
+
+        if not spans:
+            continue
+
+        frame_start = spans[0].start
+        frame_end = spans[-1].end
+
+        raw_start = (
+            context_start_seconds
+            + frame_start * seconds_per_frame
+        )
+
+        raw_end = (
+            context_start_seconds
+            + frame_end * seconds_per_frame
+        )
+
+        word_start = max(start, raw_start)
+        word_end = min(end, raw_end)
+
+        if word_end < word_start:
+            word_end = word_start
+
+        scores = [
+            float(span.score)
+            for span in spans
+        ]
+
+        average_score = (
+            sum(scores) / len(scores)
+            if scores
+            else 0.0
+        )
+
+        words.append({
+            "word": display_words[word_index],
+            "romanized": roman_words[word_index],
+            "start": round(word_start, 3),
+            "end": round(word_end, 3),
+            "score": round(average_score, 4)
+        })
+
+    return words
+
+
+# ============================================================
+# PROCESS LYRICS
+# ============================================================
+
+results = []
+
+total_words = 0
+successful_lines = 0
+
+lines_to_process = min(
+    TEST_LINES,
+    len(lyrics)
+)
+
+print()
+print(f"Lines to process: {lines_to_process}")
+print()
+
+
+# ============================================================
+# MAIN LOOP
+# ============================================================
+
+for index in range(lines_to_process):
+
+    lyric = lyrics[index]
+    acoustic_line = acoustic_lines[index]
+
+    text = lyric.get("text", "")
+
+    # Use the corresponding acoustic timing for this line.
+    start = float(
+        acoustic_line.get(
+            "start",
+            lyric.get("start", 0)
+        )
+    )
+
+    end = float(
+        acoustic_line.get(
+            "end",
+            lyric.get("end", start)
+        )
+    )
+
+    print(
+        f"{index + 1:02d}/{len(lyrics):02d} "
+        f"{start:.2f} -> {end:.2f}"
+    )
+
+    duration = end - start
+
+    if duration > 20:
+        print("   [EXTENDED GAP]")
+
+    words = align_line(
+        text,
+        start,
+        end
+    )
+
+    if words:
+        average_score = (
+            sum(word["score"] for word in words)
+            / len(words)
+        )
+    else:
+        average_score = 0.0
+
+    results.append({
+        "line_number": index + 1,
+        "text": text,
+        "start": start,
+        "end": end,
+        "words": words,
+        "average_score": round(average_score, 4)
+    })
+
+    if words:
+        successful_lines += 1
+        total_words += len(words)
+
+    display_romanized = romanize_word(text)
+
+    print(f"   Romanized: {display_romanized}")
+    print(f"   Aligned words: {len(words)}")
+    print(f"   Avg score: {average_score:.3f}")
+
+    for word in words:
+        print(
+            f"      {word['word']} "
+            f"{word['start']:.3f} -> "
+            f"{word['end']:.3f} "
+            f"(score {word['score']:.3f})"
+        )
+
+    print()
+
+
+# ============================================================
+# OUTPUT JSON
+# ============================================================
+
+output = {
+    "song": lyrics_data.get("title", "Unknown"),
+    "artist": lyrics_data.get("artist", "Unknown"),
+    "album": lyrics_data.get("album", "Unknown"),
+    "method": "MMS forced alignment with Hindi romanization",
+    "model": "MMS_FA",
+    "sample_rate": sample_rate,
+    "audio_file": str(AUDIO_FILE),
+    "lyrics_file": str(LYRICS_FILE),
+    "acoustic_file": str(ACOUSTIC_FILE),
+    "lines_processed": lines_to_process,
+    "total_lyrics_lines": len(lyrics),
+    "successful_lines": successful_lines,
+    "total_aligned_words": total_words,
+    "production_ready": False,
+    "lines": results
+}
+
+
+# ============================================================
+# WRITE OUTPUT
+# ============================================================
+
+with open(
+    OUTPUT_FILE,
+    "w",
+    encoding="utf-8"
+) as f:
+    json.dump(
+        output,
+        f,
+        ensure_ascii=False,
+        indent=2
+    )
+
+
+# ============================================================
+# FINAL SUMMARY
+# ============================================================
+
+print("=" * 60)
+print(f"Lines processed: {lines_to_process}")
+print(f"Successful: {successful_lines}")
+print(f"Aligned words: {total_words}")
+print(f"Output: {OUTPUT_FILE}")
+print("Production ready: NO")
+print("=" * 60)
+

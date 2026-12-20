@@ -1,0 +1,2584 @@
+{
+  "song": "Tere Bina",
+  "artist": "A. R. Rahman",
+  "album": "Guru",
+  "method": "MMS forced alignment with Hindi romanization",
+  "model": "MMS_FA",
+  "sample_rate": 16000,
+  "audio_file": "D:\\app\\Music1D\\ai-service\\separated_upload_test\\htdemucs\\test-song\\vocals.wav",
+  "lyrics_file": "D:\\app\\Music1D\\ai-service\\lyrics.json",
+  "acoustic_file": "D:\\app\\Music1D\\ai-service\\word_timestamps_upload_test.json",
+  "lines_processed": 51,
+  "total_lyrics_lines": 51,
+  "successful_lines": 51,
+  "total_aligned_words": 301,
+  "production_ready": false,
+  "lines": [
+    {
+      "line_number": 1,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 0.33,
+      "end": 4.11,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 0.33,
+          "end": 0.541,
+          "score": 0.5734
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 0.722,
+          "end": 1.122,
+          "score": 0.6871
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 1.143,
+          "end": 1.383,
+          "score": 0.8288
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 1.563,
+          "end": 2.004,
+          "score": 0.6479
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 2.004,
+          "end": 3.087,
+          "score": 0.4915
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 3.227,
+          "end": 3.728,
+          "score": 0.8421
+        }
+      ],
+      "average_score": 0.6785
+    },
+    {
+      "line_number": 2,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 4.11,
+      "end": 7.71,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 4.11,
+          "end": 4.11,
+          "score": 0.0505
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 4.11,
+          "end": 4.393,
+          "score": 0.305
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 4.514,
+          "end": 4.715,
+          "score": 0.192
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 4.895,
+          "end": 5.297,
+          "score": 0.1387
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 5.317,
+          "end": 6.442,
+          "score": 0.271
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 6.583,
+          "end": 6.904,
+          "score": 0.2083
+        }
+      ],
+      "average_score": 0.1943
+    },
+    {
+      "line_number": 3,
+      "text": "दम दरा, दम-दम",
+      "start": 7.71,
+      "end": 9.88,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 7.792,
+          "end": 8.012,
+          "score": 0.0422
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 8.193,
+          "end": 9.337,
+          "score": 0.0446
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 9.437,
+          "end": 9.88,
+          "score": 0.5225
+        }
+      ],
+      "average_score": 0.2031
+    },
+    {
+      "line_number": 4,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 9.88,
+      "end": 14.4,
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 9.88,
+          "end": 9.88,
+          "score": 0.0001
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 9.88,
+          "end": 10.082,
+          "score": 0.7126
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 10.283,
+          "end": 10.544,
+          "score": 0.548
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 10.685,
+          "end": 11.046,
+          "score": 0.588
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 11.186,
+          "end": 11.467,
+          "score": 0.6108
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 11.588,
+          "end": 14.158,
+          "score": 0.7057
+        }
+      ],
+      "average_score": 0.5275
+    },
+    {
+      "line_number": 5,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 14.4,
+      "end": 17.65,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 14.4,
+          "end": 14.682,
+          "score": 0.2148
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 14.882,
+          "end": 15.423,
+          "score": 0.2219
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 15.544,
+          "end": 15.945,
+          "score": 0.1214
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 16.045,
+          "end": 16.306,
+          "score": 0.167
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 16.306,
+          "end": 17.068,
+          "score": 0.1195
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 17.388,
+          "end": 17.65,
+          "score": 0.13
+        }
+      ],
+      "average_score": 0.1624
+    },
+    {
+      "line_number": 6,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 17.65,
+      "end": 20.95,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 17.65,
+          "end": 17.65,
+          "score": 0.1251
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 17.65,
+          "end": 17.833,
+          "score": 0.1051
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 17.833,
+          "end": 17.994,
+          "score": 0.1677
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 18.235,
+          "end": 18.556,
+          "score": 0.1303
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 18.657,
+          "end": 20.003,
+          "score": 0.1684
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 20.144,
+          "end": 20.95,
+          "score": 0.1127
+        }
+      ],
+      "average_score": 0.1349
+    },
+    {
+      "line_number": 7,
+      "text": "दम दरा, दम-दम",
+      "start": 20.95,
+      "end": 23.25,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 21.134,
+          "end": 21.476,
+          "score": 0.1167
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 21.536,
+          "end": 22.865,
+          "score": 0.2437
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 23.046,
+          "end": 23.25,
+          "score": 0.2322
+        }
+      ],
+      "average_score": 0.1975
+    },
+    {
+      "line_number": 8,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 23.25,
+      "end": 28.05,
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 23.25,
+          "end": 23.25,
+          "score": 0.001
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 23.25,
+          "end": 23.412,
+          "score": 0.3335
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 23.613,
+          "end": 23.874,
+          "score": 0.4492
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 24.034,
+          "end": 24.375,
+          "score": 0.4982
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 24.496,
+          "end": 24.777,
+          "score": 0.4611
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 24.917,
+          "end": 28.05,
+          "score": 0.3949
+        }
+      ],
+      "average_score": 0.3563
+    },
+    {
+      "line_number": 9,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "start": 28.05,
+      "end": 34.28,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 28.05,
+          "end": 28.05,
+          "score": 0.082
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 28.05,
+          "end": 28.131,
+          "score": 0.3562
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "romanized": "besvaadiibesvaadii",
+          "start": 28.191,
+          "end": 29.833,
+          "score": 0.3262
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 29.893,
+          "end": 30.955,
+          "score": 0.2171
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 30.995,
+          "end": 31.015,
+          "score": 0.329
+        },
+        {
+          "word": "सजना",
+          "romanized": "sajanaa",
+          "start": 31.115,
+          "end": 31.876,
+          "score": 0.4257
+        }
+      ],
+      "average_score": 0.2894
+    },
+    {
+      "line_number": 10,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना, हो",
+      "start": 34.28,
+      "end": 41.12,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 34.28,
+          "end": 34.341,
+          "score": 0.5605
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 34.441,
+          "end": 34.802,
+          "score": 0.5112
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "romanized": "besvaadiibesvaadii",
+          "start": 34.843,
+          "end": 36.527,
+          "score": 0.6159
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 36.547,
+          "end": 37.57,
+          "score": 0.3874
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 37.61,
+          "end": 37.63,
+          "score": 0.6928
+        },
+        {
+          "word": "सजना,",
+          "romanized": "sajanaa",
+          "start": 37.75,
+          "end": 38.532,
+          "score": 0.6605
+        },
+        {
+          "word": "हो",
+          "romanized": "ho",
+          "start": 39.595,
+          "end": 40.778,
+          "score": 0.0885
+        }
+      ],
+      "average_score": 0.5024
+    },
+    {
+      "line_number": 11,
+      "text": "रूखी रे, वो रूखी रे, काटूँ रे काटे कटेना",
+      "start": 41.12,
+      "end": 50.82,
+      "words": [
+        {
+          "word": "रूखी",
+          "romanized": "ruukhii",
+          "start": 41.12,
+          "end": 41.201,
+          "score": 0.5316
+        },
+        {
+          "word": "रे,",
+          "romanized": "re",
+          "start": 41.321,
+          "end": 41.421,
+          "score": 0.8026
+        },
+        {
+          "word": "वो",
+          "romanized": "vo",
+          "start": 41.742,
+          "end": 41.842,
+          "score": 0.7234
+        },
+        {
+          "word": "रूखी",
+          "romanized": "ruukhii",
+          "start": 41.982,
+          "end": 42.684,
+          "score": 0.546
+        },
+        {
+          "word": "रे,",
+          "romanized": "re",
+          "start": 42.844,
+          "end": 42.944,
+          "score": 0.7644
+        },
+        {
+          "word": "काटूँ",
+          "romanized": "kaattuum",
+          "start": 44.046,
+          "end": 44.587,
+          "score": 0.5694
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 44.627,
+          "end": 44.728,
+          "score": 0.88
+        },
+        {
+          "word": "काटे",
+          "romanized": "kaatte",
+          "start": 44.948,
+          "end": 45.369,
+          "score": 0.826
+        },
+        {
+          "word": "कटेना",
+          "romanized": "kattenaa",
+          "start": 46.311,
+          "end": 47.473,
+          "score": 0.7384
+        }
+      ],
+      "average_score": 0.7091
+    },
+    {
+      "line_number": 12,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "start": 50.82,
+      "end": 57.23,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 50.82,
+          "end": 51.021,
+          "score": 0.4088
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 51.121,
+          "end": 51.481,
+          "score": 0.356
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "romanized": "besvaadiibesvaadii",
+          "start": 51.522,
+          "end": 53.184,
+          "score": 0.4804
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 53.224,
+          "end": 54.265,
+          "score": 0.336
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 54.285,
+          "end": 54.305,
+          "score": 0.3278
+        },
+        {
+          "word": "सजना",
+          "romanized": "sajanaa",
+          "start": 54.446,
+          "end": 55.227,
+          "score": 0.4903
+        }
+      ],
+      "average_score": 0.3999
+    },
+    {
+      "line_number": 13,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "start": 57.23,
+      "end": 63.98,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 57.371,
+          "end": 57.691,
+          "score": 0.6441
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 57.791,
+          "end": 58.172,
+          "score": 0.7824
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "romanized": "besvaadiibesvaadii",
+          "start": 58.212,
+          "end": 59.954,
+          "score": 0.7078
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 60.054,
+          "end": 60.975,
+          "score": 0.5736
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 61.036,
+          "end": 61.056,
+          "score": 0.3896
+        },
+        {
+          "word": "सजना",
+          "romanized": "sajanaa",
+          "start": 61.156,
+          "end": 63.739,
+          "score": 0.7512
+        }
+      ],
+      "average_score": 0.6414
+    },
+    {
+      "line_number": 14,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 63.98,
+      "end": 67.63,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 63.98,
+          "end": 63.98,
+          "score": 0.0391
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 64.061,
+          "end": 64.482,
+          "score": 0.0652
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 64.482,
+          "end": 64.682,
+          "score": 0.0584
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 64.883,
+          "end": 65.344,
+          "score": 0.0784
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 65.344,
+          "end": 66.426,
+          "score": 0.1116
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 66.547,
+          "end": 67.489,
+          "score": 0.1436
+        }
+      ],
+      "average_score": 0.0827
+    },
+    {
+      "line_number": 15,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 67.63,
+      "end": 70.71,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 67.63,
+          "end": 67.63,
+          "score": 0.0777
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 67.63,
+          "end": 67.813,
+          "score": 0.084
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 67.813,
+          "end": 68.034,
+          "score": 0.1723
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 68.215,
+          "end": 68.657,
+          "score": 0.1064
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 68.657,
+          "end": 69.763,
+          "score": 0.235
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 69.904,
+          "end": 70.71,
+          "score": 0.1471
+        }
+      ],
+      "average_score": 0.1371
+    },
+    {
+      "line_number": 16,
+      "text": "दम दरा, दम-दम",
+      "start": 70.71,
+      "end": 72.92,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 71.534,
+          "end": 71.755,
+          "score": 0.1286
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 72.337,
+          "end": 72.798,
+          "score": 0.0905
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 72.798,
+          "end": 72.92,
+          "score": 0.3023
+        }
+      ],
+      "average_score": 0.1738
+    },
+    {
+      "line_number": 17,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 72.92,
+      "end": 77.63,
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 72.92,
+          "end": 72.92,
+          "score": 0.7563
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 72.92,
+          "end": 73.402,
+          "score": 0.78
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 73.602,
+          "end": 73.882,
+          "score": 0.5777
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 74.043,
+          "end": 74.403,
+          "score": 0.6251
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 74.504,
+          "end": 74.784,
+          "score": 0.7453
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 74.924,
+          "end": 77.048,
+          "score": 0.6726
+        }
+      ],
+      "average_score": 0.6928
+    },
+    {
+      "line_number": 18,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 77.63,
+      "end": 81.58,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 77.63,
+          "end": 77.63,
+          "score": 0.0826
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 77.63,
+          "end": 77.811,
+          "score": 0.2537
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 77.811,
+          "end": 78.052,
+          "score": 0.3199
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 78.232,
+          "end": 78.673,
+          "score": 0.2579
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 78.673,
+          "end": 79.755,
+          "score": 0.3174
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 79.876,
+          "end": 80.397,
+          "score": 0.2306
+        }
+      ],
+      "average_score": 0.2437
+    },
+    {
+      "line_number": 19,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 81.58,
+      "end": 84.87,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 81.581,
+          "end": 81.741,
+          "score": 0.0459
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 81.802,
+          "end": 82.162,
+          "score": 0.2732
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 82.343,
+          "end": 82.604,
+          "score": 0.2679
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 83.245,
+          "end": 83.466,
+          "score": 0.1586
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 83.466,
+          "end": 84.368,
+          "score": 0.2247
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 84.468,
+          "end": 84.87,
+          "score": 0.3063
+        }
+      ],
+      "average_score": 0.2128
+    },
+    {
+      "line_number": 20,
+      "text": "दम दरा, दम-दम",
+      "start": 84.87,
+      "end": 86.55,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 84.87,
+          "end": 85.438,
+          "score": 0.0713
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 85.438,
+          "end": 86.023,
+          "score": 0.0316
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 86.103,
+          "end": 86.55,
+          "score": 0.3235
+        }
+      ],
+      "average_score": 0.1421
+    },
+    {
+      "line_number": 21,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 86.55,
+      "end": 129.59,
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 95.954,
+          "end": 95.974,
+          "score": 0.0318
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 96.155,
+          "end": 97.095,
+          "score": 0.4034
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 97.615,
+          "end": 97.855,
+          "score": 0.2266
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 99.556,
+          "end": 99.916,
+          "score": 0.1738
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 99.976,
+          "end": 100.437,
+          "score": 0.5122
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 100.917,
+          "end": 106.879,
+          "score": 0.2573
+        }
+      ],
+      "average_score": 0.2675
+    },
+    {
+      "line_number": 22,
+      "text": "ना जा चकरी के मारे, ना जा सौतन पुकारे",
+      "start": 129.59,
+      "end": 137.53,
+      "words": [
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 129.59,
+          "end": 129.671,
+          "score": 0.663
+        },
+        {
+          "word": "जा",
+          "romanized": "jaa",
+          "start": 129.811,
+          "end": 130.132,
+          "score": 0.6518
+        },
+        {
+          "word": "चकरी",
+          "romanized": "cakarii",
+          "start": 130.673,
+          "end": 131.555,
+          "score": 0.6208
+        },
+        {
+          "word": "के",
+          "romanized": "ke",
+          "start": 131.636,
+          "end": 131.736,
+          "score": 0.9449
+        },
+        {
+          "word": "मारे,",
+          "romanized": "maare",
+          "start": 131.916,
+          "end": 132.478,
+          "score": 0.758
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 132.818,
+          "end": 133.019,
+          "score": 0.7019
+        },
+        {
+          "word": "जा",
+          "romanized": "jaa",
+          "start": 133.159,
+          "end": 133.46,
+          "score": 0.6557
+        },
+        {
+          "word": "सौतन",
+          "romanized": "sautan",
+          "start": 134.242,
+          "end": 134.903,
+          "score": 0.3507
+        },
+        {
+          "word": "पुकारे",
+          "romanized": "pukaare",
+          "start": 135.023,
+          "end": 135.765,
+          "score": 0.7405
+        }
+      ],
+      "average_score": 0.6764
+    },
+    {
+      "line_number": 23,
+      "text": "सावन आएगा तो पूछेगा ना जा रेे",
+      "start": 137.53,
+      "end": 145.37,
+      "words": [
+        {
+          "word": "सावन",
+          "romanized": "saavan",
+          "start": 137.53,
+          "end": 137.53,
+          "score": 0.0236
+        },
+        {
+          "word": "आएगा",
+          "romanized": "aaegaa",
+          "start": 137.53,
+          "end": 138.233,
+          "score": 0.2721
+        },
+        {
+          "word": "तो",
+          "romanized": "to",
+          "start": 138.353,
+          "end": 138.473,
+          "score": 0.3346
+        },
+        {
+          "word": "पूछेगा",
+          "romanized": "puuchegaa",
+          "start": 138.633,
+          "end": 139.776,
+          "score": 0.3387
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 140.859,
+          "end": 141.099,
+          "score": 0.46
+        },
+        {
+          "word": "जा",
+          "romanized": "jaa",
+          "start": 141.961,
+          "end": 142.402,
+          "score": 0.4068
+        },
+        {
+          "word": "रेे",
+          "romanized": "ree",
+          "start": 142.803,
+          "end": 144.968,
+          "score": 0.6353
+        }
+      ],
+      "average_score": 0.353
+    },
+    {
+      "line_number": 24,
+      "text": "फीकी-फीकी बेस्वादी ये रतीयाँ",
+      "start": 145.37,
+      "end": 148.26,
+      "words": [
+        {
+          "word": "फीकी-फीकी",
+          "romanized": "phiikiiphiikii",
+          "start": 145.37,
+          "end": 145.692,
+          "score": 0.0359
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 145.692,
+          "end": 146.514,
+          "score": 0.1347
+        },
+        {
+          "word": "ये",
+          "romanized": "ye",
+          "start": 146.534,
+          "end": 146.635,
+          "score": 0.0616
+        },
+        {
+          "word": "रतीयाँ",
+          "romanized": "ratiiyaam",
+          "start": 146.795,
+          "end": 148.26,
+          "score": 0.1644
+        }
+      ],
+      "average_score": 0.0991
+    },
+    {
+      "line_number": 25,
+      "text": "काटूँ रे कटे ना, कटे ना",
+      "start": 148.26,
+      "end": 151.65,
+      "words": [
+        {
+          "word": "काटूँ",
+          "romanized": "kaattuum",
+          "start": 148.26,
+          "end": 148.542,
+          "score": 0.3563
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 148.662,
+          "end": 148.762,
+          "score": 0.0033
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 149.263,
+          "end": 149.584,
+          "score": 0.796
+        },
+        {
+          "word": "ना,",
+          "romanized": "naa",
+          "start": 149.865,
+          "end": 150.727,
+          "score": 0.7902
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 150.867,
+          "end": 151.469,
+          "score": 0.394
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 151.749,
+          "end": 151.749,
+          "score": 0.7864
+        }
+      ],
+      "average_score": 0.521
+    },
+    {
+      "line_number": 26,
+      "text": "अब तेरे बिना सजना-सजना काटे कटे ना",
+      "start": 151.65,
+      "end": 157.03,
+      "words": [
+        {
+          "word": "अब",
+          "romanized": "ab",
+          "start": 151.65,
+          "end": 151.65,
+          "score": 0.0141
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 151.65,
+          "end": 151.65,
+          "score": 0.4104
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 151.65,
+          "end": 151.892,
+          "score": 0.6502
+        },
+        {
+          "word": "सजना-सजना",
+          "romanized": "sajanaasajanaa",
+          "start": 151.952,
+          "end": 153.437,
+          "score": 0.6976
+        },
+        {
+          "word": "काटे",
+          "romanized": "kaatte",
+          "start": 153.598,
+          "end": 154.119,
+          "score": 0.817
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 154.681,
+          "end": 155.042,
+          "score": 0.7044
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 155.263,
+          "end": 155.504,
+          "score": 0.3202
+        }
+      ],
+      "average_score": 0.5163
+    },
+    {
+      "line_number": 27,
+      "text": "कटे ना, कटे ना तेरे बिना",
+      "start": 157.03,
+      "end": 161.85,
+      "words": [
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 157.353,
+          "end": 157.654,
+          "score": 0.259
+        },
+        {
+          "word": "ना,",
+          "romanized": "naa",
+          "start": 157.754,
+          "end": 157.915,
+          "score": 0.1511
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 157.975,
+          "end": 158.276,
+          "score": 0.2022
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 158.396,
+          "end": 159.32,
+          "score": 0.2324
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 160.704,
+          "end": 161.046,
+          "score": 0.1733
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 161.146,
+          "end": 161.85,
+          "score": 0.2434
+        }
+      ],
+      "average_score": 0.2102
+    },
+    {
+      "line_number": 28,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना, हो",
+      "start": 161.85,
+      "end": 167.94,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 161.85,
+          "end": 161.85,
+          "score": 0.0076
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 161.85,
+          "end": 161.85,
+          "score": 0.0183
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 161.85,
+          "end": 162.331,
+          "score": 0.323
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 162.351,
+          "end": 163.152,
+          "score": 0.3643
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 163.193,
+          "end": 164.294,
+          "score": 0.1773
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 164.334,
+          "end": 164.354,
+          "score": 0.3064
+        },
+        {
+          "word": "सजना,",
+          "romanized": "sajanaa",
+          "start": 164.454,
+          "end": 165.235,
+          "score": 0.379
+        },
+        {
+          "word": "हो",
+          "romanized": "ho",
+          "start": 166.317,
+          "end": 166.718,
+          "score": 0.0571
+        }
+      ],
+      "average_score": 0.2041
+    },
+    {
+      "line_number": 29,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 167.94,
+      "end": 171.2,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 167.94,
+          "end": 167.942,
+          "score": 0.094
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 168.022,
+          "end": 168.404,
+          "score": 0.128
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 168.444,
+          "end": 168.545,
+          "score": 0.0848
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 168.666,
+          "end": 169.128,
+          "score": 0.102
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 169.269,
+          "end": 170.414,
+          "score": 0.0965
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 170.736,
+          "end": 171.2,
+          "score": 0.1188
+        }
+      ],
+      "average_score": 0.104
+    },
+    {
+      "line_number": 30,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 171.2,
+      "end": 174.66,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 171.2,
+          "end": 171.2,
+          "score": 0.0232
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 171.2,
+          "end": 171.2,
+          "score": 0.0435
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 171.2,
+          "end": 171.463,
+          "score": 0.0475
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 171.523,
+          "end": 171.885,
+          "score": 0.1933
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 171.986,
+          "end": 174.136,
+          "score": 0.2758
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 174.256,
+          "end": 174.66,
+          "score": 0.153
+        }
+      ],
+      "average_score": 0.1227
+    },
+    {
+      "line_number": 31,
+      "text": "दम दरा, दम-दम",
+      "start": 174.66,
+      "end": 176.87,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 174.862,
+          "end": 176.327,
+          "score": 0.4395
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 176.347,
+          "end": 176.528,
+          "score": 0.0063
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 176.528,
+          "end": 176.87,
+          "score": 0.3226
+        }
+      ],
+      "average_score": 0.2561
+    },
+    {
+      "line_number": 32,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 176.87,
+      "end": 204.71,
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 176.87,
+          "end": 176.87,
+          "score": 0.0169
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 176.87,
+          "end": 176.87,
+          "score": 0.0649
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 176.95,
+          "end": 177.17,
+          "score": 0.1148
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 177.371,
+          "end": 177.691,
+          "score": 0.0686
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 178.231,
+          "end": 190.14,
+          "score": 0.0207
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 199.066,
+          "end": 204.71,
+          "score": 0.0498
+        }
+      ],
+      "average_score": 0.0559
+    },
+    {
+      "line_number": 33,
+      "text": "तेरे बिना, तेरे बिना चाँद का सोना खोटा रे",
+      "start": 204.71,
+      "end": 216.38,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 204.71,
+          "end": 204.71,
+          "score": 0.0322
+        },
+        {
+          "word": "बिना,",
+          "romanized": "binaa",
+          "start": 204.71,
+          "end": 206.992,
+          "score": 0.1565
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 209.034,
+          "end": 209.514,
+          "score": 0.2353
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 209.674,
+          "end": 210.155,
+          "score": 0.2175
+        },
+        {
+          "word": "चाँद",
+          "romanized": "caamd",
+          "start": 210.315,
+          "end": 211.376,
+          "score": 0.1717
+        },
+        {
+          "word": "का",
+          "romanized": "kaa",
+          "start": 211.676,
+          "end": 211.856,
+          "score": 0.1648
+        },
+        {
+          "word": "सोना",
+          "romanized": "sonaa",
+          "start": 211.936,
+          "end": 212.657,
+          "score": 0.2213
+        },
+        {
+          "word": "खोटा",
+          "romanized": "khottaa",
+          "start": 213.057,
+          "end": 213.597,
+          "score": 0.2012
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 213.657,
+          "end": 213.778,
+          "score": 0.2593
+        }
+      ],
+      "average_score": 0.1844
+    },
+    {
+      "line_number": 34,
+      "text": "पीली-पीली धूल उड़ावे वे झूटा रे",
+      "start": 216.38,
+      "end": 222.75,
+      "words": [
+        {
+          "word": "पीली-पीली",
+          "romanized": "piiliipiilii",
+          "start": 216.38,
+          "end": 216.841,
+          "score": 0.2943
+        },
+        {
+          "word": "धूल",
+          "romanized": "dhuul",
+          "start": 216.941,
+          "end": 218.063,
+          "score": 0.1474
+        },
+        {
+          "word": "उड़ावे",
+          "romanized": "uddaave",
+          "start": 218.343,
+          "end": 219.144,
+          "score": 0.4141
+        },
+        {
+          "word": "वे",
+          "romanized": "ve",
+          "start": 219.225,
+          "end": 219.265,
+          "score": 0.0336
+        },
+        {
+          "word": "झूटा",
+          "romanized": "jhuuttaa",
+          "start": 219.705,
+          "end": 220.246,
+          "score": 0.6221
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 220.326,
+          "end": 220.426,
+          "score": 0.7025
+        }
+      ],
+      "average_score": 0.369
+    },
+    {
+      "line_number": 35,
+      "text": "तेरे संग सोना पीतल, तेरे संग कीकर पीपल",
+      "start": 222.75,
+      "end": 229.11,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 222.75,
+          "end": 222.771,
+          "score": 0.4981
+        },
+        {
+          "word": "संग",
+          "romanized": "samg",
+          "start": 223.253,
+          "end": 223.473,
+          "score": 0.1957
+        },
+        {
+          "word": "सोना",
+          "romanized": "sonaa",
+          "start": 223.593,
+          "end": 224.255,
+          "score": 0.7068
+        },
+        {
+          "word": "पीतल,",
+          "romanized": "piital",
+          "start": 224.456,
+          "end": 225.058,
+          "score": 0.5367
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 225.699,
+          "end": 226.121,
+          "score": 0.6613
+        },
+        {
+          "word": "संग",
+          "romanized": "samg",
+          "start": 226.341,
+          "end": 226.762,
+          "score": 0.6298
+        },
+        {
+          "word": "कीकर",
+          "romanized": "kiikar",
+          "start": 227.023,
+          "end": 227.645,
+          "score": 0.7252
+        },
+        {
+          "word": "पीपल",
+          "romanized": "piipal",
+          "start": 227.805,
+          "end": 228.387,
+          "score": 0.5577
+        }
+      ],
+      "average_score": 0.5639
+    },
+    {
+      "line_number": 36,
+      "text": "आजा, कटे ना रतियाँ",
+      "start": 229.11,
+      "end": 235.03,
+      "words": [
+        {
+          "word": "आजा,",
+          "romanized": "aajaa",
+          "start": 229.11,
+          "end": 229.532,
+          "score": 0.9405
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 229.673,
+          "end": 230.014,
+          "score": 0.9329
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 230.315,
+          "end": 231.278,
+          "score": 0.8956
+        },
+        {
+          "word": "रतियाँ",
+          "romanized": "ratiyaam",
+          "start": 231.378,
+          "end": 234.006,
+          "score": 0.565
+        }
+      ],
+      "average_score": 0.8335
+    },
+    {
+      "line_number": 37,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 235.03,
+      "end": 239.01,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 235.273,
+          "end": 235.474,
+          "score": 0.3004
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 235.534,
+          "end": 235.895,
+          "score": 0.358
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 235.976,
+          "end": 236.397,
+          "score": 0.2455
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 236.578,
+          "end": 237.0,
+          "score": 0.4443
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 237.0,
+          "end": 238.105,
+          "score": 0.3005
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 238.225,
+          "end": 239.01,
+          "score": 0.5814
+        }
+      ],
+      "average_score": 0.3717
+    },
+    {
+      "line_number": 38,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 239.01,
+      "end": 242.27,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 239.01,
+          "end": 239.01,
+          "score": 0.1691
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 239.052,
+          "end": 239.454,
+          "score": 0.3063
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 239.494,
+          "end": 239.715,
+          "score": 0.0572
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 239.876,
+          "end": 240.218,
+          "score": 0.1382
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 240.318,
+          "end": 241.424,
+          "score": 0.1397
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 241.585,
+          "end": 241.906,
+          "score": 0.1499
+        }
+      ],
+      "average_score": 0.1601
+    },
+    {
+      "line_number": 39,
+      "text": "दम दरा, दम-दम",
+      "start": 242.27,
+      "end": 244.49,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 242.373,
+          "end": 242.534,
+          "score": 0.2241
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 242.615,
+          "end": 243.098,
+          "score": 0.2486
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 243.199,
+          "end": 244.49,
+          "score": 0.3485
+        }
+      ],
+      "average_score": 0.2737
+    },
+    {
+      "line_number": 40,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 244.49,
+      "end": 249.29,
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 244.49,
+          "end": 244.49,
+          "score": 0.3258
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 244.49,
+          "end": 245.074,
+          "score": 0.3707
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 245.294,
+          "end": 245.515,
+          "score": 0.3913
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 245.696,
+          "end": 246.057,
+          "score": 0.2496
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 246.157,
+          "end": 246.438,
+          "score": 0.3944
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 246.579,
+          "end": 247.482,
+          "score": 0.2446
+        }
+      ],
+      "average_score": 0.3294
+    },
+    {
+      "line_number": 41,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना",
+      "start": 249.29,
+      "end": 254.99,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 249.29,
+          "end": 249.371,
+          "score": 0.49
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 249.472,
+          "end": 249.813,
+          "score": 0.6601
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 249.873,
+          "end": 250.635,
+          "score": 0.6651
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 250.716,
+          "end": 251.538,
+          "score": 0.6711
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 251.598,
+          "end": 252.321,
+          "score": 0.5316
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 252.682,
+          "end": 252.702,
+          "score": 0.0152
+        },
+        {
+          "word": "सजना",
+          "romanized": "sajanaa",
+          "start": 252.802,
+          "end": 253.564,
+          "score": 0.5363
+        }
+      ],
+      "average_score": 0.5099
+    },
+    {
+      "line_number": 42,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना, हो",
+      "start": 254.99,
+      "end": 262.72,
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 255.711,
+          "end": 256.032,
+          "score": 0.6783
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 256.112,
+          "end": 256.512,
+          "score": 0.7605
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 256.552,
+          "end": 257.353,
+          "score": 0.6718
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 257.393,
+          "end": 258.174,
+          "score": 0.644
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 258.214,
+          "end": 259.275,
+          "score": 0.4861
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 259.336,
+          "end": 259.356,
+          "score": 0.7446
+        },
+        {
+          "word": "सजना,",
+          "romanized": "sajanaa",
+          "start": 259.456,
+          "end": 260.217,
+          "score": 0.6417
+        },
+        {
+          "word": "हो",
+          "romanized": "ho",
+          "start": 261.398,
+          "end": 262.499,
+          "score": 0.0615
+        }
+      ],
+      "average_score": 0.5861
+    },
+    {
+      "line_number": 43,
+      "text": "रूखी रे, ओ रूखी रे, काटूँ रे काटे कटे ना",
+      "start": 262.72,
+      "end": 272.13,
+      "words": [
+        {
+          "word": "रूखी",
+          "romanized": "ruukhii",
+          "start": 262.72,
+          "end": 263.001,
+          "score": 0.4675
+        },
+        {
+          "word": "रे,",
+          "romanized": "re",
+          "start": 263.081,
+          "end": 263.181,
+          "score": 0.6718
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 263.501,
+          "end": 263.521,
+          "score": 0.4809
+        },
+        {
+          "word": "रूखी",
+          "romanized": "ruukhii",
+          "start": 263.681,
+          "end": 264.362,
+          "score": 0.4985
+        },
+        {
+          "word": "रे,",
+          "romanized": "re",
+          "start": 264.462,
+          "end": 264.582,
+          "score": 0.6156
+        },
+        {
+          "word": "काटूँ",
+          "romanized": "kaattuum",
+          "start": 265.703,
+          "end": 266.344,
+          "score": 0.3467
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 266.404,
+          "end": 266.524,
+          "score": 0.6033
+        },
+        {
+          "word": "काटे",
+          "romanized": "kaatte",
+          "start": 266.744,
+          "end": 267.265,
+          "score": 0.3459
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 268.066,
+          "end": 268.486,
+          "score": 0.5165
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 268.686,
+          "end": 269.007,
+          "score": 0.5256
+        }
+      ],
+      "average_score": 0.5072
+    },
+    {
+      "line_number": 44,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 272.13,
+      "end": 276.08,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 272.13,
+          "end": 272.191,
+          "score": 0.4345
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 272.371,
+          "end": 272.712,
+          "score": 0.3181
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 272.812,
+          "end": 273.053,
+          "score": 0.4085
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 273.233,
+          "end": 273.654,
+          "score": 0.4856
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 273.654,
+          "end": 274.756,
+          "score": 0.2694
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 274.877,
+          "end": 275.398,
+          "score": 0.5086
+        }
+      ],
+      "average_score": 0.4041
+    },
+    {
+      "line_number": 45,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 276.08,
+      "end": 279.35,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 276.08,
+          "end": 276.08,
+          "score": 0.0385
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 276.08,
+          "end": 276.161,
+          "score": 0.149
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 276.161,
+          "end": 276.382,
+          "score": 0.1591
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 276.542,
+          "end": 276.983,
+          "score": 0.1778
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 276.983,
+          "end": 278.086,
+          "score": 0.1482
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 278.246,
+          "end": 279.329,
+          "score": 0.0749
+        }
+      ],
+      "average_score": 0.1246
+    },
+    {
+      "line_number": 46,
+      "text": "दम दरा, दम-दम",
+      "start": 279.35,
+      "end": 281.74,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 279.432,
+          "end": 279.813,
+          "score": 0.1381
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 279.853,
+          "end": 281.197,
+          "score": 0.2242
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 281.538,
+          "end": 281.74,
+          "score": 0.1854
+        }
+      ],
+      "average_score": 0.1826
+    },
+    {
+      "line_number": 47,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 281.74,
+      "end": 286.2,
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 281.74,
+          "end": 281.74,
+          "score": 0.0187
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 281.74,
+          "end": 281.742,
+          "score": 0.2368
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 281.942,
+          "end": 282.183,
+          "score": 0.3676
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 282.344,
+          "end": 282.705,
+          "score": 0.1541
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 282.846,
+          "end": 283.067,
+          "score": 0.1756
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 283.247,
+          "end": 285.395,
+          "score": 0.2137
+        }
+      ],
+      "average_score": 0.1944
+    },
+    {
+      "line_number": 48,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 286.2,
+      "end": 289.89,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 286.2,
+          "end": 286.602,
+          "score": 0.1205
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 286.602,
+          "end": 287.063,
+          "score": 0.1686
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 287.363,
+          "end": 287.544,
+          "score": 0.1098
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 287.604,
+          "end": 288.306,
+          "score": 0.1412
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 288.466,
+          "end": 289.388,
+          "score": 0.0949
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 289.488,
+          "end": 289.89,
+          "score": 0.0855
+        }
+      ],
+      "average_score": 0.1201
+    },
+    {
+      "line_number": 49,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 289.89,
+      "end": 293.22,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 290.112,
+          "end": 290.372,
+          "score": 0.0157
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 290.372,
+          "end": 290.593,
+          "score": 0.0239
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 290.693,
+          "end": 290.933,
+          "score": 0.0329
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 290.933,
+          "end": 291.314,
+          "score": 0.0345
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 291.334,
+          "end": 292.156,
+          "score": 0.0744
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 292.598,
+          "end": 292.978,
+          "score": 0.0379
+        }
+      ],
+      "average_score": 0.0365
+    },
+    {
+      "line_number": 50,
+      "text": "दम दरा, दम-दम",
+      "start": 293.22,
+      "end": 295.38,
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 293.22,
+          "end": 293.22,
+          "score": 0.1446
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 293.344,
+          "end": 294.169,
+          "score": 0.1581
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 294.27,
+          "end": 295.196,
+          "score": 0.1095
+        }
+      ],
+      "average_score": 0.1374
+    },
+    {
+      "line_number": 51,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 295.38,
+      "end": 307.493,
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 295.581,
+          "end": 295.601,
+          "score": 0.0295
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 295.701,
+          "end": 296.161,
+          "score": 0.0907
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 296.361,
+          "end": 296.482,
+          "score": 0.0268
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 296.582,
+          "end": 296.882,
+          "score": 0.0486
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 296.982,
+          "end": 297.282,
+          "score": 0.1847
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 297.422,
+          "end": 298.564,
+          "score": 0.0807
+        }
+      ],
+      "average_score": 0.0768
+    }
+  ]
+}

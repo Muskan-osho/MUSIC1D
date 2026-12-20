@@ -1,0 +1,400 @@
+{
+  "song": "test-song",
+  "lyrics_count": 56,
+  "bpm": 144.23,
+  "method": "song_specific_v5",
+  "lines": [
+    {
+      "line": 1,
+      "text": "Dum Dara Dum Dara Mast Mast",
+      "start": 1.589,
+      "end": 4.512,
+      "duration": 2.9229999999999996
+    },
+    {
+      "line": 2,
+      "text": "Dara Dum Dara Dum Dara Mast Mast",
+      "start": 5.712,
+      "end": 6.211,
+      "duration": 0.49900000000000055
+    },
+    {
+      "line": 3,
+      "text": "Dara Dum Dara Dum Dum",
+      "start": 9.288,
+      "end": 11.179,
+      "duration": 1.891
+    },
+    {
+      "line": 4,
+      "text": "Oh Hum Dum Bin Tere Kyaa Jeenaa",
+      "start": 12.0,
+      "end": 13.237,
+      "duration": 1.237
+    },
+    {
+      "line": 5,
+      "text": "Dum Dara Dum Dara Mast Mast",
+      "start": 14.884,
+      "end": 15.29,
+      "duration": 0.4059999999999988
+    },
+    {
+      "line": 6,
+      "text": "Dara Dum Dara Dum Dara Mast Mast",
+      "start": 17.252,
+      "end": 16.2275,
+      "duration": -1.0244999999999997
+    },
+    {
+      "line": 7,
+      "text": "Dara Dum Dara Dum Dum",
+      "start": 16.2275,
+      "end": 16.149,
+      "duration": -0.07849999999999824
+    },
+    {
+      "line": 8,
+      "text": "Oh Hum Dum Bin Tere Kyaa Jeenaa",
+      "start": 16.149,
+      "end": 17.408,
+      "duration": 1.2590000000000003
+    },
+    {
+      "line": 9,
+      "text": "Tere Bina Beswaadi Beswaadi Ratiyaan, Oh Sajna",
+      "start": 22.827,
+      "end": 28.235,
+      "duration": 5.407999999999998
+    },
+    {
+      "line": 10,
+      "text": "Tere Bina Beswaadi Beswaadi Ratiyaan, Oh Sajna",
+      "start": 31.157,
+      "end": 43.659,
+      "duration": 12.501999999999999
+    },
+    {
+      "line": 11,
+      "text": "Rookhi Re Oh Rookhi Re, Kaatu re Kate Katena",
+      "start": 44.491,
+      "end": 48.832,
+      "duration": 4.341000000000001
+    },
+    {
+      "line": 12,
+      "text": "Tere Bina Beswaadi Beswaadi Ratiyaan, Oh Sajna",
+      "start": 50.731,
+      "end": 55.733,
+      "duration": 5.001999999999995
+    },
+    {
+      "line": 13,
+      "text": "Tere Bina Beswaadi Beswaadi Ratiyaan, Oh Sajna Ho.",
+      "start": 57.397,
+      "end": 69.493,
+      "duration": 12.095999999999997
+    },
+    {
+      "line": 14,
+      "text": "Dum Dara Dum Dara Mast Mast",
+      "start": 70.731,
+      "end": 74.901,
+      "duration": 4.170000000000002
+    },
+    {
+      "line": 15,
+      "text": "Dara Dum Dara Dum Dara Mast Mast",
+      "start": 75.317,
+      "end": 79.488,
+      "duration": 4.1710000000000065
+    },
+    {
+      "line": 16,
+      "text": "Dara Dum Dara Dum Dum",
+      "start": 80.32,
+      "end": 84.491,
+      "duration": 4.1710000000000065
+    },
+    {
+      "line": 17,
+      "text": "Oh Hum Dum Bin Tere Kyaa Jeenaa",
+      "start": 85.925,
+      "end": 98.229,
+      "duration": 12.304000000000002
+    },
+    {
+      "line": 18,
+      "text": "Dum Dara Dum Dara Mast Mast",
+      "start": 99.488,
+      "end": 102.4,
+      "duration": 2.912000000000006
+    },
+    {
+      "line": 19,
+      "text": "Dara Dum Dara Dum Dara Mast Mast",
+      "start": 102.4,
+      "end": 106.155,
+      "duration": 3.7549999999999955
+    },
+    {
+      "line": 20,
+      "text": "Dara Dum Dara Dum Dum",
+      "start": 106.155,
+      "end": 107.819,
+      "duration": 1.6640000000000015
+    },
+    {
+      "line": 21,
+      "text": "Oh Hum Dum Bin Tere Kyaa Jeenaa",
+      "start": 107.819,
+      "end": 110.315,
+      "duration": 2.495999999999995
+    },
+    {
+      "line": 22,
+      "text": "Naa Jaa Chaakri Kaa Maare",
+      "start": 110.731,
+      "end": 113.653,
+      "duration": 2.9220000000000113
+    },
+    {
+      "line": 23,
+      "text": "Naa Jaa Souten Pukaare",
+      "start": 113.653,
+      "end": 116.992,
+      "duration": 3.3389999999999986
+    },
+    {
+      "line": 24,
+      "text": "Saawan Aeyega Toh Poochegaa",
+      "start": 116.992,
+      "end": 122.4,
+      "duration": 5.408000000000001
+    },
+    {
+      "line": 25,
+      "text": "Naa Jaa Re",
+      "start": 123.232,
+      "end": 124.491,
+      "duration": 1.2590000000000003
+    },
+    {
+      "line": 26,
+      "text": "Pheeki Pheeki Beswaadhi Yeh Ratiyaan",
+      "start": 124.491,
+      "end": 129.909,
+      "duration": 5.417999999999992
+    },
+    {
+      "line": 27,
+      "text": "Kaatu re Kate Naa Kate Naa",
+      "start": 129.909,
+      "end": 134.475,
+      "duration": 4.5660000000000025
+    },
+    {
+      "line": 28,
+      "text": "Ab Tere Binaa Sajnaa Sajnaa",
+      "start": 135.285,
+      "end": 139.893,
+      "duration": 4.608000000000004
+    },
+    {
+      "line": 29,
+      "text": "Kaate Kate Naa",
+      "start": 140.736,
+      "end": 143.637,
+      "duration": 2.9010000000000105
+    },
+    {
+      "line": 30,
+      "text": "Katenaa Katenaa Tere Binaa",
+      "start": 144.896,
+      "end": 150.304,
+      "duration": 5.4080000000000155
+    },
+    {
+      "line": 31,
+      "text": "Tere Binaa Beswaadi Beswaadi Ratiyaan, Oh Sajnaa Ho",
+      "start": 151.147,
+      "end": 155.733,
+      "duration": 4.586000000000013
+    },
+    {
+      "line": 32,
+      "text": "Dum Dara Dum Dara Mast Mast",
+      "start": 157.594,
+      "end": 162.816,
+      "duration": 5.222000000000008
+    },
+    {
+      "line": 33,
+      "text": "Dara Dum Dara Dum Dara Mast Mast",
+      "start": 164.064,
+      "end": 166.571,
+      "duration": 2.507000000000005
+    },
+    {
+      "line": 34,
+      "text": "Dara Dum Dara Dum Dum",
+      "start": 166.571,
+      "end": 171.563,
+      "duration": 4.99199999999999
+    },
+    {
+      "line": 35,
+      "text": "Oh Hum Dum Bin Tere Kyaa Jeenaa",
+      "start": 171.563,
+      "end": 179.258,
+      "duration": 7.695000000000022
+    },
+    {
+      "line": 36,
+      "text": "Tere Binaa",
+      "start": 199.072,
+      "end": 201.152,
+      "duration": 2.079999999999984
+    },
+    {
+      "line": 37,
+      "text": "Tere Binaa Chaand Kaa Sonaa Khotaa Re",
+      "start": 201.152,
+      "end": 211.573,
+      "duration": 10.42100000000002
+    },
+    {
+      "line": 38,
+      "text": "Peeli Peeli Dhool Undaawe Jhootaa Re",
+      "start": 211.989,
+      "end": 216.16,
+      "duration": 4.170999999999992
+    },
+    {
+      "line": 39,
+      "text": "Tere Binaa Sonaa Peetal",
+      "start": 216.16,
+      "end": 219.488,
+      "duration": 3.328000000000003
+    },
+    {
+      "line": 40,
+      "text": "Tere Sang Keekar Peepal",
+      "start": 219.488,
+      "end": 225.323,
+      "duration": 5.835000000000008
+    },
+    {
+      "line": 41,
+      "text": "Aaja Kate naa Ratiyaan",
+      "start": 225.739,
+      "end": 228.661,
+      "duration": 2.921999999999997
+    },
+    {
+      "line": 42,
+      "text": "Dum Dara Dum Dara Mast Mast",
+      "start": 229.067,
+      "end": 231.157,
+      "duration": 2.0900000000000034
+    },
+    {
+      "line": 43,
+      "text": "Dara Dum Dara Dum Dara Mast Mast",
+      "start": 231.157,
+      "end": 234.08,
+      "duration": 2.923000000000002
+    },
+    {
+      "line": 44,
+      "text": "Dara Dum Dara Dum Dum",
+      "start": 234.08,
+      "end": 238.667,
+      "duration": 4.586999999999989
+    },
+    {
+      "line": 45,
+      "text": "Oh Hum Dum Bin Tere Kyaa Jeenaa",
+      "start": 238.667,
+      "end": 244.491,
+      "duration": 5.824000000000012
+    },
+    {
+      "line": 46,
+      "text": "Tere Binaa Beswaadi Beswaadi Ratiyaan, Oh Sajnaa",
+      "start": 249.067,
+      "end": 254.293,
+      "duration": 5.225999999999999
+    },
+    {
+      "line": 47,
+      "text": "Tere Binaa Beswaadi Beswaadi Ratiyaan, Oh Sajnaa Oh",
+      "start": 255.733,
+      "end": 271.957,
+      "duration": 16.22399999999999
+    },
+    {
+      "line": 48,
+      "text": "Rukhi Re Rukhire Kaatu re Kate naa",
+      "start": 272.384,
+      "end": 279.488,
+      "duration": 7.103999999999985
+    },
+    {
+      "line": 49,
+      "text": "Dum Dara Dum Dara Mast Mast",
+      "start": 280.94,
+      "end": 283.659,
+      "duration": 2.718999999999994
+    },
+    {
+      "line": 50,
+      "text": "Dara Dum Dara Dum Dara Mast Mast",
+      "start": 283.659,
+      "end": 286.35,
+      "duration": 2.691000000000031
+    },
+    {
+      "line": 51,
+      "text": "Dara Dum Dara Dum Dum",
+      "start": 286.35,
+      "end": 288.224,
+      "duration": 1.8739999999999668
+    },
+    {
+      "line": 52,
+      "text": "Oh Hum Dum Bin Tere Kyaa Jeenaa",
+      "start": 288.224,
+      "end": 289.493,
+      "duration": 1.2690000000000055
+    },
+    {
+      "line": 53,
+      "text": "Dum Dara Dum Dara Mast Mast",
+      "start": 289.493,
+      "end": 291.157,
+      "duration": 1.6639999999999873
+    },
+    {
+      "line": 54,
+      "text": "Dara Dum Dara Dum Dara Mast Mast",
+      "start": 291.157,
+      "end": 292.6,
+      "duration": 1.4430000000000405
+    },
+    {
+      "line": 55,
+      "text": "Dara Dum Dara Dum Dum",
+      "start": 292.6,
+      "end": 295.755,
+      "duration": 3.1549999999999727
+    },
+    {
+      "line": 56,
+      "text": "Oh Hum Dum Bin Tere Kyaa Jeenaa",
+      "start": 295.755,
+      "end": 298.24,
+      "duration": 2.4850000000000136
+    }
+  ]
+}

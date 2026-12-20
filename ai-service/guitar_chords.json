@@ -1,0 +1,716 @@
+{
+  "instrument": "guitar",
+  "source": "guitar_analysis.json",
+  "raw_window_count": 158,
+  "filtered_window_count": 153,
+  "stabilized_section_count": 75,
+  "progression": [
+    "A",
+    "E",
+    "A",
+    "D",
+    "A",
+    "E",
+    "A",
+    "D",
+    "A",
+    "E",
+    "B",
+    "D",
+    "A",
+    "E",
+    "D",
+    "A",
+    "E",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "E",
+    "A",
+    "E",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "E",
+    "A",
+    "E",
+    "A",
+    "D",
+    "A",
+    "C#",
+    "D",
+    "C#",
+    "D",
+    "C#",
+    "A",
+    "D",
+    "E",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "E",
+    "A",
+    "E",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "C",
+    "D",
+    "G",
+    "D",
+    "E",
+    "A",
+    "E",
+    "D",
+    "A",
+    "D",
+    "A"
+  ],
+  "unique_chords": [
+    "A",
+    "B",
+    "C",
+    "C#",
+    "D",
+    "E",
+    "G"
+  ],
+  "validation": {
+    "song_level_chords": [
+      "A",
+      "Bm",
+      "C#m",
+      "D",
+      "E",
+      "F#m"
+    ],
+    "supported_chords": [
+      "A",
+      "D",
+      "E"
+    ],
+    "new_candidates": [
+      "B",
+      "C",
+      "C#",
+      "G"
+    ],
+    "support_ratio": 0.429
+  },
+  "sections": [
+    {
+      "chord": "A",
+      "start": 0.0,
+      "end": 3.93,
+      "duration": 3.93,
+      "evidence": 0.611,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 3.93,
+      "end": 5.89,
+      "duration": 1.96,
+      "evidence": 0.631,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 5.89,
+      "end": 7.85,
+      "duration": 1.96,
+      "evidence": 0.583,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 7.85,
+      "end": 13.74,
+      "duration": 5.89,
+      "evidence": 0.638,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 13.74,
+      "end": 17.66,
+      "duration": 3.92,
+      "evidence": 0.596,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 17.66,
+      "end": 19.63,
+      "duration": 1.97,
+      "evidence": 0.595,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 19.63,
+      "end": 21.59,
+      "duration": 1.96,
+      "evidence": 0.511,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 21.59,
+      "end": 27.48,
+      "duration": 5.89,
+      "evidence": 0.591,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 27.48,
+      "end": 39.25,
+      "duration": 11.77,
+      "evidence": 0.807,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 39.25,
+      "end": 41.22,
+      "duration": 1.97,
+      "evidence": 0.644,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "B",
+      "start": 41.22,
+      "end": 43.18,
+      "duration": 1.96,
+      "evidence": 0.639,
+      "supported_by_song_analysis": false
+    },
+    {
+      "chord": "D",
+      "start": 43.18,
+      "end": 45.14,
+      "duration": 1.96,
+      "evidence": 0.707,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 45.14,
+      "end": 68.69,
+      "duration": 23.55,
+      "evidence": 0.817,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 68.69,
+      "end": 70.66,
+      "duration": 1.97,
+      "evidence": 0.557,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 70.66,
+      "end": 76.54,
+      "duration": 5.88,
+      "evidence": 0.556,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 76.54,
+      "end": 80.47,
+      "duration": 3.93,
+      "evidence": 0.598,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 80.47,
+      "end": 82.43,
+      "duration": 1.96,
+      "evidence": 0.595,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 82.43,
+      "end": 84.39,
+      "duration": 1.96,
+      "evidence": 0.544,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 84.39,
+      "end": 86.36,
+      "duration": 1.97,
+      "evidence": 0.511,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 86.36,
+      "end": 88.32,
+      "duration": 1.96,
+      "evidence": 0.52,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 88.32,
+      "end": 90.28,
+      "duration": 1.96,
+      "evidence": 0.618,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 90.28,
+      "end": 98.13,
+      "duration": 7.85,
+      "evidence": 0.631,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 98.13,
+      "end": 100.1,
+      "duration": 1.97,
+      "evidence": 0.546,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 100.1,
+      "end": 102.06,
+      "duration": 1.96,
+      "evidence": 0.641,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 102.06,
+      "end": 104.02,
+      "duration": 1.96,
+      "evidence": 0.623,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 104.02,
+      "end": 107.95,
+      "duration": 3.93,
+      "evidence": 0.683,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 107.95,
+      "end": 109.91,
+      "duration": 1.96,
+      "evidence": 0.56,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 109.91,
+      "end": 111.87,
+      "duration": 1.96,
+      "evidence": 0.632,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 111.87,
+      "end": 113.83,
+      "duration": 1.96,
+      "evidence": 0.476,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 113.83,
+      "end": 133.46,
+      "duration": 19.63,
+      "evidence": 0.678,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 133.46,
+      "end": 135.42,
+      "duration": 1.96,
+      "evidence": 0.589,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 135.42,
+      "end": 145.24,
+      "duration": 9.82,
+      "evidence": 0.627,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 145.24,
+      "end": 147.2,
+      "duration": 1.96,
+      "evidence": 0.633,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 147.2,
+      "end": 151.13,
+      "duration": 3.93,
+      "evidence": 0.599,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 153.09,
+      "end": 155.05,
+      "duration": 1.96,
+      "evidence": 0.521,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 155.05,
+      "end": 170.75,
+      "duration": 15.7,
+      "evidence": 0.64,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 170.75,
+      "end": 172.71,
+      "duration": 1.96,
+      "evidence": 0.581,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 172.71,
+      "end": 174.68,
+      "duration": 1.97,
+      "evidence": 0.642,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 174.68,
+      "end": 176.64,
+      "duration": 1.96,
+      "evidence": 0.663,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 176.64,
+      "end": 182.53,
+      "duration": 5.89,
+      "evidence": 0.638,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "C#",
+      "start": 182.53,
+      "end": 184.49,
+      "duration": 1.96,
+      "evidence": 0.481,
+      "supported_by_song_analysis": false
+    },
+    {
+      "chord": "D",
+      "start": 184.49,
+      "end": 186.45,
+      "duration": 1.96,
+      "evidence": 0.607,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "C#",
+      "start": 186.45,
+      "end": 188.42,
+      "duration": 1.97,
+      "evidence": 0.444,
+      "supported_by_song_analysis": false
+    },
+    {
+      "chord": "D",
+      "start": 188.42,
+      "end": 190.38,
+      "duration": 1.96,
+      "evidence": 0.503,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "C#",
+      "start": 190.38,
+      "end": 192.34,
+      "duration": 1.96,
+      "evidence": 0.536,
+      "supported_by_song_analysis": false
+    },
+    {
+      "chord": "C#",
+      "start": 194.3,
+      "end": 196.27,
+      "duration": 1.97,
+      "evidence": 0.479,
+      "supported_by_song_analysis": false
+    },
+    {
+      "chord": "A",
+      "start": 196.27,
+      "end": 204.12,
+      "duration": 7.85,
+      "evidence": 0.717,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 204.12,
+      "end": 206.08,
+      "duration": 1.96,
+      "evidence": 0.59,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 206.08,
+      "end": 208.04,
+      "duration": 1.96,
+      "evidence": 0.58,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 208.04,
+      "end": 211.97,
+      "duration": 3.93,
+      "evidence": 0.582,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 211.97,
+      "end": 213.93,
+      "duration": 1.96,
+      "evidence": 0.584,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 213.93,
+      "end": 221.78,
+      "duration": 7.85,
+      "evidence": 0.649,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 221.78,
+      "end": 223.74,
+      "duration": 1.96,
+      "evidence": 0.511,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 223.74,
+      "end": 231.59,
+      "duration": 7.85,
+      "evidence": 0.662,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 231.59,
+      "end": 233.56,
+      "duration": 1.97,
+      "evidence": 0.595,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 233.56,
+      "end": 239.45,
+      "duration": 5.89,
+      "evidence": 0.719,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 239.45,
+      "end": 241.41,
+      "duration": 1.96,
+      "evidence": 0.666,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 241.41,
+      "end": 243.37,
+      "duration": 1.96,
+      "evidence": 0.574,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 243.37,
+      "end": 245.33,
+      "duration": 1.96,
+      "evidence": 0.544,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 245.33,
+      "end": 247.3,
+      "duration": 1.97,
+      "evidence": 0.543,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 247.3,
+      "end": 249.26,
+      "duration": 1.96,
+      "evidence": 0.609,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 249.26,
+      "end": 251.22,
+      "duration": 1.96,
+      "evidence": 0.576,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 251.22,
+      "end": 259.07,
+      "duration": 7.85,
+      "evidence": 0.571,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "C",
+      "start": 259.07,
+      "end": 261.03,
+      "duration": 1.96,
+      "evidence": 0.493,
+      "supported_by_song_analysis": false
+    },
+    {
+      "chord": "D",
+      "start": 261.03,
+      "end": 263.0,
+      "duration": 1.97,
+      "evidence": 0.507,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "G",
+      "start": 263.0,
+      "end": 264.96,
+      "duration": 1.96,
+      "evidence": 0.593,
+      "supported_by_song_analysis": false
+    },
+    {
+      "chord": "D",
+      "start": 264.96,
+      "end": 266.92,
+      "duration": 1.96,
+      "evidence": 0.636,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 266.92,
+      "end": 268.89,
+      "duration": 1.97,
+      "evidence": 0.637,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 268.89,
+      "end": 276.74,
+      "duration": 7.85,
+      "evidence": 0.616,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "E",
+      "start": 276.74,
+      "end": 278.7,
+      "duration": 1.96,
+      "evidence": 0.717,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 278.7,
+      "end": 284.59,
+      "duration": 5.89,
+      "evidence": 0.632,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 284.59,
+      "end": 292.44,
+      "duration": 7.85,
+      "evidence": 0.653,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "D",
+      "start": 292.44,
+      "end": 294.4,
+      "duration": 1.96,
+      "evidence": 0.625,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 294.4,
+      "end": 302.25,
+      "duration": 7.85,
+      "evidence": 0.685,
+      "supported_by_song_analysis": true
+    },
+    {
+      "chord": "A",
+      "start": 306.18,
+      "end": 308.14,
+      "duration": 1.96,
+      "evidence": 0.622,
+      "supported_by_song_analysis": true
+    }
+  ],
+  "warning": "These are stabilized candidate chords estimated from the separated guitar stem. They are not guaranteed ground truth."
+}

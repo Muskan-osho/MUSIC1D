@@ -1,0 +1,295 @@
+{
+  "instrument": "guitar",
+  "method": "Demucs 6-stem guitar separation + chord candidate analysis + conservative song-level validation",
+  "raw_candidate_count": 158,
+  "accepted_candidate_count": 151,
+  "rejected_candidate_count": 7,
+  "final_section_count": 25,
+  "progression": [
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "A"
+  ],
+  "unique_chords": [
+    "A",
+    "D"
+  ],
+  "validated_chords": [
+    "A",
+    "Bm",
+    "C#m",
+    "D",
+    "E",
+    "F#m"
+  ],
+  "coverage_ratio": 0.669,
+  "sections": [
+    {
+      "chord": "A",
+      "start": 0.0,
+      "end": 3.93,
+      "duration": 3.93,
+      "evidence": 0.611,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "D",
+      "start": 7.85,
+      "end": 13.74,
+      "duration": 5.89,
+      "evidence": 0.638,
+      "raw_sources": [
+        "D"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 13.74,
+      "end": 17.66,
+      "duration": 3.92,
+      "evidence": 0.596,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "D",
+      "start": 21.59,
+      "end": 27.48,
+      "duration": 5.89,
+      "evidence": 0.591,
+      "raw_sources": [
+        "D"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 27.48,
+      "end": 39.25,
+      "duration": 11.77,
+      "evidence": 0.807,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 45.14,
+      "end": 68.69,
+      "duration": 23.55,
+      "evidence": 0.817,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "D",
+      "start": 70.66,
+      "end": 76.54,
+      "duration": 5.88,
+      "evidence": 0.556,
+      "raw_sources": [
+        "D"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 76.54,
+      "end": 80.47,
+      "duration": 3.93,
+      "evidence": 0.598,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 90.28,
+      "end": 98.13,
+      "duration": 7.85,
+      "evidence": 0.631,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 104.02,
+      "end": 107.95,
+      "duration": 3.93,
+      "evidence": 0.683,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 113.83,
+      "end": 133.46,
+      "duration": 19.63,
+      "evidence": 0.678,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 135.42,
+      "end": 145.24,
+      "duration": 9.82,
+      "evidence": 0.627,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 147.2,
+      "end": 151.13,
+      "duration": 3.93,
+      "evidence": 0.599,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 155.05,
+      "end": 170.75,
+      "duration": 15.7,
+      "evidence": 0.64,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 176.64,
+      "end": 182.53,
+      "duration": 5.89,
+      "evidence": 0.638,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 196.27,
+      "end": 204.12,
+      "duration": 7.85,
+      "evidence": 0.717,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "D",
+      "start": 208.04,
+      "end": 211.97,
+      "duration": 3.93,
+      "evidence": 0.582,
+      "raw_sources": [
+        "D"
+      ]
+    },
+    {
+      "chord": "D",
+      "start": 213.93,
+      "end": 221.78,
+      "duration": 7.85,
+      "evidence": 0.649,
+      "raw_sources": [
+        "D"
+      ]
+    },
+    {
+      "chord": "D",
+      "start": 223.74,
+      "end": 231.59,
+      "duration": 7.85,
+      "evidence": 0.662,
+      "raw_sources": [
+        "D"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 233.56,
+      "end": 239.45,
+      "duration": 5.89,
+      "evidence": 0.719,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "D",
+      "start": 251.22,
+      "end": 259.07,
+      "duration": 7.85,
+      "evidence": 0.571,
+      "raw_sources": [
+        "D"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 268.89,
+      "end": 276.74,
+      "duration": 7.85,
+      "evidence": 0.616,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "D",
+      "start": 278.7,
+      "end": 284.59,
+      "duration": 5.89,
+      "evidence": 0.632,
+      "raw_sources": [
+        "D"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 284.59,
+      "end": 292.44,
+      "duration": 7.85,
+      "evidence": 0.653,
+      "raw_sources": [
+        "A"
+      ]
+    },
+    {
+      "chord": "A",
+      "start": 294.4,
+      "end": 302.25,
+      "duration": 7.85,
+      "evidence": 0.685,
+      "raw_sources": [
+        "A"
+      ]
+    }
+  ],
+  "rejection_summary": {
+    "unsupported_chords": [
+      "C",
+      "G"
+    ]
+  },
+  "warning": "These are conservative candidate guitar chords estimated from the separated guitar stem. They are not guaranteed ground truth."
+}

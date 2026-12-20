@@ -1,0 +1,1000 @@
+{
+  "instrument": "bass",
+  "source": "bass_analysis.json",
+  "activity": 0.639,
+  "stable_note_region_count": 72,
+  "unique_pitch_classes": [
+    "A",
+    "B",
+    "C#",
+    "D",
+    "E",
+    "F#"
+  ],
+  "pitch_statistics": [
+    {
+      "pitch_class": "A",
+      "duration": 85.54,
+      "duration_share": 0.822,
+      "region_count": 46
+    },
+    {
+      "pitch_class": "D",
+      "duration": 6.39,
+      "duration_share": 0.061,
+      "region_count": 9
+    },
+    {
+      "pitch_class": "E",
+      "duration": 5.21,
+      "duration_share": 0.05,
+      "region_count": 6
+    },
+    {
+      "pitch_class": "C#",
+      "duration": 4.62,
+      "duration_share": 0.044,
+      "region_count": 7
+    },
+    {
+      "pitch_class": "F#",
+      "duration": 1.55,
+      "duration_share": 0.015,
+      "region_count": 2
+    },
+    {
+      "pitch_class": "B",
+      "duration": 0.74,
+      "duration_share": 0.007,
+      "region_count": 2
+    }
+  ],
+  "sustained_note_count": 20,
+  "structural_note_count": 41,
+  "bass_root_progression": [
+    "A",
+    "B",
+    "D",
+    "A",
+    "C#",
+    "D",
+    "E",
+    "C#",
+    "D",
+    "E",
+    "C#",
+    "D",
+    "E",
+    "C#",
+    "A",
+    "C#",
+    "D",
+    "E",
+    "C#",
+    "D",
+    "A",
+    "C#",
+    "F#",
+    "D",
+    "E",
+    "A",
+    "F#",
+    "A",
+    "B",
+    "D",
+    "A"
+  ],
+  "common_bass_movements": [
+    {
+      "movement": "C#->D",
+      "count": 5
+    },
+    {
+      "movement": "D->E",
+      "count": 5
+    },
+    {
+      "movement": "E->C#",
+      "count": 4
+    },
+    {
+      "movement": "D->A",
+      "count": 3
+    },
+    {
+      "movement": "A->C#",
+      "count": 3
+    },
+    {
+      "movement": "A->B",
+      "count": 2
+    },
+    {
+      "movement": "B->D",
+      "count": 2
+    },
+    {
+      "movement": "C#->A",
+      "count": 1
+    },
+    {
+      "movement": "C#->F#",
+      "count": 1
+    },
+    {
+      "movement": "F#->D",
+      "count": 1
+    },
+    {
+      "movement": "E->A",
+      "count": 1
+    },
+    {
+      "movement": "A->F#",
+      "count": 1
+    },
+    {
+      "movement": "F#->A",
+      "count": 1
+    }
+  ],
+  "repeated_three_note_sequences": [
+    {
+      "sequence": [
+        "C#",
+        "D",
+        "E"
+      ],
+      "count": 4
+    },
+    {
+      "sequence": [
+        "D",
+        "E",
+        "C#"
+      ],
+      "count": 4
+    },
+    {
+      "sequence": [
+        "E",
+        "C#",
+        "D"
+      ],
+      "count": 3
+    },
+    {
+      "sequence": [
+        "A",
+        "B",
+        "D"
+      ],
+      "count": 2
+    },
+    {
+      "sequence": [
+        "B",
+        "D",
+        "A"
+      ],
+      "count": 2
+    },
+    {
+      "sequence": [
+        "D",
+        "A",
+        "C#"
+      ],
+      "count": 2
+    },
+    {
+      "sequence": [
+        "A",
+        "C#",
+        "D"
+      ],
+      "count": 2
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0.36,
+      "end": 12.33,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 18.52,
+      "end": 23.13,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 23.7,
+      "end": 26.33,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 29.33,
+      "end": 29.8,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 32.66,
+      "end": 33.24,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 35.99,
+      "end": 36.52,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 39.32,
+      "end": 39.89,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 42.71,
+      "end": 43.07,
+      "pitch_class": "B",
+      "notes": [
+        "B1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 44.35,
+      "end": 45.61,
+      "pitch_class": "D",
+      "notes": [
+        "D1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 45.97,
+      "end": 46.34,
+      "pitch_class": "D",
+      "notes": [
+        "D1"
+      ],
+      "confidence": "low"
+    },
+    {
+      "start": 47.64,
+      "end": 48.13,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 52.65,
+      "end": 53.14,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 56.0,
+      "end": 56.55,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 59.33,
+      "end": 59.86,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 62.66,
+      "end": 63.19,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 63.72,
+      "end": 66.92,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 67.2,
+      "end": 70.27,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 70.53,
+      "end": 75.56,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 75.86,
+      "end": 76.42,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 80.43,
+      "end": 86.44,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 87.04,
+      "end": 88.81,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 90.41,
+      "end": 91.14,
+      "pitch_class": "C#",
+      "notes": [
+        "C#2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 92.07,
+      "end": 92.82,
+      "pitch_class": "D",
+      "notes": [
+        "D2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 93.74,
+      "end": 94.51,
+      "pitch_class": "E",
+      "notes": [
+        "E2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 97.11,
+      "end": 97.81,
+      "pitch_class": "C#",
+      "notes": [
+        "C#2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 98.75,
+      "end": 99.5,
+      "pitch_class": "D",
+      "notes": [
+        "D2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 100.44,
+      "end": 101.18,
+      "pitch_class": "E",
+      "notes": [
+        "E2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 103.74,
+      "end": 104.51,
+      "pitch_class": "C#",
+      "notes": [
+        "C#2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 105.43,
+      "end": 105.98,
+      "pitch_class": "D",
+      "notes": [
+        "D2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 107.16,
+      "end": 108.01,
+      "pitch_class": "E",
+      "notes": [
+        "E2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 108.67,
+      "end": 110.31,
+      "pitch_class": "E",
+      "notes": [
+        "E3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 110.44,
+      "end": 110.89,
+      "pitch_class": "C#",
+      "notes": [
+        "C#3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 117.06,
+      "end": 117.78,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 118.72,
+      "end": 119.47,
+      "pitch_class": "C#",
+      "notes": [
+        "C#2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 120.34,
+      "end": 121.22,
+      "pitch_class": "D",
+      "notes": [
+        "D2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 122.07,
+      "end": 122.82,
+      "pitch_class": "E",
+      "notes": [
+        "E2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 123.73,
+      "end": 124.48,
+      "pitch_class": "C#",
+      "notes": [
+        "C#2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 125.38,
+      "end": 126.17,
+      "pitch_class": "D",
+      "notes": [
+        "D2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 132.65,
+      "end": 133.14,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 136.0,
+      "end": 136.51,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 139.33,
+      "end": 139.82,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 142.66,
+      "end": 143.17,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 145.98,
+      "end": 146.5,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 149.33,
+      "end": 149.8,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 151.64,
+      "end": 152.11,
+      "pitch_class": "C#",
+      "notes": [
+        "C#2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 154.92,
+      "end": 155.61,
+      "pitch_class": "F#",
+      "notes": [
+        "F#2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 158.34,
+      "end": 159.04,
+      "pitch_class": "D",
+      "notes": [
+        "D2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 159.38,
+      "end": 159.83,
+      "pitch_class": "E",
+      "notes": [
+        "E1"
+      ],
+      "confidence": "low"
+    },
+    {
+      "start": 162.67,
+      "end": 163.14,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 165.99,
+      "end": 166.46,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 167.13,
+      "end": 168.34,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 168.7,
+      "end": 170.05,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 172.07,
+      "end": 172.95,
+      "pitch_class": "F#",
+      "notes": [
+        "F#1"
+      ],
+      "confidence": "low"
+    },
+    {
+      "start": 235.39,
+      "end": 236.52,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 236.82,
+      "end": 246.4,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 247.25,
+      "end": 248.21,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 248.51,
+      "end": 248.96,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 250.99,
+      "end": 251.46,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 254.34,
+      "end": 254.87,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 257.66,
+      "end": 258.13,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 260.99,
+      "end": 261.48,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 264.36,
+      "end": 264.75,
+      "pitch_class": "B",
+      "notes": [
+        "B1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "start": 266.03,
+      "end": 266.39,
+      "pitch_class": "D",
+      "notes": [
+        "D1"
+      ],
+      "confidence": "low"
+    },
+    {
+      "start": 269.29,
+      "end": 269.82,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 272.09,
+      "end": 273.17,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 274.01,
+      "end": 276.82,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 277.12,
+      "end": 284.8,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 285.1,
+      "end": 285.5,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 288.85,
+      "end": 291.86,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 292.31,
+      "end": 293.57,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 293.91,
+      "end": 294.59,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "start": 295.4,
+      "end": 298.58,
+      "pitch_class": "A",
+      "notes": [
+        "A1"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "guitar_comparison": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "guitar_chord": "A",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [
+        "A"
+      ],
+      "evidence": "supports"
+    },
+    {
+      "start": 12.0,
+      "end": 21.0,
+      "guitar_chord": "A",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [
+        "A"
+      ],
+      "evidence": "supports"
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "guitar_chord": "F#m",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [],
+      "evidence": "different_bass_motion"
+    },
+    {
+      "start": 62.0,
+      "end": 88.0,
+      "guitar_chord": "A",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [
+        "A"
+      ],
+      "evidence": "supports"
+    },
+    {
+      "start": 170.0,
+      "end": 184.0,
+      "guitar_chord": "A",
+      "bass_pitch_classes": [
+        "A",
+        "F#"
+      ],
+      "guitar_root_matches": [
+        "A"
+      ],
+      "evidence": "supports"
+    },
+    {
+      "start": 186.0,
+      "end": 200.0,
+      "guitar_chord": "F#m",
+      "bass_pitch_classes": [],
+      "guitar_root_matches": [],
+      "evidence": "no_bass_overlap"
+    },
+    {
+      "start": 220.0,
+      "end": 226.0,
+      "guitar_chord": "F#m",
+      "bass_pitch_classes": [],
+      "guitar_root_matches": [],
+      "evidence": "no_bass_overlap"
+    },
+    {
+      "start": 232.0,
+      "end": 250.0,
+      "guitar_chord": "A",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [
+        "A"
+      ],
+      "evidence": "supports"
+    },
+    {
+      "start": 252.0,
+      "end": 256.0,
+      "guitar_chord": "A",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [
+        "A"
+      ],
+      "evidence": "supports"
+    },
+    {
+      "start": 272.0,
+      "end": 277.0,
+      "guitar_chord": "A",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [
+        "A"
+      ],
+      "evidence": "supports"
+    },
+    {
+      "start": 277.0,
+      "end": 279.0,
+      "guitar_chord": "E",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [],
+      "evidence": "different_bass_motion"
+    },
+    {
+      "start": 279.0,
+      "end": 285.0,
+      "guitar_chord": "D",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [],
+      "evidence": "different_bass_motion"
+    },
+    {
+      "start": 285.0,
+      "end": 300.0,
+      "guitar_chord": "A",
+      "bass_pitch_classes": [
+        "A"
+      ],
+      "guitar_root_matches": [
+        "A"
+      ],
+      "evidence": "supports"
+    }
+  ],
+  "interpretation": {
+    "bass_detected": true,
+    "activity_level": "high",
+    "primary_pitch": "A",
+    "note_role_warning": "Bass notes describe bass movement. They are not automatically chord names."
+  }
+}

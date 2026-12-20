@@ -1,0 +1,3596 @@
+{
+  "song": "Tere Bina",
+  "artist": "A. R. Rahman",
+  "album": "Guru",
+  "duration_seconds": 307.493,
+  "language": "hi",
+  "method": "LRCLIB + acoustic vocal timing + MMS forced alignment + confidence refinement V2",
+  "sources": [
+    "lyrics.json",
+    "word_timestamps.json",
+    "mms_word_timestamps.json"
+  ],
+  "lines_processed": 51,
+  "total_lyrics_lines": 51,
+  "production_ready": true,
+  "lines": [
+    {
+      "line_number": 1,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 0.33,
+      "end": 4.11,
+      "vocal_start": 0.33,
+      "vocal_end": 4.11,
+      "extended_gap": false,
+      "average_mms_score": 0.6817,
+      "timing_sources": {
+        "mms-high": 4,
+        "mms-acoustic": 2,
+        "acoustic": 0
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 0.33,
+          "end": 0.601,
+          "mms_score": 0.5382,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 0.712,
+          "end": 1.135,
+          "mms_score": 0.6964,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 1.152,
+          "end": 1.397,
+          "mms_score": 0.8548,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 1.557,
+          "end": 2.013,
+          "mms_score": 0.6649,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 2.024,
+          "end": 3.308,
+          "mms_score": 0.4825,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 3.308,
+          "end": 3.804,
+          "mms_score": 0.8535,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 2,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 4.11,
+      "end": 7.71,
+      "vocal_start": 4.11,
+      "vocal_end": 7.71,
+      "extended_gap": false,
+      "average_mms_score": 0.1993,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 2,
+        "acoustic": 4
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 4.11,
+          "end": 4.347,
+          "mms_score": 0.0556,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 4.347,
+          "end": 4.634,
+          "mms_score": 0.3204,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 4.928,
+          "end": 5.255,
+          "mms_score": 0.2009,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 5.255,
+          "end": 5.628,
+          "mms_score": 0.1375,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 5.628,
+          "end": 6.792,
+          "mms_score": 0.2759,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 7.219,
+          "end": 7.71,
+          "mms_score": 0.2055,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 3,
+      "text": "दम दरा, दम-दम",
+      "start": 7.71,
+      "end": 9.88,
+      "vocal_start": 7.71,
+      "vocal_end": 9.88,
+      "extended_gap": false,
+      "average_mms_score": 0.2101,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 7.71,
+          "end": 8.144,
+          "mms_score": 0.0495,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 8.144,
+          "end": 8.795,
+          "mms_score": 0.0501,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 9.148,
+          "end": 9.88,
+          "mms_score": 0.5307,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 4,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 9.88,
+      "end": 14.4,
+      "vocal_start": 9.88,
+      "vocal_end": 14.4,
+      "extended_gap": false,
+      "average_mms_score": 0.5587,
+      "timing_sources": {
+        "mms-high": 5,
+        "mms-acoustic": 0,
+        "acoustic": 1
+      },
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 9.88,
+          "end": 10.009,
+          "mms_score": 0.0002,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 10.009,
+          "end": 10.3,
+          "mms_score": 0.6836,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 10.461,
+          "end": 10.799,
+          "mms_score": 0.5583,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 10.927,
+          "end": 11.372,
+          "mms_score": 0.6266,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 11.484,
+          "end": 11.881,
+          "mms_score": 0.7321,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 11.978,
+          "end": 13.869,
+          "mms_score": 0.7515,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 5,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 14.4,
+      "end": 17.65,
+      "vocal_start": 14.4,
+      "vocal_end": 17.65,
+      "extended_gap": false,
+      "average_mms_score": 0.1584,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 14.4,
+          "end": 14.695,
+          "mms_score": 0.1986,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 14.695,
+          "end": 15.139,
+          "mms_score": 0.2225,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 15.139,
+          "end": 15.434,
+          "mms_score": 0.1284,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 15.434,
+          "end": 15.877,
+          "mms_score": 0.1659,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 15.877,
+          "end": 17.207,
+          "mms_score": 0.1031,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 17.207,
+          "end": 17.65,
+          "mms_score": 0.1318,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 6,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 17.65,
+      "end": 20.95,
+      "vocal_start": 17.65,
+      "vocal_end": 20.95,
+      "extended_gap": false,
+      "average_mms_score": 0.1551,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 17.65,
+          "end": 17.95,
+          "mms_score": 0.1411,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 17.95,
+          "end": 18.4,
+          "mms_score": 0.1212,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 18.4,
+          "end": 18.7,
+          "mms_score": 0.2103,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 18.7,
+          "end": 19.15,
+          "mms_score": 0.1281,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 19.15,
+          "end": 20.5,
+          "mms_score": 0.1998,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 20.5,
+          "end": 20.95,
+          "mms_score": 0.1302,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 7,
+      "text": "दम दरा, दम-दम",
+      "start": 20.95,
+      "end": 23.25,
+      "vocal_start": 20.95,
+      "vocal_end": 23.25,
+      "extended_gap": false,
+      "average_mms_score": 0.1584,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 3
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 20.95,
+          "end": 21.41,
+          "mms_score": 0.0977,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 21.41,
+          "end": 22.1,
+          "mms_score": 0.1985,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 22.1,
+          "end": 23.25,
+          "mms_score": 0.179,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 8,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 23.25,
+      "end": 28.05,
+      "vocal_start": 23.25,
+      "vocal_end": 28.05,
+      "extended_gap": false,
+      "average_mms_score": 0.3663,
+      "timing_sources": {
+        "mms-high": 1,
+        "mms-acoustic": 3,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 23.25,
+          "end": 23.416,
+          "mms_score": 0.0011,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 23.416,
+          "end": 23.956,
+          "mms_score": 0.3493,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 24.067,
+          "end": 24.404,
+          "mms_score": 0.4328,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 24.404,
+          "end": 24.744,
+          "mms_score": 0.5695,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 25.283,
+          "end": 25.839,
+          "mms_score": 0.4676,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 27.136,
+          "end": 28.05,
+          "mms_score": 0.3772,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 9,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "start": 28.05,
+      "end": 34.28,
+      "vocal_start": 28.05,
+      "vocal_end": 34.28,
+      "extended_gap": false,
+      "average_mms_score": 0.3653,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 3,
+        "acoustic": 3
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 28.05,
+          "end": 28.552,
+          "mms_score": 0.108,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 28.552,
+          "end": 28.717,
+          "mms_score": 0.4127,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "romanized": "besvaadiibesvaadii",
+          "start": 28.75,
+          "end": 30.988,
+          "mms_score": 0.4135,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 32.376,
+          "end": 33.415,
+          "mms_score": 0.2481,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 33.415,
+          "end": 33.465,
+          "mms_score": 0.4765,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सजना",
+          "romanized": "sajanaa",
+          "start": 33.415,
+          "end": 33.465,
+          "mms_score": 0.5327,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 10,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना, हो",
+      "start": 34.28,
+      "end": 41.12,
+      "vocal_start": 34.28,
+      "vocal_end": 41.12,
+      "extended_gap": false,
+      "average_mms_score": 0.5059,
+      "timing_sources": {
+        "mms-high": 4,
+        "mms-acoustic": 1,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 34.28,
+          "end": 34.489,
+          "mms_score": 0.5649,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 34.553,
+          "end": 34.986,
+          "mms_score": 0.5789,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "romanized": "besvaadiibesvaadii",
+          "start": 35.018,
+          "end": 36.978,
+          "mms_score": 0.6176,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 37.552,
+          "end": 38.601,
+          "mms_score": 0.3744,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 39.81,
+          "end": 39.86,
+          "mms_score": 0.6744,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सजना,",
+          "romanized": "sajanaa",
+          "start": 39.86,
+          "end": 39.91,
+          "mms_score": 0.6627,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "हो",
+          "romanized": "ho",
+          "start": 40.76,
+          "end": 41.12,
+          "mms_score": 0.0682,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 11,
+      "text": "रूखी रे, वो रूखी रे, काटूँ रे काटे कटेना",
+      "start": 41.12,
+      "end": 50.82,
+      "vocal_start": 41.12,
+      "vocal_end": 50.82,
+      "extended_gap": false,
+      "average_mms_score": 0.6914,
+      "timing_sources": {
+        "mms-high": 6,
+        "mms-acoustic": 3,
+        "acoustic": 0
+      },
+      "words": [
+        {
+          "word": "रूखी",
+          "romanized": "ruukhii",
+          "start": 41.12,
+          "end": 41.642,
+          "mms_score": 0.4894,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रे,",
+          "romanized": "re",
+          "start": 41.642,
+          "end": 41.749,
+          "mms_score": 0.7921,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "वो",
+          "romanized": "vo",
+          "start": 42.006,
+          "end": 42.215,
+          "mms_score": 0.7028,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "रूखी",
+          "romanized": "ruukhii",
+          "start": 42.758,
+          "end": 43.485,
+          "mms_score": 0.5399,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रे,",
+          "romanized": "re",
+          "start": 43.485,
+          "end": 43.535,
+          "mms_score": 0.7542,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "काटूँ",
+          "romanized": "kaattuum",
+          "start": 44.766,
+          "end": 45.364,
+          "mms_score": 0.5479,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 45.364,
+          "end": 45.414,
+          "mms_score": 0.8684,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "काटे",
+          "romanized": "kaatte",
+          "start": 45.54,
+          "end": 46.136,
+          "mms_score": 0.8006,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "कटेना",
+          "romanized": "kattenaa",
+          "start": 46.889,
+          "end": 48.142,
+          "mms_score": 0.7274,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 12,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "start": 50.82,
+      "end": 57.23,
+      "vocal_start": 50.82,
+      "vocal_end": 56.22,
+      "extended_gap": false,
+      "average_mms_score": 0.3989,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 5,
+        "acoustic": 1
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 50.82,
+          "end": 51.201,
+          "mms_score": 0.4392,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 51.256,
+          "end": 51.735,
+          "mms_score": 0.3397,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "romanized": "besvaadiibesvaadii",
+          "start": 51.746,
+          "end": 53.808,
+          "mms_score": 0.4754,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 53.83,
+          "end": 54.807,
+          "mms_score": 0.3291,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 55.42,
+          "end": 55.47,
+          "mms_score": 0.3436,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सजना",
+          "romanized": "sajanaa",
+          "start": 55.47,
+          "end": 55.674,
+          "mms_score": 0.4666,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 13,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "start": 57.23,
+      "end": 63.98,
+      "vocal_start": 57.291,
+      "vocal_end": 63.98,
+      "extended_gap": false,
+      "average_mms_score": 0.6578,
+      "timing_sources": {
+        "mms-high": 4,
+        "mms-acoustic": 0,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 57.355,
+          "end": 57.76,
+          "mms_score": 0.6503,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 57.84,
+          "end": 58.293,
+          "mms_score": 0.7812,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "romanized": "besvaadiibesvaadii",
+          "start": 58.325,
+          "end": 60.35,
+          "mms_score": 0.7021,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 60.43,
+          "end": 61.39,
+          "mms_score": 0.6089,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 63.051,
+          "end": 63.237,
+          "mms_score": 0.4853,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सजना",
+          "romanized": "sajanaa",
+          "start": 63.237,
+          "end": 63.98,
+          "mms_score": 0.7192,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 14,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 63.98,
+      "end": 67.63,
+      "vocal_start": 63.98,
+      "vocal_end": 67.63,
+      "extended_gap": false,
+      "average_mms_score": 0.0873,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 63.98,
+          "end": 64.312,
+          "mms_score": 0.0404,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 64.312,
+          "end": 64.81,
+          "mms_score": 0.0613,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 64.81,
+          "end": 65.141,
+          "mms_score": 0.0571,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 65.141,
+          "end": 65.639,
+          "mms_score": 0.0749,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 65.639,
+          "end": 67.132,
+          "mms_score": 0.1255,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 67.132,
+          "end": 67.63,
+          "mms_score": 0.1646,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 15,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 67.63,
+      "end": 70.71,
+      "vocal_start": 67.63,
+      "vocal_end": 70.71,
+      "extended_gap": false,
+      "average_mms_score": 0.148,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 5
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 67.63,
+          "end": 67.91,
+          "mms_score": 0.0825,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 67.91,
+          "end": 68.33,
+          "mms_score": 0.0863,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 68.33,
+          "end": 68.61,
+          "mms_score": 0.1893,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 68.61,
+          "end": 68.922,
+          "mms_score": 0.1121,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 68.922,
+          "end": 70.0,
+          "mms_score": 0.2563,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 70.29,
+          "end": 70.71,
+          "mms_score": 0.1614,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 16,
+      "text": "दम दरा, दम-दम",
+      "start": 70.71,
+      "end": 72.92,
+      "vocal_start": 70.71,
+      "vocal_end": 72.92,
+      "extended_gap": false,
+      "average_mms_score": 0.1859,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 70.71,
+          "end": 71.152,
+          "mms_score": 0.1596,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 71.152,
+          "end": 71.815,
+          "mms_score": 0.0704,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 72.356,
+          "end": 72.92,
+          "mms_score": 0.3277,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 17,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 72.92,
+      "end": 77.63,
+      "vocal_start": 72.92,
+      "vocal_end": 77.63,
+      "extended_gap": false,
+      "average_mms_score": 0.709,
+      "timing_sources": {
+        "mms-high": 5,
+        "mms-acoustic": 0,
+        "acoustic": 1
+      },
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 72.92,
+          "end": 73.055,
+          "mms_score": 0.7591,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 73.055,
+          "end": 73.575,
+          "mms_score": 0.7663,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 73.735,
+          "end": 74.093,
+          "mms_score": 0.5839,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 74.222,
+          "end": 74.69,
+          "mms_score": 0.6951,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 74.754,
+          "end": 75.174,
+          "mms_score": 0.793,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 75.27,
+          "end": 77.164,
+          "mms_score": 0.6568,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 18,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 77.63,
+      "end": 81.58,
+      "vocal_start": 77.63,
+      "vocal_end": 81.58,
+      "extended_gap": false,
+      "average_mms_score": 0.2308,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 3,
+        "acoustic": 3
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 77.63,
+          "end": 77.891,
+          "mms_score": 0.0902,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 77.891,
+          "end": 78.123,
+          "mms_score": 0.2546,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 78.123,
+          "end": 78.428,
+          "mms_score": 0.29,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 78.887,
+          "end": 79.218,
+          "mms_score": 0.2424,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 79.218,
+          "end": 80.334,
+          "mms_score": 0.2883,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 81.041,
+          "end": 81.58,
+          "mms_score": 0.2192,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 19,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 81.58,
+      "end": 84.87,
+      "vocal_start": 81.58,
+      "vocal_end": 84.87,
+      "extended_gap": false,
+      "average_mms_score": 0.1785,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 5
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 81.58,
+          "end": 81.858,
+          "mms_score": 0.0357,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 81.858,
+          "end": 82.237,
+          "mms_score": 0.2597,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 82.328,
+          "end": 82.627,
+          "mms_score": 0.2301,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 82.627,
+          "end": 83.075,
+          "mms_score": 0.2458,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 83.075,
+          "end": 84.421,
+          "mms_score": 0.17,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 84.421,
+          "end": 84.87,
+          "mms_score": 0.1296,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 20,
+      "text": "दम दरा, दम-दम",
+      "start": 84.87,
+      "end": 86.55,
+      "vocal_start": 84.87,
+      "vocal_end": 86.55,
+      "extended_gap": false,
+      "average_mms_score": 0.1455,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 84.87,
+          "end": 85.206,
+          "mms_score": 0.0692,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 85.206,
+          "end": 85.71,
+          "mms_score": 0.0251,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 85.926,
+          "end": 86.55,
+          "mms_score": 0.3422,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 21,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 86.55,
+      "end": 129.59,
+      "vocal_start": 86.55,
+      "vocal_end": 98.469,
+      "extended_gap": true,
+      "average_mms_score": 0.2777,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 2,
+        "acoustic": 4
+      },
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 86.55,
+          "end": 87.118,
+          "mms_score": 0.0291,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 92.038,
+          "end": 92.088,
+          "mms_score": 0.3925,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 92.088,
+          "end": 92.138,
+          "mms_score": 0.1856,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 95.066,
+          "end": 95.177,
+          "mms_score": 0.2999,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 95.177,
+          "end": 96.199,
+          "mms_score": 0.5156,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 96.199,
+          "end": 98.469,
+          "mms_score": 0.2438,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 22,
+      "text": "ना जा चकरी के मारे, ना जा सौतन पुकारे",
+      "start": 129.59,
+      "end": 137.53,
+      "vocal_start": 129.59,
+      "vocal_end": 137.53,
+      "extended_gap": false,
+      "average_mms_score": 0.6703,
+      "timing_sources": {
+        "mms-high": 8,
+        "mms-acoustic": 1,
+        "acoustic": 0
+      },
+      "words": [
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 129.59,
+          "end": 129.768,
+          "mms_score": 0.6543,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "जा",
+          "romanized": "jaa",
+          "start": 129.88,
+          "end": 130.25,
+          "mms_score": 0.6515,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "चकरी",
+          "romanized": "cakarii",
+          "start": 130.683,
+          "end": 131.616,
+          "mms_score": 0.6192,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "के",
+          "romanized": "ke",
+          "start": 131.681,
+          "end": 131.874,
+          "mms_score": 0.9454,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "मारे,",
+          "romanized": "maare",
+          "start": 132.034,
+          "end": 132.694,
+          "mms_score": 0.7709,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 132.966,
+          "end": 133.241,
+          "mms_score": 0.6873,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "जा",
+          "romanized": "jaa",
+          "start": 133.353,
+          "end": 133.707,
+          "mms_score": 0.6552,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "सौतन",
+          "romanized": "sautan",
+          "start": 134.445,
+          "end": 135.252,
+          "mms_score": 0.3043,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "पुकारे",
+          "romanized": "pukaare",
+          "start": 135.252,
+          "end": 136.118,
+          "mms_score": 0.745,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 23,
+      "text": "सावन आएगा तो पूछेगा ना जा रेे",
+      "start": 137.53,
+      "end": 145.37,
+      "vocal_start": 137.53,
+      "vocal_end": 145.37,
+      "extended_gap": false,
+      "average_mms_score": 0.364,
+      "timing_sources": {
+        "mms-high": 1,
+        "mms-acoustic": 5,
+        "acoustic": 1
+      },
+      "words": [
+        {
+          "word": "सावन",
+          "romanized": "saavan",
+          "start": 137.53,
+          "end": 138.518,
+          "mms_score": 0.0235,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "आएगा",
+          "romanized": "aaegaa",
+          "start": 138.518,
+          "end": 139.144,
+          "mms_score": 0.2764,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "तो",
+          "romanized": "to",
+          "start": 139.21,
+          "end": 139.583,
+          "mms_score": 0.4098,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "पूछेगा",
+          "romanized": "puuchegaa",
+          "start": 139.671,
+          "end": 141.22,
+          "mms_score": 0.3589,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 141.815,
+          "end": 142.254,
+          "mms_score": 0.4698,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "जा",
+          "romanized": "jaa",
+          "start": 142.728,
+          "end": 143.195,
+          "mms_score": 0.3693,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रेे",
+          "romanized": "ree",
+          "start": 143.195,
+          "end": 145.048,
+          "mms_score": 0.6401,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 24,
+      "text": "फीकी-फीकी बेस्वादी ये रतीयाँ",
+      "start": 145.37,
+      "end": 148.26,
+      "vocal_start": 145.37,
+      "vocal_end": 148.26,
+      "extended_gap": false,
+      "average_mms_score": 0.1025,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 4
+      },
+      "words": [
+        {
+          "word": "फीकी-फीकी",
+          "romanized": "phiikiiphiikii",
+          "start": 145.37,
+          "end": 146.41,
+          "mms_score": 0.0375,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 146.41,
+          "end": 147.335,
+          "mms_score": 0.1339,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "ये",
+          "romanized": "ye",
+          "start": 147.335,
+          "end": 147.566,
+          "mms_score": 0.0664,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "रतीयाँ",
+          "romanized": "ratiiyaam",
+          "start": 147.566,
+          "end": 148.26,
+          "mms_score": 0.1722,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 25,
+      "text": "काटूँ रे कटे ना, कटे ना",
+      "start": 148.26,
+      "end": 151.65,
+      "vocal_start": 148.26,
+      "vocal_end": 151.65,
+      "extended_gap": false,
+      "average_mms_score": 0.5216,
+      "timing_sources": {
+        "mms-high": 2,
+        "mms-acoustic": 2,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "काटूँ",
+          "romanized": "kaattuum",
+          "start": 148.26,
+          "end": 148.864,
+          "mms_score": 0.3499,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 149.257,
+          "end": 149.507,
+          "mms_score": 0.0028,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 149.507,
+          "end": 149.718,
+          "mms_score": 0.8091,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "ना,",
+          "romanized": "naa",
+          "start": 149.943,
+          "end": 150.712,
+          "mms_score": 0.8031,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 150.771,
+          "end": 151.311,
+          "mms_score": 0.3597,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 151.311,
+          "end": 151.65,
+          "mms_score": 0.8051,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 26,
+      "text": "अब तेरे बिना सजना-सजना काटे कटे ना",
+      "start": 151.65,
+      "end": 157.03,
+      "vocal_start": 151.65,
+      "vocal_end": 156.519,
+      "extended_gap": false,
+      "average_mms_score": 0.5177,
+      "timing_sources": {
+        "mms-high": 4,
+        "mms-acoustic": 1,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "अब",
+          "romanized": "ab",
+          "start": 151.65,
+          "end": 151.998,
+          "mms_score": 0.0143,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 151.998,
+          "end": 152.191,
+          "mms_score": 0.3967,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 152.191,
+          "end": 152.239,
+          "mms_score": 0.6634,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "सजना-सजना",
+          "romanized": "sajanaasajanaa",
+          "start": 152.239,
+          "end": 153.74,
+          "mms_score": 0.6995,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "काटे",
+          "romanized": "kaatte",
+          "start": 153.869,
+          "end": 154.425,
+          "mms_score": 0.819,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 154.875,
+          "end": 155.268,
+          "mms_score": 0.6898,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 155.672,
+          "end": 155.972,
+          "mms_score": 0.3412,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 27,
+      "text": "कटे ना, कटे ना तेरे बिना",
+      "start": 157.03,
+      "end": 161.85,
+      "vocal_start": 157.293,
+      "vocal_end": 161.85,
+      "extended_gap": false,
+      "average_mms_score": 0.2147,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 2,
+        "acoustic": 4
+      },
+      "words": [
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 157.326,
+          "end": 157.834,
+          "mms_score": 0.2577,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "ना,",
+          "romanized": "naa",
+          "start": 158.053,
+          "end": 158.559,
+          "mms_score": 0.1419,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 158.559,
+          "end": 159.318,
+          "mms_score": 0.2096,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 159.318,
+          "end": 159.825,
+          "mms_score": 0.204,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 159.825,
+          "end": 160.837,
+          "mms_score": 0.1968,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 161.007,
+          "end": 161.85,
+          "mms_score": 0.2782,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 28,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना, हो",
+      "start": 161.85,
+      "end": 167.94,
+      "vocal_start": 161.85,
+      "vocal_end": 167.94,
+      "extended_gap": false,
+      "average_mms_score": 0.2235,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 3,
+        "acoustic": 5
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 161.85,
+          "end": 162.508,
+          "mms_score": 0.0363,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 162.508,
+          "end": 162.81,
+          "mms_score": 0.0362,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 162.81,
+          "end": 163.3,
+          "mms_score": 0.2868,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 163.311,
+          "end": 164.344,
+          "mms_score": 0.404,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 165.8,
+          "end": 166.788,
+          "mms_score": 0.215,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 166.788,
+          "end": 166.838,
+          "mms_score": 0.366,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सजना,",
+          "romanized": "sajanaa",
+          "start": 166.788,
+          "end": 166.838,
+          "mms_score": 0.3988,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "हो",
+          "romanized": "ho",
+          "start": 167.611,
+          "end": 167.94,
+          "mms_score": 0.0452,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 29,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 167.94,
+      "end": 171.2,
+      "vocal_start": 167.94,
+      "vocal_end": 171.2,
+      "extended_gap": false,
+      "average_mms_score": 0.1117,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 167.94,
+          "end": 168.236,
+          "mms_score": 0.1223,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 168.236,
+          "end": 168.681,
+          "mms_score": 0.1266,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 168.681,
+          "end": 168.977,
+          "mms_score": 0.0958,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 168.977,
+          "end": 169.422,
+          "mms_score": 0.1147,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 169.422,
+          "end": 170.755,
+          "mms_score": 0.1051,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 170.755,
+          "end": 171.2,
+          "mms_score": 0.1059,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 30,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 171.2,
+      "end": 174.66,
+      "vocal_start": 171.2,
+      "vocal_end": 174.66,
+      "extended_gap": false,
+      "average_mms_score": 0.1551,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 2,
+        "acoustic": 4
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 171.2,
+          "end": 171.515,
+          "mms_score": 0.028,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 171.515,
+          "end": 171.986,
+          "mms_score": 0.062,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 171.986,
+          "end": 172.093,
+          "mms_score": 0.043,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 172.093,
+          "end": 172.318,
+          "mms_score": 0.2829,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 172.34,
+          "end": 173.585,
+          "mms_score": 0.3244,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 174.188,
+          "end": 174.66,
+          "mms_score": 0.1905,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 31,
+      "text": "दम दरा, दम-दम",
+      "start": 174.66,
+      "end": 176.87,
+      "vocal_start": 174.66,
+      "vocal_end": 176.87,
+      "extended_gap": false,
+      "average_mms_score": 0.2605,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 174.66,
+          "end": 175.102,
+          "mms_score": 0.4489,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 175.102,
+          "end": 175.765,
+          "mms_score": 0.0074,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 176.185,
+          "end": 176.87,
+          "mms_score": 0.3251,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 32,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 176.87,
+      "end": 204.71,
+      "vocal_start": 176.87,
+      "vocal_end": 179.89,
+      "extended_gap": true,
+      "average_mms_score": 0.0683,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 176.87,
+          "end": 177.014,
+          "mms_score": 0.0063,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 177.014,
+          "end": 177.733,
+          "mms_score": 0.0823,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 177.733,
+          "end": 178.164,
+          "mms_score": 0.1408,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 178.164,
+          "end": 178.739,
+          "mms_score": 0.0908,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 178.739,
+          "end": 179.314,
+          "mms_score": 0.0293,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 179.314,
+          "end": 179.89,
+          "mms_score": 0.0603,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 33,
+      "text": "तेरे बिना, तेरे बिना चाँद का सोना खोटा रे",
+      "start": 204.71,
+      "end": 216.38,
+      "vocal_start": 204.71,
+      "vocal_end": 216.38,
+      "extended_gap": false,
+      "average_mms_score": 0.1515,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 9
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 204.71,
+          "end": 206.169,
+          "mms_score": 0.0294,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिना,",
+          "romanized": "binaa",
+          "start": 206.169,
+          "end": 207.628,
+          "mms_score": 0.1319,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 207.628,
+          "end": 209.086,
+          "mms_score": 0.1905,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 209.086,
+          "end": 210.545,
+          "mms_score": 0.1691,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "चाँद",
+          "romanized": "caamd",
+          "start": 210.545,
+          "end": 212.004,
+          "mms_score": 0.1406,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "का",
+          "romanized": "kaa",
+          "start": 212.004,
+          "end": 212.733,
+          "mms_score": 0.1396,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सोना",
+          "romanized": "sonaa",
+          "start": 212.733,
+          "end": 214.192,
+          "mms_score": 0.1799,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "खोटा",
+          "romanized": "khottaa",
+          "start": 214.192,
+          "end": 215.651,
+          "mms_score": 0.1646,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 215.651,
+          "end": 216.38,
+          "mms_score": 0.2177,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 34,
+      "text": "पीली-पीली धूल उड़ावे वे झूटा रे",
+      "start": 216.38,
+      "end": 222.75,
+      "vocal_start": 216.38,
+      "vocal_end": 222.75,
+      "extended_gap": false,
+      "average_mms_score": 0.3345,
+      "timing_sources": {
+        "mms-high": 1,
+        "mms-acoustic": 3,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "पीली-पीली",
+          "romanized": "piiliipiilii",
+          "start": 216.38,
+          "end": 217.626,
+          "mms_score": 0.2868,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "धूल",
+          "romanized": "dhuul",
+          "start": 218.585,
+          "end": 219.051,
+          "mms_score": 0.1491,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "उड़ावे",
+          "romanized": "uddaave",
+          "start": 219.051,
+          "end": 219.885,
+          "mms_score": 0.3451,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "वे",
+          "romanized": "ve",
+          "start": 220.79,
+          "end": 220.847,
+          "mms_score": 0.0087,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "झूटा",
+          "romanized": "jhuuttaa",
+          "start": 220.847,
+          "end": 220.891,
+          "mms_score": 0.5237,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 220.891,
+          "end": 220.941,
+          "mms_score": 0.6938,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 35,
+      "text": "तेरे संग सोना पीतल, तेरे संग कीकर पीपल",
+      "start": 222.75,
+      "end": 229.11,
+      "vocal_start": 222.75,
+      "vocal_end": 229.11,
+      "extended_gap": false,
+      "average_mms_score": 0.5643,
+      "timing_sources": {
+        "mms-high": 6,
+        "mms-acoustic": 0,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 222.75,
+          "end": 223.598,
+          "mms_score": 0.4728,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "संग",
+          "romanized": "samg",
+          "start": 223.598,
+          "end": 223.978,
+          "mms_score": 0.0082,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सोना",
+          "romanized": "sonaa",
+          "start": 223.978,
+          "end": 224.42,
+          "mms_score": 0.7298,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "पीतल,",
+          "romanized": "piital",
+          "start": 224.581,
+          "end": 225.232,
+          "mms_score": 0.5637,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 225.745,
+          "end": 226.252,
+          "mms_score": 0.6562,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "संग",
+          "romanized": "samg",
+          "start": 226.428,
+          "end": 226.908,
+          "mms_score": 0.6531,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "कीकर",
+          "romanized": "kiikar",
+          "start": 227.101,
+          "end": 227.752,
+          "mms_score": 0.8168,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "पीपल",
+          "romanized": "piipal",
+          "start": 227.896,
+          "end": 228.532,
+          "mms_score": 0.614,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 36,
+      "text": "आजा, कटे ना रतियाँ",
+      "start": 229.11,
+      "end": 235.03,
+      "vocal_start": 229.11,
+      "vocal_end": 234.967,
+      "extended_gap": false,
+      "average_mms_score": 0.8011,
+      "timing_sources": {
+        "mms-high": 4,
+        "mms-acoustic": 0,
+        "acoustic": 0
+      },
+      "words": [
+        {
+          "word": "आजा,",
+          "romanized": "aajaa",
+          "start": 229.11,
+          "end": 229.715,
+          "mms_score": 0.8874,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 229.811,
+          "end": 230.335,
+          "mms_score": 0.9015,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 230.56,
+          "end": 231.514,
+          "mms_score": 0.8644,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "रतियाँ",
+          "romanized": "ratiyaam",
+          "start": 231.594,
+          "end": 234.198,
+          "mms_score": 0.551,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 37,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 235.03,
+      "end": 239.01,
+      "vocal_start": 235.196,
+      "vocal_end": 239.01,
+      "extended_gap": false,
+      "average_mms_score": 0.3545,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 6,
+        "acoustic": 0
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 235.238,
+          "end": 235.505,
+          "mms_score": 0.2791,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 235.638,
+          "end": 236.103,
+          "mms_score": 0.3515,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 236.114,
+          "end": 236.359,
+          "mms_score": 0.2669,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 236.502,
+          "end": 236.958,
+          "mms_score": 0.4206,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 236.969,
+          "end": 238.278,
+          "mms_score": 0.2719,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 238.344,
+          "end": 239.01,
+          "mms_score": 0.5372,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 38,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 239.01,
+      "end": 242.27,
+      "vocal_start": 239.01,
+      "vocal_end": 242.27,
+      "extended_gap": false,
+      "average_mms_score": 0.1509,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 5
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 239.01,
+          "end": 239.236,
+          "mms_score": 0.1772,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 239.236,
+          "end": 239.577,
+          "mms_score": 0.3035,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 239.751,
+          "end": 240.047,
+          "mms_score": 0.0614,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 240.047,
+          "end": 240.492,
+          "mms_score": 0.1275,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 240.492,
+          "end": 241.825,
+          "mms_score": 0.1251,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 241.825,
+          "end": 242.27,
+          "mms_score": 0.1107,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 39,
+      "text": "दम दरा, दम-दम",
+      "start": 242.27,
+      "end": 244.49,
+      "vocal_start": 242.27,
+      "vocal_end": 244.49,
+      "extended_gap": false,
+      "average_mms_score": 0.2865,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 2,
+        "acoustic": 1
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 242.27,
+          "end": 242.659,
+          "mms_score": 0.2326,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 242.659,
+          "end": 243.114,
+          "mms_score": 0.3228,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 243.28,
+          "end": 244.49,
+          "mms_score": 0.3041,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 40,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 244.49,
+      "end": 249.29,
+      "vocal_start": 244.49,
+      "vocal_end": 249.29,
+      "extended_gap": false,
+      "average_mms_score": 0.4246,
+      "timing_sources": {
+        "mms-high": 1,
+        "mms-acoustic": 4,
+        "acoustic": 1
+      },
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 244.49,
+          "end": 244.656,
+          "mms_score": 0.3094,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 244.656,
+          "end": 245.428,
+          "mms_score": 0.4398,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 245.549,
+          "end": 245.979,
+          "mms_score": 0.4966,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 246.079,
+          "end": 246.553,
+          "mms_score": 0.2963,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 246.553,
+          "end": 246.826,
+          "mms_score": 0.5766,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 247.399,
+          "end": 248.296,
+          "mms_score": 0.4288,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 41,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना",
+      "start": 249.29,
+      "end": 254.99,
+      "vocal_start": 249.29,
+      "vocal_end": 254.751,
+      "extended_gap": false,
+      "average_mms_score": 0.5509,
+      "timing_sources": {
+        "mms-high": 5,
+        "mms-acoustic": 1,
+        "acoustic": 1
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 249.29,
+          "end": 249.588,
+          "mms_score": 0.539,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 249.588,
+          "end": 249.958,
+          "mms_score": 0.7165,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 250.006,
+          "end": 250.881,
+          "mms_score": 0.7174,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 250.93,
+          "end": 251.837,
+          "mms_score": 0.7126,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 251.885,
+          "end": 252.651,
+          "mms_score": 0.5674,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 253.921,
+          "end": 253.971,
+          "mms_score": 0.011,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सजना",
+          "romanized": "sajanaa",
+          "start": 253.971,
+          "end": 254.021,
+          "mms_score": 0.5924,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        }
+      ]
+    },
+    {
+      "line_number": 42,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना, हो",
+      "start": 254.99,
+      "end": 262.72,
+      "vocal_start": 255.63,
+      "vocal_end": 262.72,
+      "extended_gap": false,
+      "average_mms_score": 0.5682,
+      "timing_sources": {
+        "mms-high": 5,
+        "mms-acoustic": 1,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 255.695,
+          "end": 256.105,
+          "mms_score": 0.6759,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बिना",
+          "romanized": "binaa",
+          "start": 256.169,
+          "end": 256.642,
+          "mms_score": 0.721,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 256.674,
+          "end": 257.622,
+          "mms_score": 0.6784,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "बेस्वादी",
+          "romanized": "besvaadii",
+          "start": 257.654,
+          "end": 258.585,
+          "mms_score": 0.6048,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "रतियाँ,",
+          "romanized": "ratiyaam",
+          "start": 259.121,
+          "end": 260.233,
+          "mms_score": 0.4631,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 261.329,
+          "end": 261.379,
+          "mms_score": 0.6689,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "सजना,",
+          "romanized": "sajanaa",
+          "start": 261.379,
+          "end": 261.429,
+          "mms_score": 0.6639,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "हो",
+          "romanized": "ho",
+          "start": 262.337,
+          "end": 262.72,
+          "mms_score": 0.0693,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 43,
+      "text": "रूखी रे, ओ रूखी रे, काटूँ रे काटे कटे ना",
+      "start": 262.72,
+      "end": 272.13,
+      "vocal_start": 262.72,
+      "vocal_end": 272.13,
+      "extended_gap": false,
+      "average_mms_score": 0.4646,
+      "timing_sources": {
+        "mms-high": 2,
+        "mms-acoustic": 7,
+        "acoustic": 1
+      },
+      "words": [
+        {
+          "word": "रूखी",
+          "romanized": "ruukhii",
+          "start": 262.72,
+          "end": 263.363,
+          "mms_score": 0.4351,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रे,",
+          "romanized": "re",
+          "start": 263.363,
+          "end": 263.478,
+          "mms_score": 0.6336,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "ओ",
+          "romanized": "o",
+          "start": 264.617,
+          "end": 264.667,
+          "mms_score": 0.4446,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "रूखी",
+          "romanized": "ruukhii",
+          "start": 264.667,
+          "end": 265.023,
+          "mms_score": 0.4635,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रे,",
+          "romanized": "re",
+          "start": 265.023,
+          "end": 265.073,
+          "mms_score": 0.5781,
+          "timing_source": "mms-high",
+          "confidence_level": "high"
+        },
+        {
+          "word": "काटूँ",
+          "romanized": "kaattuum",
+          "start": 266.259,
+          "end": 267.342,
+          "mms_score": 0.3139,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "रे",
+          "romanized": "re",
+          "start": 267.375,
+          "end": 267.733,
+          "mms_score": 0.5191,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "काटे",
+          "romanized": "kaatte",
+          "start": 267.854,
+          "end": 268.724,
+          "mms_score": 0.3052,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "कटे",
+          "romanized": "katte",
+          "start": 269.165,
+          "end": 269.834,
+          "mms_score": 0.4577,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "ना",
+          "romanized": "naa",
+          "start": 269.944,
+          "end": 270.412,
+          "mms_score": 0.4952,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 44,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 272.13,
+      "end": 276.08,
+      "vocal_start": 272.13,
+      "vocal_end": 276.08,
+      "extended_gap": false,
+      "average_mms_score": 0.405,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 6,
+        "acoustic": 0
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 272.13,
+          "end": 272.314,
+          "mms_score": 0.4752,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 272.424,
+          "end": 272.854,
+          "mms_score": 0.2813,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 272.909,
+          "end": 273.192,
+          "mms_score": 0.4604,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 273.302,
+          "end": 273.776,
+          "mms_score": 0.4908,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 273.776,
+          "end": 275.231,
+          "mms_score": 0.3275,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 275.418,
+          "end": 276.068,
+          "mms_score": 0.3947,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 45,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 276.08,
+      "end": 279.35,
+      "vocal_start": 276.08,
+      "vocal_end": 279.35,
+      "extended_gap": false,
+      "average_mms_score": 0.1393,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 276.08,
+          "end": 276.377,
+          "mms_score": 0.0474,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 276.377,
+          "end": 276.823,
+          "mms_score": 0.1749,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 276.823,
+          "end": 277.12,
+          "mms_score": 0.1743,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 277.12,
+          "end": 277.566,
+          "mms_score": 0.1925,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 277.566,
+          "end": 278.904,
+          "mms_score": 0.1742,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 278.904,
+          "end": 279.35,
+          "mms_score": 0.0727,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 46,
+      "text": "दम दरा, दम-दम",
+      "start": 279.35,
+      "end": 281.74,
+      "vocal_start": 279.35,
+      "vocal_end": 281.74,
+      "extended_gap": false,
+      "average_mms_score": 0.1878,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 2
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 279.35,
+          "end": 279.828,
+          "mms_score": 0.1048,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 279.828,
+          "end": 280.545,
+          "mms_score": 0.1809,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 280.727,
+          "end": 281.74,
+          "mms_score": 0.2778,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    {
+      "line_number": 47,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 281.74,
+      "end": 286.2,
+      "vocal_start": 281.74,
+      "vocal_end": 286.2,
+      "extended_gap": false,
+      "average_mms_score": 0.225,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 1,
+        "acoustic": 5
+      },
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 281.74,
+          "end": 281.952,
+          "mms_score": 0.0478,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 281.952,
+          "end": 282.719,
+          "mms_score": 0.2609,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 282.719,
+          "end": 282.844,
+          "mms_score": 0.4056,
+          "timing_source": "mms-acoustic",
+          "confidence_level": "medium"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 283.651,
+          "end": 284.501,
+          "mms_score": 0.1974,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 284.501,
+          "end": 285.35,
+          "mms_score": 0.1784,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 285.35,
+          "end": 286.2,
+          "mms_score": 0.2601,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 48,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 286.2,
+      "end": 289.89,
+      "vocal_start": 286.2,
+      "vocal_end": 289.89,
+      "extended_gap": false,
+      "average_mms_score": 0.1078,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 286.2,
+          "end": 286.535,
+          "mms_score": 0.0901,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 286.535,
+          "end": 287.039,
+          "mms_score": 0.1613,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 287.039,
+          "end": 287.374,
+          "mms_score": 0.1037,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 287.374,
+          "end": 287.877,
+          "mms_score": 0.1235,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 287.877,
+          "end": 289.387,
+          "mms_score": 0.0923,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 289.387,
+          "end": 289.89,
+          "mms_score": 0.0757,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 49,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "start": 289.89,
+      "end": 293.22,
+      "vocal_start": 289.89,
+      "vocal_end": 293.22,
+      "extended_gap": false,
+      "average_mms_score": 0.0399,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 289.89,
+          "end": 290.193,
+          "mms_score": 0.0174,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 290.193,
+          "end": 290.647,
+          "mms_score": 0.0313,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 290.647,
+          "end": 290.95,
+          "mms_score": 0.0285,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 290.95,
+          "end": 291.404,
+          "mms_score": 0.0426,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "romanized": "mastamasta",
+          "start": 291.404,
+          "end": 292.766,
+          "mms_score": 0.073,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा",
+          "romanized": "daraa",
+          "start": 292.766,
+          "end": 293.22,
+          "mms_score": 0.0465,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 50,
+      "text": "दम दरा, दम-दम",
+      "start": 293.22,
+      "end": 295.38,
+      "vocal_start": 293.22,
+      "vocal_end": 295.38,
+      "extended_gap": false,
+      "average_mms_score": 0.1346,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 3
+      },
+      "words": [
+        {
+          "word": "दम",
+          "romanized": "dam",
+          "start": 293.22,
+          "end": 293.652,
+          "mms_score": 0.1417,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दरा,",
+          "romanized": "daraa",
+          "start": 293.652,
+          "end": 294.3,
+          "mms_score": 0.154,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "दम-दम",
+          "romanized": "damdam",
+          "start": 294.3,
+          "end": 295.38,
+          "mms_score": 0.108,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    },
+    {
+      "line_number": 51,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "start": 295.38,
+      "end": 307.493,
+      "vocal_start": 295.38,
+      "vocal_end": 298.613,
+      "extended_gap": true,
+      "average_mms_score": 0.0661,
+      "timing_sources": {
+        "mms-high": 0,
+        "mms-acoustic": 0,
+        "acoustic": 6
+      },
+      "words": [
+        {
+          "word": "ओ,",
+          "romanized": "o",
+          "start": 295.38,
+          "end": 295.534,
+          "mms_score": 0.0329,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "हम-दम",
+          "romanized": "hamdam",
+          "start": 295.534,
+          "end": 296.304,
+          "mms_score": 0.0794,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "बिन",
+          "romanized": "bin",
+          "start": 296.304,
+          "end": 296.766,
+          "mms_score": 0.0234,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "तेरे",
+          "romanized": "tere",
+          "start": 296.766,
+          "end": 297.381,
+          "mms_score": 0.045,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "क्या",
+          "romanized": "kyaa",
+          "start": 297.381,
+          "end": 297.997,
+          "mms_score": 0.1459,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        },
+        {
+          "word": "जीना?",
+          "romanized": "jiinaa",
+          "start": 297.997,
+          "end": 298.613,
+          "mms_score": 0.0698,
+          "timing_source": "acoustic",
+          "confidence_level": "low"
+        }
+      ]
+    }
+  ],
+  "refinement_version": "V3.1-final-zero-fix",
+  "refinement_notes": "Final timestamp cleanup after V3. Remaining zero-duration or extremely short karaoke words were repaired without rerunning AI alignment."
+}

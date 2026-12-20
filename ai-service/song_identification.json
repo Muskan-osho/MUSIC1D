@@ -1,0 +1,18 @@
+{
+    "identified": false,
+    "acoustid_match_found": true,
+    "metadata_retrieved": false,
+    "metadata_source": null,
+    "identification_status": "needs_review",
+    "ambiguous": true,
+    "artist": null,
+    "title": null,
+    "album": null,
+    "recording_id": null,
+    "match_score": 0.0,
+    "confidence_label": "Very Low",
+    "duration_seconds": null,
+    "source": "AcoustID + MusicBrainz",
+    "audio_file": "D:\\app\\Music1D\\ai-service\\test-audio\\test-song.mp3",
+    "error": "The original recording could not be verified. Multiple recordings have similar fingerprint scores. Additional audio verification is required."
+}

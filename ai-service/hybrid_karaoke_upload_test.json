@@ -1,0 +1,3247 @@
+{
+  "title": "Tere Bina",
+  "artist": "A. R. Rahman",
+  "album": "Guru",
+  "language": "hi",
+  "duration_seconds": 307.493,
+  "total_lines": 51,
+  "total_words": 301,
+  "skipped_line_numbers": [],
+  "alignment": {
+    "timing_source": "Acoustic word detection",
+    "verification_source": "MMS forced alignment",
+    "production_ready": false,
+    "timing_quality_review_required": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 0.33,
+      "end": 4.11,
+      "words": [
+        {
+          "word": "दम",
+          "start": 0.33,
+          "end": 0.674,
+          "verification_score": 0.5734,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "दरा",
+          "start": 0.674,
+          "end": 1.189,
+          "verification_score": 0.6871,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "दम",
+          "start": 1.189,
+          "end": 1.533,
+          "verification_score": 0.8288,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "दरा",
+          "start": 1.533,
+          "end": 2.048,
+          "verification_score": 0.6479,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 2.048,
+          "end": 3.595,
+          "verification_score": 0.4915,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दरा",
+          "start": 3.595,
+          "end": 4.11,
+          "verification_score": 0.8421,
+          "verification_confidence": "high"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.6785,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 2,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 4.11,
+      "end": 7.71,
+      "words": [
+        {
+          "word": "दम",
+          "start": 4.11,
+          "end": 4.437,
+          "verification_score": 0.0505,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 4.437,
+          "end": 4.928,
+          "verification_score": 0.305,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दम",
+          "start": 4.928,
+          "end": 5.255,
+          "verification_score": 0.192,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 5.255,
+          "end": 5.746,
+          "verification_score": 0.1387,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 5.746,
+          "end": 7.219,
+          "verification_score": 0.271,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 7.219,
+          "end": 7.71,
+          "verification_score": 0.2083,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1943,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 3,
+      "text": "दम दरा, दम-दम",
+      "roman_text": "Dam dara, dam-dam",
+      "start": 7.71,
+      "end": 9.88,
+      "words": [
+        {
+          "word": "दम",
+          "start": 7.71,
+          "end": 8.144,
+          "verification_score": 0.0422,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 8.144,
+          "end": 8.795,
+          "verification_score": 0.0446,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम-दम",
+          "start": 8.795,
+          "end": 9.88,
+          "verification_score": 0.5225,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2031,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 4,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "roman_text": "O, hum-dum bina tere kya jeena?",
+      "start": 9.88,
+      "end": 14.4,
+      "words": [
+        {
+          "word": "ओ",
+          "start": 9.88,
+          "end": 10.095,
+          "verification_score": 0.0001,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "हम-दम",
+          "start": 10.095,
+          "end": 11.171,
+          "verification_score": 0.7126,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "बिन",
+          "start": 11.171,
+          "end": 11.817,
+          "verification_score": 0.548,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "तेरे",
+          "start": 11.817,
+          "end": 12.678,
+          "verification_score": 0.588,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "क्या",
+          "start": 12.678,
+          "end": 13.539,
+          "verification_score": 0.6108,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "जीना",
+          "start": 13.539,
+          "end": 14.4,
+          "verification_score": 0.7057,
+          "verification_confidence": "high"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.5275,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 5,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 14.4,
+      "end": 17.65,
+      "words": [
+        {
+          "word": "दम",
+          "start": 14.4,
+          "end": 14.695,
+          "verification_score": 0.2148,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 14.695,
+          "end": 15.139,
+          "verification_score": 0.2219,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 15.139,
+          "end": 15.434,
+          "verification_score": 0.1214,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 15.434,
+          "end": 15.877,
+          "verification_score": 0.167,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 15.877,
+          "end": 17.207,
+          "verification_score": 0.1195,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 17.207,
+          "end": 17.65,
+          "verification_score": 0.13,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1624,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 6,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 17.65,
+      "end": 20.95,
+      "words": [
+        {
+          "word": "दम",
+          "start": 17.65,
+          "end": 17.95,
+          "verification_score": 0.1251,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 17.95,
+          "end": 18.4,
+          "verification_score": 0.1051,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 18.4,
+          "end": 18.7,
+          "verification_score": 0.1677,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 18.7,
+          "end": 19.15,
+          "verification_score": 0.1303,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 19.15,
+          "end": 20.5,
+          "verification_score": 0.1684,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 20.5,
+          "end": 20.95,
+          "verification_score": 0.1127,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1349,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 7,
+      "text": "दम दरा, दम-दम",
+      "roman_text": "Dam dara, dam-dam",
+      "start": 20.95,
+      "end": 23.25,
+      "words": [
+        {
+          "word": "दम",
+          "start": 20.95,
+          "end": 21.41,
+          "verification_score": 0.1167,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 21.41,
+          "end": 22.1,
+          "verification_score": 0.2437,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम-दम",
+          "start": 22.1,
+          "end": 23.25,
+          "verification_score": 0.2322,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1975,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 8,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "roman_text": "O, hum-dum bina tere kya jeena?",
+      "start": 23.25,
+      "end": 28.05,
+      "words": [
+        {
+          "word": "ओ",
+          "start": 23.25,
+          "end": 23.479,
+          "verification_score": 0.001,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "हम-दम",
+          "start": 23.479,
+          "end": 24.621,
+          "verification_score": 0.3335,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बिन",
+          "start": 24.621,
+          "end": 25.307,
+          "verification_score": 0.4492,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "तेरे",
+          "start": 25.307,
+          "end": 26.221,
+          "verification_score": 0.4982,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "क्या",
+          "start": 26.221,
+          "end": 27.136,
+          "verification_score": 0.4611,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "जीना",
+          "start": 27.136,
+          "end": 28.05,
+          "verification_score": 0.3949,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.3563,
+        "confidence": "low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 9,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "roman_text": "Tere bina beswaadi-beswaadi ratiyan, o sajna",
+      "start": 28.05,
+      "end": 34.28,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 28.05,
+          "end": 28.742,
+          "verification_score": 0.082,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बिना",
+          "start": 28.742,
+          "end": 29.434,
+          "verification_score": 0.3562,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "start": 29.434,
+          "end": 32.376,
+          "verification_score": 0.3262,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रतियाँ",
+          "start": 32.376,
+          "end": 33.415,
+          "verification_score": 0.2171,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "ओ",
+          "start": 33.415,
+          "end": 33.588,
+          "verification_score": 0.329,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "सजना",
+          "start": 33.588,
+          "end": 34.28,
+          "verification_score": 0.4257,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2894,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 10,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना, हो",
+      "roman_text": "Tere bina beswaadi-beswaadi ratiyan, o sajna, ho",
+      "start": 34.28,
+      "end": 41.12,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 34.28,
+          "end": 35.0,
+          "verification_score": 0.5605,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "बिना",
+          "start": 35.0,
+          "end": 35.72,
+          "verification_score": 0.5112,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "start": 35.72,
+          "end": 38.78,
+          "verification_score": 0.6159,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "रतियाँ",
+          "start": 38.78,
+          "end": 39.86,
+          "verification_score": 0.3874,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "ओ",
+          "start": 39.86,
+          "end": 40.04,
+          "verification_score": 0.6928,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "सजना",
+          "start": 40.04,
+          "end": 40.76,
+          "verification_score": 0.6605,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "हो",
+          "start": 40.76,
+          "end": 41.12,
+          "verification_score": 0.0885,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.5024,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 11,
+      "text": "रूखी रे, वो रूखी रे, काटूँ रे काटे कटेना",
+      "roman_text": "Rookhee re, vo rookhee re, katoom re kate katena",
+      "start": 41.12,
+      "end": 50.82,
+      "words": [
+        {
+          "word": "रूखी",
+          "start": 41.12,
+          "end": 42.413,
+          "verification_score": 0.5316,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "रे",
+          "start": 42.413,
+          "end": 43.06,
+          "verification_score": 0.8026,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "वो",
+          "start": 43.06,
+          "end": 43.707,
+          "verification_score": 0.7234,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "रूखी",
+          "start": 43.707,
+          "end": 45.0,
+          "verification_score": 0.546,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "रे",
+          "start": 45.0,
+          "end": 45.647,
+          "verification_score": 0.7644,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "काटूँ",
+          "start": 45.647,
+          "end": 47.263,
+          "verification_score": 0.5694,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "रे",
+          "start": 47.263,
+          "end": 47.91,
+          "verification_score": 0.88,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "काटे",
+          "start": 47.91,
+          "end": 49.203,
+          "verification_score": 0.826,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "कटेना",
+          "start": 49.203,
+          "end": 50.82,
+          "verification_score": 0.7384,
+          "verification_confidence": "high"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.7091,
+        "confidence": "high",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "high",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 12,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "roman_text": "Tere bina beswaadi-beswaadi ratiyan, o sajna",
+      "start": 50.82,
+      "end": 56.22,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 50.82,
+          "end": 51.42,
+          "verification_score": 0.4088,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बिना",
+          "start": 51.42,
+          "end": 52.02,
+          "verification_score": 0.356,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "start": 52.02,
+          "end": 54.57,
+          "verification_score": 0.4804,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रतियाँ",
+          "start": 54.57,
+          "end": 55.47,
+          "verification_score": 0.336,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "ओ",
+          "start": 55.47,
+          "end": 55.62,
+          "verification_score": 0.3278,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "सजना",
+          "start": 55.62,
+          "end": 56.22,
+          "verification_score": 0.4903,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.3999,
+        "confidence": "low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 13,
+      "text": "तेरे बिना बेस्वादी-बेस्वादी रतियाँ, ओ सजना",
+      "roman_text": "Tere bina beswaadi-beswaadi ratiyan, o sajna",
+      "start": 57.291,
+      "end": 63.98,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 57.291,
+          "end": 58.034,
+          "verification_score": 0.6441,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "बिना",
+          "start": 58.034,
+          "end": 58.777,
+          "verification_score": 0.7824,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "बेस्वादी-बेस्वादी",
+          "start": 58.777,
+          "end": 61.936,
+          "verification_score": 0.7078,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "रतियाँ",
+          "start": 61.936,
+          "end": 63.051,
+          "verification_score": 0.5736,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "ओ",
+          "start": 63.051,
+          "end": 63.237,
+          "verification_score": 0.3896,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "सजना",
+          "start": 63.237,
+          "end": 63.98,
+          "verification_score": 0.7512,
+          "verification_confidence": "high"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.6414,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 14,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 63.98,
+      "end": 67.63,
+      "words": [
+        {
+          "word": "दम",
+          "start": 63.98,
+          "end": 64.312,
+          "verification_score": 0.0391,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 64.312,
+          "end": 64.81,
+          "verification_score": 0.0652,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 64.81,
+          "end": 65.141,
+          "verification_score": 0.0584,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 65.141,
+          "end": 65.639,
+          "verification_score": 0.0784,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 65.639,
+          "end": 67.132,
+          "verification_score": 0.1116,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 67.132,
+          "end": 67.63,
+          "verification_score": 0.1436,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.0827,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 15,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 67.63,
+      "end": 70.71,
+      "words": [
+        {
+          "word": "दम",
+          "start": 67.63,
+          "end": 67.91,
+          "verification_score": 0.0777,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 67.91,
+          "end": 68.33,
+          "verification_score": 0.084,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 68.33,
+          "end": 68.61,
+          "verification_score": 0.1723,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 68.61,
+          "end": 69.03,
+          "verification_score": 0.1064,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 69.03,
+          "end": 70.29,
+          "verification_score": 0.235,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 70.29,
+          "end": 70.71,
+          "verification_score": 0.1471,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1371,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 16,
+      "text": "दम दरा, दम-दम",
+      "roman_text": "Dam dara, dam-dam",
+      "start": 70.71,
+      "end": 72.92,
+      "words": [
+        {
+          "word": "दम",
+          "start": 70.71,
+          "end": 71.152,
+          "verification_score": 0.1286,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 71.152,
+          "end": 71.815,
+          "verification_score": 0.0905,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम-दम",
+          "start": 71.815,
+          "end": 72.92,
+          "verification_score": 0.3023,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1738,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 17,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "roman_text": "O, hum-dum bina tere kya jeena?",
+      "start": 72.92,
+      "end": 77.63,
+      "words": [
+        {
+          "word": "ओ",
+          "start": 72.92,
+          "end": 73.144,
+          "verification_score": 0.7563,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "हम-दम",
+          "start": 73.144,
+          "end": 74.266,
+          "verification_score": 0.78,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "बिन",
+          "start": 74.266,
+          "end": 74.939,
+          "verification_score": 0.5777,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "तेरे",
+          "start": 74.939,
+          "end": 75.836,
+          "verification_score": 0.6251,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "क्या",
+          "start": 75.836,
+          "end": 76.733,
+          "verification_score": 0.7453,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "जीना",
+          "start": 76.733,
+          "end": 77.63,
+          "verification_score": 0.6726,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.6928,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 18,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 77.63,
+      "end": 81.58,
+      "words": [
+        {
+          "word": "दम",
+          "start": 77.63,
+          "end": 77.989,
+          "verification_score": 0.0826,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 77.989,
+          "end": 78.528,
+          "verification_score": 0.2537,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 78.528,
+          "end": 78.887,
+          "verification_score": 0.3199,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दरा",
+          "start": 78.887,
+          "end": 79.425,
+          "verification_score": 0.2579,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 79.425,
+          "end": 81.041,
+          "verification_score": 0.3174,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दरा",
+          "start": 81.041,
+          "end": 81.58,
+          "verification_score": 0.2306,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2437,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 19,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 81.58,
+      "end": 84.87,
+      "words": [
+        {
+          "word": "दम",
+          "start": 81.58,
+          "end": 81.879,
+          "verification_score": 0.0459,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 81.879,
+          "end": 82.328,
+          "verification_score": 0.2732,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 82.328,
+          "end": 82.627,
+          "verification_score": 0.2679,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 82.627,
+          "end": 83.075,
+          "verification_score": 0.1586,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 83.075,
+          "end": 84.421,
+          "verification_score": 0.2247,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 84.421,
+          "end": 84.87,
+          "verification_score": 0.3063,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2128,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 20,
+      "text": "दम दरा, दम-दम",
+      "roman_text": "Dam dara, dam-dam",
+      "start": 84.87,
+      "end": 86.55,
+      "words": [
+        {
+          "word": "दम",
+          "start": 84.87,
+          "end": 85.206,
+          "verification_score": 0.0713,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 85.206,
+          "end": 85.71,
+          "verification_score": 0.0316,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम-दम",
+          "start": 85.71,
+          "end": 86.55,
+          "verification_score": 0.3235,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1421,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 21,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "roman_text": "O, hum-dum bina tere kya jeena?",
+      "start": 86.55,
+      "end": 98.469,
+      "words": [
+        {
+          "word": "ओ",
+          "start": 86.55,
+          "end": 87.118,
+          "verification_score": 0.0318,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "हम-दम",
+          "start": 87.118,
+          "end": 89.955,
+          "verification_score": 0.4034,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बिन",
+          "start": 89.955,
+          "end": 91.658,
+          "verification_score": 0.2266,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "तेरे",
+          "start": 91.658,
+          "end": 93.928,
+          "verification_score": 0.1738,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "क्या",
+          "start": 93.928,
+          "end": 96.199,
+          "verification_score": 0.5122,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "जीना",
+          "start": 96.199,
+          "end": 98.469,
+          "verification_score": 0.2573,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2675,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 22,
+      "text": "ना जा चकरी के मारे, ना जा सौतन पुकारे",
+      "roman_text": "Na ja cakaree ke mare, na ja sautana pukare",
+      "start": 129.59,
+      "end": 137.53,
+      "words": [
+        {
+          "word": "ना",
+          "start": 129.59,
+          "end": 130.157,
+          "verification_score": 0.663,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "जा",
+          "start": 130.157,
+          "end": 130.724,
+          "verification_score": 0.6518,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "चकरी",
+          "start": 130.724,
+          "end": 131.859,
+          "verification_score": 0.6208,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "के",
+          "start": 131.859,
+          "end": 132.426,
+          "verification_score": 0.9449,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "मारे",
+          "start": 132.426,
+          "end": 133.56,
+          "verification_score": 0.758,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "ना",
+          "start": 133.56,
+          "end": 134.127,
+          "verification_score": 0.7019,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "जा",
+          "start": 134.127,
+          "end": 134.694,
+          "verification_score": 0.6557,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "सौतन",
+          "start": 134.694,
+          "end": 135.829,
+          "verification_score": 0.3507,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "पुकारे",
+          "start": 135.829,
+          "end": 137.53,
+          "verification_score": 0.7405,
+          "verification_confidence": "high"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.6764,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 23,
+      "text": "सावन आएगा तो पूछेगा ना जा रेे",
+      "roman_text": "Savana aega to poochega na ja ree",
+      "start": 137.53,
+      "end": 145.37,
+      "words": [
+        {
+          "word": "सावन",
+          "start": 137.53,
+          "end": 138.893,
+          "verification_score": 0.0236,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "आएगा",
+          "start": 138.893,
+          "end": 140.257,
+          "verification_score": 0.2721,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "तो",
+          "start": 140.257,
+          "end": 140.939,
+          "verification_score": 0.3346,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "पूछेगा",
+          "start": 140.939,
+          "end": 142.984,
+          "verification_score": 0.3387,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "ना",
+          "start": 142.984,
+          "end": 143.666,
+          "verification_score": 0.46,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "जा",
+          "start": 143.666,
+          "end": 144.347,
+          "verification_score": 0.4068,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रेे",
+          "start": 144.347,
+          "end": 145.37,
+          "verification_score": 0.6353,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.353,
+        "confidence": "low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 24,
+      "text": "फीकी-फीकी बेस्वादी ये रतीयाँ",
+      "roman_text": "Pheekee-pheekee beswaadi ye rateeyam",
+      "start": 145.37,
+      "end": 148.26,
+      "words": [
+        {
+          "word": "फीकी-फीकी",
+          "start": 145.37,
+          "end": 146.41,
+          "verification_score": 0.0359,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बेस्वादी",
+          "start": 146.41,
+          "end": 147.335,
+          "verification_score": 0.1347,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "ये",
+          "start": 147.335,
+          "end": 147.566,
+          "verification_score": 0.0616,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "रतीयाँ",
+          "start": 147.566,
+          "end": 148.26,
+          "verification_score": 0.1644,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.0991,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 25,
+      "text": "काटूँ रे कटे ना, कटे ना",
+      "roman_text": "Katoom re kate na, kate na",
+      "start": 148.26,
+      "end": 151.65,
+      "words": [
+        {
+          "word": "काटूँ",
+          "start": 148.26,
+          "end": 149.257,
+          "verification_score": 0.3563,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रे",
+          "start": 149.257,
+          "end": 149.656,
+          "verification_score": 0.0033,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "कटे",
+          "start": 149.656,
+          "end": 150.254,
+          "verification_score": 0.796,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "ना",
+          "start": 150.254,
+          "end": 150.653,
+          "verification_score": 0.7902,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "कटे",
+          "start": 150.653,
+          "end": 151.251,
+          "verification_score": 0.394,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "ना",
+          "start": 151.251,
+          "end": 151.65,
+          "verification_score": 0.7864,
+          "verification_confidence": "high"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.521,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 26,
+      "text": "अब तेरे बिना सजना-सजना काटे कटे ना",
+      "roman_text": "Aba tere bina sajna-sajna kate kate na",
+      "start": 151.65,
+      "end": 156.519,
+      "words": [
+        {
+          "word": "अब",
+          "start": 151.65,
+          "end": 151.998,
+          "verification_score": 0.0141,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "तेरे",
+          "start": 151.998,
+          "end": 152.693,
+          "verification_score": 0.4104,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बिना",
+          "start": 152.693,
+          "end": 153.389,
+          "verification_score": 0.6502,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "सजना-सजना",
+          "start": 153.389,
+          "end": 154.954,
+          "verification_score": 0.6976,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "काटे",
+          "start": 154.954,
+          "end": 155.649,
+          "verification_score": 0.817,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "कटे",
+          "start": 155.649,
+          "end": 156.171,
+          "verification_score": 0.7044,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "ना",
+          "start": 156.171,
+          "end": 156.519,
+          "verification_score": 0.3202,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.5163,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 27,
+      "text": "कटे ना, कटे ना तेरे बिना",
+      "roman_text": "Kate na, kate na tere bina",
+      "start": 157.293,
+      "end": 161.85,
+      "words": [
+        {
+          "word": "कटे",
+          "start": 157.293,
+          "end": 158.053,
+          "verification_score": 0.259,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "ना",
+          "start": 158.053,
+          "end": 158.559,
+          "verification_score": 0.1511,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "कटे",
+          "start": 158.559,
+          "end": 159.318,
+          "verification_score": 0.2022,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "ना",
+          "start": 159.318,
+          "end": 159.825,
+          "verification_score": 0.2324,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "तेरे",
+          "start": 159.825,
+          "end": 160.837,
+          "verification_score": 0.1733,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बिना",
+          "start": 160.837,
+          "end": 161.85,
+          "verification_score": 0.2434,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2102,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 28,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना, हो",
+      "roman_text": "Tere bina beswaadi beswaadi ratiyan, o sajna, ho",
+      "start": 161.85,
+      "end": 167.94,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 161.85,
+          "end": 162.508,
+          "verification_score": 0.0076,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बिना",
+          "start": 162.508,
+          "end": 163.167,
+          "verification_score": 0.0183,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बेस्वादी",
+          "start": 163.167,
+          "end": 164.484,
+          "verification_score": 0.323,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बेस्वादी",
+          "start": 164.484,
+          "end": 165.8,
+          "verification_score": 0.3643,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रतियाँ",
+          "start": 165.8,
+          "end": 166.788,
+          "verification_score": 0.1773,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "ओ",
+          "start": 166.788,
+          "end": 166.952,
+          "verification_score": 0.3064,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "सजना",
+          "start": 166.952,
+          "end": 167.611,
+          "verification_score": 0.379,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "हो",
+          "start": 167.611,
+          "end": 167.94,
+          "verification_score": 0.0571,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2041,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 29,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 167.94,
+      "end": 171.2,
+      "words": [
+        {
+          "word": "दम",
+          "start": 167.94,
+          "end": 168.236,
+          "verification_score": 0.094,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 168.236,
+          "end": 168.681,
+          "verification_score": 0.128,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 168.681,
+          "end": 168.977,
+          "verification_score": 0.0848,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 168.977,
+          "end": 169.422,
+          "verification_score": 0.102,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 169.422,
+          "end": 170.755,
+          "verification_score": 0.0965,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 170.755,
+          "end": 171.2,
+          "verification_score": 0.1188,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.104,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 30,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 171.2,
+      "end": 174.66,
+      "words": [
+        {
+          "word": "दम",
+          "start": 171.2,
+          "end": 171.515,
+          "verification_score": 0.0232,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 171.515,
+          "end": 171.986,
+          "verification_score": 0.0435,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 171.986,
+          "end": 172.301,
+          "verification_score": 0.0475,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 172.301,
+          "end": 172.773,
+          "verification_score": 0.1933,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 172.773,
+          "end": 174.188,
+          "verification_score": 0.2758,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 174.188,
+          "end": 174.66,
+          "verification_score": 0.153,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1227,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 31,
+      "text": "दम दरा, दम-दम",
+      "roman_text": "Dam dara, dam-dam",
+      "start": 174.66,
+      "end": 176.87,
+      "words": [
+        {
+          "word": "दम",
+          "start": 174.66,
+          "end": 175.102,
+          "verification_score": 0.4395,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दरा",
+          "start": 175.102,
+          "end": 175.765,
+          "verification_score": 0.0063,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम-दम",
+          "start": 175.765,
+          "end": 176.87,
+          "verification_score": 0.3226,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2561,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 32,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "roman_text": "O, hum-dum bina tere kya jeena?",
+      "start": 176.87,
+      "end": 179.884,
+      "words": [
+        {
+          "word": "ओ",
+          "start": 176.87,
+          "end": 177.014,
+          "verification_score": 0.0169,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "हम-दम",
+          "start": 177.014,
+          "end": 177.731,
+          "verification_score": 0.0649,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बिन",
+          "start": 177.731,
+          "end": 178.162,
+          "verification_score": 0.1148,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "तेरे",
+          "start": 178.162,
+          "end": 178.736,
+          "verification_score": 0.0686,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "क्या",
+          "start": 178.736,
+          "end": 179.31,
+          "verification_score": 0.0207,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "जीना",
+          "start": 179.31,
+          "end": 179.884,
+          "verification_score": 0.0498,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.0559,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 33,
+      "text": "तेरे बिना, तेरे बिना चाँद का सोना खोटा रे",
+      "roman_text": "Tere bina, tere bina camda ka sona khota re",
+      "start": 204.71,
+      "end": 216.38,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 204.71,
+          "end": 206.169,
+          "verification_score": 0.0322,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बिना",
+          "start": 206.169,
+          "end": 207.628,
+          "verification_score": 0.1565,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "तेरे",
+          "start": 207.628,
+          "end": 209.086,
+          "verification_score": 0.2353,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बिना",
+          "start": 209.086,
+          "end": 210.545,
+          "verification_score": 0.2175,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "चाँद",
+          "start": 210.545,
+          "end": 212.004,
+          "verification_score": 0.1717,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "का",
+          "start": 212.004,
+          "end": 212.733,
+          "verification_score": 0.1648,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "सोना",
+          "start": 212.733,
+          "end": 214.192,
+          "verification_score": 0.2213,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "खोटा",
+          "start": 214.192,
+          "end": 215.651,
+          "verification_score": 0.2012,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "रे",
+          "start": 215.651,
+          "end": 216.38,
+          "verification_score": 0.2593,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1844,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 34,
+      "text": "पीली-पीली धूल उड़ावे वे झूटा रे",
+      "roman_text": "Peelee-peelee dhoola urave ve jhoota re",
+      "start": 216.38,
+      "end": 222.75,
+      "words": [
+        {
+          "word": "पीली-पीली",
+          "start": 216.38,
+          "end": 218.585,
+          "verification_score": 0.2943,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "धूल",
+          "start": 218.585,
+          "end": 219.32,
+          "verification_score": 0.1474,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "उड़ावे",
+          "start": 219.32,
+          "end": 220.79,
+          "verification_score": 0.4141,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "वे",
+          "start": 220.79,
+          "end": 221.28,
+          "verification_score": 0.0336,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "झूटा",
+          "start": 221.28,
+          "end": 222.26,
+          "verification_score": 0.6221,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "रे",
+          "start": 222.26,
+          "end": 222.75,
+          "verification_score": 0.7025,
+          "verification_confidence": "high"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.369,
+        "confidence": "low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 35,
+      "text": "तेरे संग सोना पीतल, तेरे संग कीकर पीपल",
+      "roman_text": "Tere sanga sona peetala, tere sanga keekara peepala",
+      "start": 222.75,
+      "end": 229.11,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 222.75,
+          "end": 223.598,
+          "verification_score": 0.4981,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "संग",
+          "start": 223.598,
+          "end": 224.234,
+          "verification_score": 0.1957,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "सोना",
+          "start": 224.234,
+          "end": 225.082,
+          "verification_score": 0.7068,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "पीतल",
+          "start": 225.082,
+          "end": 225.93,
+          "verification_score": 0.5367,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "तेरे",
+          "start": 225.93,
+          "end": 226.778,
+          "verification_score": 0.6613,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "संग",
+          "start": 226.778,
+          "end": 227.414,
+          "verification_score": 0.6298,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "कीकर",
+          "start": 227.414,
+          "end": 228.262,
+          "verification_score": 0.7252,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "पीपल",
+          "start": 228.262,
+          "end": 229.11,
+          "verification_score": 0.5577,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.5639,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 36,
+      "text": "आजा, कटे ना रतियाँ",
+      "roman_text": "Aja, kate na ratiyan",
+      "start": 229.11,
+      "end": 234.967,
+      "words": [
+        {
+          "word": "आजा",
+          "start": 229.11,
+          "end": 230.365,
+          "verification_score": 0.9405,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "कटे",
+          "start": 230.365,
+          "end": 231.62,
+          "verification_score": 0.9329,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "ना",
+          "start": 231.62,
+          "end": 232.457,
+          "verification_score": 0.8956,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "रतियाँ",
+          "start": 232.457,
+          "end": 234.967,
+          "verification_score": 0.565,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.8335,
+        "confidence": "high",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "high",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 37,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 235.196,
+      "end": 239.01,
+      "words": [
+        {
+          "word": "दम",
+          "start": 235.196,
+          "end": 235.543,
+          "verification_score": 0.3004,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दरा",
+          "start": 235.543,
+          "end": 236.063,
+          "verification_score": 0.358,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दम",
+          "start": 236.063,
+          "end": 236.41,
+          "verification_score": 0.2455,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 236.41,
+          "end": 236.93,
+          "verification_score": 0.4443,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 236.93,
+          "end": 238.49,
+          "verification_score": 0.3005,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दरा",
+          "start": 238.49,
+          "end": 239.01,
+          "verification_score": 0.5814,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.3717,
+        "confidence": "low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 38,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 239.01,
+      "end": 242.27,
+      "words": [
+        {
+          "word": "दम",
+          "start": 239.01,
+          "end": 239.306,
+          "verification_score": 0.1691,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 239.306,
+          "end": 239.751,
+          "verification_score": 0.3063,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दम",
+          "start": 239.751,
+          "end": 240.047,
+          "verification_score": 0.0572,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 240.047,
+          "end": 240.492,
+          "verification_score": 0.1382,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 240.492,
+          "end": 241.825,
+          "verification_score": 0.1397,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 241.825,
+          "end": 242.27,
+          "verification_score": 0.1499,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1601,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 39,
+      "text": "दम दरा, दम-दम",
+      "roman_text": "Dam dara, dam-dam",
+      "start": 242.27,
+      "end": 244.49,
+      "words": [
+        {
+          "word": "दम",
+          "start": 242.27,
+          "end": 242.714,
+          "verification_score": 0.2241,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 242.714,
+          "end": 243.38,
+          "verification_score": 0.2486,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम-दम",
+          "start": 243.38,
+          "end": 244.49,
+          "verification_score": 0.3485,
+          "verification_confidence": "low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.2737,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 40,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "roman_text": "O, hum-dum bina tere kya jeena?",
+      "start": 244.49,
+      "end": 249.29,
+      "words": [
+        {
+          "word": "ओ",
+          "start": 244.49,
+          "end": 244.719,
+          "verification_score": 0.3258,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "हम-दम",
+          "start": 244.719,
+          "end": 245.861,
+          "verification_score": 0.3707,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बिन",
+          "start": 245.861,
+          "end": 246.547,
+          "verification_score": 0.3913,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "तेरे",
+          "start": 246.547,
+          "end": 247.461,
+          "verification_score": 0.2496,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "क्या",
+          "start": 247.461,
+          "end": 248.376,
+          "verification_score": 0.3944,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "जीना",
+          "start": 248.376,
+          "end": 249.29,
+          "verification_score": 0.2446,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.3294,
+        "confidence": "low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 41,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना",
+      "roman_text": "Tere bina beswaadi beswaadi ratiyan, o sajna",
+      "start": 249.29,
+      "end": 254.745,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 249.29,
+          "end": 249.913,
+          "verification_score": 0.49,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "बिना",
+          "start": 249.913,
+          "end": 250.537,
+          "verification_score": 0.6601,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "बेस्वादी",
+          "start": 250.537,
+          "end": 251.784,
+          "verification_score": 0.6651,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "बेस्वादी",
+          "start": 251.784,
+          "end": 253.03,
+          "verification_score": 0.6711,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "रतियाँ",
+          "start": 253.03,
+          "end": 253.966,
+          "verification_score": 0.5316,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "ओ",
+          "start": 253.966,
+          "end": 254.121,
+          "verification_score": 0.0152,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "सजना",
+          "start": 254.121,
+          "end": 254.745,
+          "verification_score": 0.5363,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.5099,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 42,
+      "text": "तेरे बिना बेस्वादी बेस्वादी रतियाँ, ओ सजना, हो",
+      "roman_text": "Tere bina beswaadi beswaadi ratiyan, o sajna, ho",
+      "start": 255.63,
+      "end": 262.72,
+      "words": [
+        {
+          "word": "तेरे",
+          "start": 255.63,
+          "end": 256.396,
+          "verification_score": 0.6783,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "बिना",
+          "start": 256.396,
+          "end": 257.163,
+          "verification_score": 0.7605,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "बेस्वादी",
+          "start": 257.163,
+          "end": 258.696,
+          "verification_score": 0.6718,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "बेस्वादी",
+          "start": 258.696,
+          "end": 260.229,
+          "verification_score": 0.644,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "रतियाँ",
+          "start": 260.229,
+          "end": 261.379,
+          "verification_score": 0.4861,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "ओ",
+          "start": 261.379,
+          "end": 261.57,
+          "verification_score": 0.7446,
+          "verification_confidence": "high"
+        },
+        {
+          "word": "सजना",
+          "start": 261.57,
+          "end": 262.337,
+          "verification_score": 0.6417,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "हो",
+          "start": 262.337,
+          "end": 262.72,
+          "verification_score": 0.0615,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.5861,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 43,
+      "text": "रूखी रे, ओ रूखी रे, काटूँ रे काटे कटे ना",
+      "roman_text": "Rookhee re, o rookhee re, katoom re kate kate na",
+      "start": 262.72,
+      "end": 272.13,
+      "words": [
+        {
+          "word": "रूखी",
+          "start": 262.72,
+          "end": 264.018,
+          "verification_score": 0.4675,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रे",
+          "start": 264.018,
+          "end": 264.667,
+          "verification_score": 0.6718,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "ओ",
+          "start": 264.667,
+          "end": 264.991,
+          "verification_score": 0.4809,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रूखी",
+          "start": 264.991,
+          "end": 266.289,
+          "verification_score": 0.4985,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रे",
+          "start": 266.289,
+          "end": 266.938,
+          "verification_score": 0.6156,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "काटूँ",
+          "start": 266.938,
+          "end": 268.561,
+          "verification_score": 0.3467,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "रे",
+          "start": 268.561,
+          "end": 269.21,
+          "verification_score": 0.6033,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "काटे",
+          "start": 269.21,
+          "end": 270.508,
+          "verification_score": 0.3459,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "कटे",
+          "start": 270.508,
+          "end": 271.481,
+          "verification_score": 0.5165,
+          "verification_confidence": "medium"
+        },
+        {
+          "word": "ना",
+          "start": 271.481,
+          "end": 272.13,
+          "verification_score": 0.5256,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.5072,
+        "confidence": "medium",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "medium",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 44,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 272.13,
+      "end": 276.08,
+      "words": [
+        {
+          "word": "दम",
+          "start": 272.13,
+          "end": 272.489,
+          "verification_score": 0.4345,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दरा",
+          "start": 272.489,
+          "end": 273.028,
+          "verification_score": 0.3181,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दम",
+          "start": 273.028,
+          "end": 273.387,
+          "verification_score": 0.4085,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "दरा",
+          "start": 273.387,
+          "end": 273.925,
+          "verification_score": 0.4856,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 273.925,
+          "end": 275.541,
+          "verification_score": 0.2694,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 275.541,
+          "end": 276.08,
+          "verification_score": 0.5086,
+          "verification_confidence": "medium"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.4041,
+        "confidence": "low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 45,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 276.08,
+      "end": 279.35,
+      "words": [
+        {
+          "word": "दम",
+          "start": 276.08,
+          "end": 276.377,
+          "verification_score": 0.0385,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 276.377,
+          "end": 276.823,
+          "verification_score": 0.149,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 276.823,
+          "end": 277.12,
+          "verification_score": 0.1591,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 277.12,
+          "end": 277.566,
+          "verification_score": 0.1778,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 277.566,
+          "end": 278.904,
+          "verification_score": 0.1482,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 278.904,
+          "end": 279.35,
+          "verification_score": 0.0749,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1246,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 46,
+      "text": "दम दरा, दम-दम",
+      "roman_text": "Dam dara, dam-dam",
+      "start": 279.35,
+      "end": 281.74,
+      "words": [
+        {
+          "word": "दम",
+          "start": 279.35,
+          "end": 279.828,
+          "verification_score": 0.1381,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 279.828,
+          "end": 280.545,
+          "verification_score": 0.2242,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम-दम",
+          "start": 280.545,
+          "end": 281.74,
+          "verification_score": 0.1854,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1826,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 47,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "roman_text": "O, hum-dum bina tere kya jeena?",
+      "start": 281.74,
+      "end": 286.2,
+      "words": [
+        {
+          "word": "ओ",
+          "start": 281.74,
+          "end": 281.952,
+          "verification_score": 0.0187,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "हम-दम",
+          "start": 281.952,
+          "end": 283.014,
+          "verification_score": 0.2368,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बिन",
+          "start": 283.014,
+          "end": 283.651,
+          "verification_score": 0.3676,
+          "verification_confidence": "low"
+        },
+        {
+          "word": "तेरे",
+          "start": 283.651,
+          "end": 284.501,
+          "verification_score": 0.1541,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "क्या",
+          "start": 284.501,
+          "end": 285.35,
+          "verification_score": 0.1756,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "जीना",
+          "start": 285.35,
+          "end": 286.2,
+          "verification_score": 0.2137,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1944,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 48,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 286.2,
+      "end": 289.89,
+      "words": [
+        {
+          "word": "दम",
+          "start": 286.2,
+          "end": 286.535,
+          "verification_score": 0.1205,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 286.535,
+          "end": 287.039,
+          "verification_score": 0.1686,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 287.039,
+          "end": 287.374,
+          "verification_score": 0.1098,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 287.374,
+          "end": 287.877,
+          "verification_score": 0.1412,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 287.877,
+          "end": 289.387,
+          "verification_score": 0.0949,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 289.387,
+          "end": 289.89,
+          "verification_score": 0.0855,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1201,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 49,
+      "text": "दम दरा, दम दरा, मस्त-मस्त दरा",
+      "roman_text": "Dam dara, dam dara, mast-mast dara",
+      "start": 289.89,
+      "end": 293.22,
+      "words": [
+        {
+          "word": "दम",
+          "start": 289.89,
+          "end": 290.193,
+          "verification_score": 0.0157,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 290.193,
+          "end": 290.647,
+          "verification_score": 0.0239,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम",
+          "start": 290.647,
+          "end": 290.95,
+          "verification_score": 0.0329,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 290.95,
+          "end": 291.404,
+          "verification_score": 0.0345,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "मस्त-मस्त",
+          "start": 291.404,
+          "end": 292.766,
+          "verification_score": 0.0744,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 292.766,
+          "end": 293.22,
+          "verification_score": 0.0379,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.0365,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 50,
+      "text": "दम दरा, दम-दम",
+      "roman_text": "Dam dara, dam-dam",
+      "start": 293.22,
+      "end": 295.38,
+      "words": [
+        {
+          "word": "दम",
+          "start": 293.22,
+          "end": 293.652,
+          "verification_score": 0.1446,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दरा",
+          "start": 293.652,
+          "end": 294.3,
+          "verification_score": 0.1581,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "दम-दम",
+          "start": 294.3,
+          "end": 295.38,
+          "verification_score": 0.1095,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.1374,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    },
+    {
+      "line_number": 51,
+      "text": "ओ, हम-दम बिन तेरे क्या जीना?",
+      "roman_text": "O, hum-dum bina tere kya jeena?",
+      "start": 295.38,
+      "end": 298.642,
+      "words": [
+        {
+          "word": "ओ",
+          "start": 295.38,
+          "end": 295.535,
+          "verification_score": 0.0295,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "हम-दम",
+          "start": 295.535,
+          "end": 296.312,
+          "verification_score": 0.0907,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "बिन",
+          "start": 296.312,
+          "end": 296.778,
+          "verification_score": 0.0268,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "तेरे",
+          "start": 296.778,
+          "end": 297.399,
+          "verification_score": 0.0486,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "क्या",
+          "start": 297.399,
+          "end": 298.021,
+          "verification_score": 0.1847,
+          "verification_confidence": "very_low"
+        },
+        {
+          "word": "जीना",
+          "start": 298.021,
+          "end": 298.642,
+          "verification_score": 0.0807,
+          "verification_confidence": "very_low"
+        }
+      ],
+      "verification": {
+        "method": "MMS forced alignment",
+        "score": 0.0768,
+        "confidence": "very_low",
+        "is_verified_as_accurate": false
+      },
+      "evidence": {
+        "timing_source": "acoustic word detection",
+        "verification_source": "MMS forced alignment",
+        "timing_confidence": "preliminary",
+        "verification_confidence": "very_low",
+        "note": "MMS scores are verification signals, not proof of accurate word timing. Review low-confidence words and extended timing gaps."
+      }
+    }
+  ]
+}

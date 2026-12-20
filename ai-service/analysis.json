@@ -1,0 +1,2529 @@
+{
+  "app": {
+    "name": "Music1D",
+    "analysis_type": "AI Song Analysis",
+    "version": "2.0"
+  },
+  "song": {
+    "file": "test-song.mp3",
+    "path": "test-audio\\test-song.mp3",
+    "duration_seconds": 308.5809791666667,
+    "duration": "05:08",
+    "sample_rate": 48000
+  },
+  "stems": {
+    "directory": "separated\\htdemucs\\test-song",
+    "available": [
+      "vocals",
+      "drums",
+      "bass",
+      "other"
+    ],
+    "stems": {
+      "vocals": {
+        "file": "separated\\htdemucs\\test-song\\vocals.wav",
+        "duration": "05:08",
+        "duration_seconds": 308.581,
+        "sample_rate": 48000,
+        "average_energy": 0.08211401849985123,
+        "peak_energy": 0.33489009737968445,
+        "detected": true
+      },
+      "drums": {
+        "file": "separated\\htdemucs\\test-song\\drums.wav",
+        "duration": "05:08",
+        "duration_seconds": 308.581,
+        "sample_rate": 48000,
+        "average_energy": 0.06833556294441223,
+        "peak_energy": 0.3863215446472168,
+        "detected": true
+      },
+      "bass": {
+        "file": "separated\\htdemucs\\test-song\\bass.wav",
+        "duration": "05:08",
+        "duration_seconds": 308.581,
+        "sample_rate": 48000,
+        "average_energy": 0.042838022112846375,
+        "peak_energy": 0.17619194090366364,
+        "detected": true
+      },
+      "other": {
+        "file": "separated\\htdemucs\\test-song\\other.wav",
+        "duration": "05:08",
+        "duration_seconds": 308.581,
+        "sample_rate": 48000,
+        "average_energy": 0.0531492680311203,
+        "peak_energy": 0.2789662182331085,
+        "detected": true
+      }
+    }
+  },
+  "tempo": {
+    "bpm": 144.23076923076923,
+    "description": "Fast",
+    "source": "Drum Stem",
+    "beat_count": 685,
+    "confidence": 1.0,
+    "confidence_label": "High"
+  },
+  "key": {
+    "root": "A",
+    "mode": "Major",
+    "name": "A Major",
+    "source": "Separated Stems",
+    "confidence": 0.3874941317241376,
+    "confidence_label": "Low"
+  },
+  "chords": {
+    "count": 6,
+    "available": [
+      "A",
+      "F#m",
+      "D",
+      "C#m",
+      "Bm",
+      "E"
+    ],
+    "importance": [
+      {
+        "chord": "A",
+        "duration_seconds": 211.59964583333328,
+        "percentage": 71.74369583678921,
+        "difficulty": "Easy",
+        "difficulty_level": 1
+      },
+      {
+        "chord": "F#m",
+        "duration_seconds": 25.024,
+        "percentage": 8.484486056436479,
+        "difficulty": "Advanced",
+        "difficulty_level": 3
+      },
+      {
+        "chord": "D",
+        "duration_seconds": 24.991999999999997,
+        "percentage": 8.473636330021597,
+        "difficulty": "Easy",
+        "difficulty_level": 1
+      },
+      {
+        "chord": "C#m",
+        "duration_seconds": 14.986666666666679,
+        "percentage": 5.081288537635661,
+        "difficulty": "Advanced",
+        "difficulty_level": 3
+      },
+      {
+        "chord": "Bm",
+        "duration_seconds": 9.994666666666717,
+        "percentage": 3.3887312169143304,
+        "difficulty": "Advanced",
+        "difficulty_level": 3
+      },
+      {
+        "chord": "E",
+        "duration_seconds": 8.341333333333338,
+        "percentage": 2.8281620188121614,
+        "difficulty": "Easy",
+        "difficulty_level": 1
+      }
+    ],
+    "bars": [
+      {
+        "bar": 1,
+        "start": 13.642666666666667,
+        "end": 15.317333333333334,
+        "start_time": "00:13",
+        "end_time": "00:15",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 2,
+        "start": 15.317333333333334,
+        "end": 16.981333333333332,
+        "start_time": "00:15",
+        "end_time": "00:16",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 3,
+        "start": 16.981333333333332,
+        "end": 18.645333333333333,
+        "start_time": "00:16",
+        "end_time": "00:18",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 4,
+        "start": 18.645333333333333,
+        "end": 20.32,
+        "start_time": "00:18",
+        "end_time": "00:20",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 5,
+        "start": 20.32,
+        "end": 21.984,
+        "start_time": "00:20",
+        "end_time": "00:21",
+        "chord": "A",
+        "confidence": 0.9184902865132565,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 6,
+        "start": 21.984,
+        "end": 23.648,
+        "start_time": "00:21",
+        "end_time": "00:23",
+        "chord": "A",
+        "confidence": 0.5177372342788175,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 7,
+        "start": 23.648,
+        "end": 25.312,
+        "start_time": "00:23",
+        "end_time": "00:25",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 8,
+        "start": 25.312,
+        "end": 26.976,
+        "start_time": "00:25",
+        "end_time": "00:26",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 9,
+        "start": 26.976,
+        "end": 28.650666666666666,
+        "start_time": "00:26",
+        "end_time": "00:28",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 10,
+        "start": 28.650666666666666,
+        "end": 30.314666666666668,
+        "start_time": "00:28",
+        "end_time": "00:30",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 11,
+        "start": 30.314666666666668,
+        "end": 31.978666666666665,
+        "start_time": "00:30",
+        "end_time": "00:31",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 12,
+        "start": 31.978666666666665,
+        "end": 33.64266666666666,
+        "start_time": "00:31",
+        "end_time": "00:33",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 13,
+        "start": 33.64266666666666,
+        "end": 35.31733333333333,
+        "start_time": "00:33",
+        "end_time": "00:35",
+        "chord": "A",
+        "confidence": 0.9017864614697384,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 14,
+        "start": 35.31733333333333,
+        "end": 36.98133333333333,
+        "start_time": "00:35",
+        "end_time": "00:36",
+        "chord": "A",
+        "confidence": 0.9728303125328394,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 15,
+        "start": 36.98133333333333,
+        "end": 38.64533333333333,
+        "start_time": "00:36",
+        "end_time": "00:38",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 16,
+        "start": 38.64533333333333,
+        "end": 40.32,
+        "start_time": "00:38",
+        "end_time": "00:40",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 17,
+        "start": 40.32,
+        "end": 41.984,
+        "start_time": "00:40",
+        "end_time": "00:41",
+        "chord": "Bm",
+        "confidence": 0.9180026121446954,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 18,
+        "start": 41.984,
+        "end": 43.648,
+        "start_time": "00:41",
+        "end_time": "00:43",
+        "chord": "Bm",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 19,
+        "start": 43.648,
+        "end": 45.312,
+        "start_time": "00:43",
+        "end_time": "00:45",
+        "chord": "D",
+        "confidence": 0.6469167026931896,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 20,
+        "start": 45.312,
+        "end": 46.976,
+        "start_time": "00:45",
+        "end_time": "00:46",
+        "chord": "D",
+        "confidence": 0.5327919534802605,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 21,
+        "start": 46.976,
+        "end": 48.650666666666666,
+        "start_time": "00:46",
+        "end_time": "00:48",
+        "chord": "A",
+        "confidence": 0.7058640955411548,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 22,
+        "start": 48.650666666666666,
+        "end": 50.31466666666667,
+        "start_time": "00:48",
+        "end_time": "00:50",
+        "chord": "C#m",
+        "confidence": 0.4488816366269832,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 23,
+        "start": 50.31466666666667,
+        "end": 51.97866666666667,
+        "start_time": "00:50",
+        "end_time": "00:51",
+        "chord": "A",
+        "confidence": 0.9767420996049658,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 24,
+        "start": 51.97866666666667,
+        "end": 53.64266666666666,
+        "start_time": "00:51",
+        "end_time": "00:53",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 25,
+        "start": 53.64266666666666,
+        "end": 55.31733333333333,
+        "start_time": "00:53",
+        "end_time": "00:55",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 26,
+        "start": 55.31733333333333,
+        "end": 56.98133333333333,
+        "start_time": "00:55",
+        "end_time": "00:56",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 27,
+        "start": 56.98133333333333,
+        "end": 58.64533333333333,
+        "start_time": "00:56",
+        "end_time": "00:58",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 28,
+        "start": 58.64533333333333,
+        "end": 60.309333333333335,
+        "start_time": "00:58",
+        "end_time": "01:00",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 29,
+        "start": 60.309333333333335,
+        "end": 61.973333333333336,
+        "start_time": "01:00",
+        "end_time": "01:01",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 30,
+        "start": 61.973333333333336,
+        "end": 63.648,
+        "start_time": "01:01",
+        "end_time": "01:03",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 31,
+        "start": 63.648,
+        "end": 65.312,
+        "start_time": "01:03",
+        "end_time": "01:05",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 32,
+        "start": 65.312,
+        "end": 66.98666666666666,
+        "start_time": "01:05",
+        "end_time": "01:06",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 33,
+        "start": 66.98666666666666,
+        "end": 68.65066666666667,
+        "start_time": "01:06",
+        "end_time": "01:08",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 34,
+        "start": 68.65066666666667,
+        "end": 70.31466666666667,
+        "start_time": "01:08",
+        "end_time": "01:10",
+        "chord": "A",
+        "confidence": 0.9264454653039763,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 35,
+        "start": 70.31466666666667,
+        "end": 71.97866666666667,
+        "start_time": "01:10",
+        "end_time": "01:11",
+        "chord": "A",
+        "confidence": 0.889689051916666,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 36,
+        "start": 71.97866666666667,
+        "end": 73.64266666666667,
+        "start_time": "01:11",
+        "end_time": "01:13",
+        "chord": "A",
+        "confidence": 0.4465576647198207,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 37,
+        "start": 73.64266666666667,
+        "end": 75.31733333333334,
+        "start_time": "01:13",
+        "end_time": "01:15",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 38,
+        "start": 75.31733333333334,
+        "end": 76.98133333333334,
+        "start_time": "01:15",
+        "end_time": "01:16",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 39,
+        "start": 76.98133333333334,
+        "end": 78.64533333333334,
+        "start_time": "01:16",
+        "end_time": "01:18",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 40,
+        "start": 78.64533333333334,
+        "end": 80.32,
+        "start_time": "01:18",
+        "end_time": "01:20",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 41,
+        "start": 80.32,
+        "end": 81.984,
+        "start_time": "01:20",
+        "end_time": "01:21",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 42,
+        "start": 81.984,
+        "end": 83.648,
+        "start_time": "01:21",
+        "end_time": "01:23",
+        "chord": "A",
+        "confidence": 0.873605924629044,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 43,
+        "start": 83.648,
+        "end": 85.312,
+        "start_time": "01:23",
+        "end_time": "01:25",
+        "chord": "A",
+        "confidence": 0.8323232042647111,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 44,
+        "start": 85.312,
+        "end": 86.976,
+        "start_time": "01:25",
+        "end_time": "01:26",
+        "chord": "A",
+        "confidence": 0.5198212417411315,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 45,
+        "start": 86.976,
+        "end": 88.65066666666667,
+        "start_time": "01:26",
+        "end_time": "01:28",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 46,
+        "start": 88.65066666666667,
+        "end": 90.31466666666667,
+        "start_time": "01:28",
+        "end_time": "01:30",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 47,
+        "start": 90.31466666666667,
+        "end": 91.97866666666667,
+        "start_time": "01:30",
+        "end_time": "01:31",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 48,
+        "start": 91.97866666666667,
+        "end": 93.65333333333334,
+        "start_time": "01:31",
+        "end_time": "01:33",
+        "chord": "D",
+        "confidence": 0.595917573956724,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 49,
+        "start": 93.65333333333334,
+        "end": 95.31733333333334,
+        "start_time": "01:33",
+        "end_time": "01:35",
+        "chord": "E",
+        "confidence": 0.14446180932728722,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 50,
+        "start": 95.31733333333334,
+        "end": 96.98133333333334,
+        "start_time": "01:35",
+        "end_time": "01:36",
+        "chord": "D",
+        "confidence": 0.05050089729269125,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 51,
+        "start": 96.98133333333334,
+        "end": 98.64533333333334,
+        "start_time": "01:36",
+        "end_time": "01:38",
+        "chord": "A",
+        "confidence": 0.5558368139484356,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 52,
+        "start": 98.64533333333334,
+        "end": 100.30933333333333,
+        "start_time": "01:38",
+        "end_time": "01:40",
+        "chord": "D",
+        "confidence": 0.7677998090314619,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 53,
+        "start": 100.30933333333333,
+        "end": 101.984,
+        "start_time": "01:40",
+        "end_time": "01:41",
+        "chord": "C#m",
+        "confidence": 0.0913558862370012,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 54,
+        "start": 101.984,
+        "end": 103.648,
+        "start_time": "01:41",
+        "end_time": "01:43",
+        "chord": "A",
+        "confidence": 0.11429129471539698,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 55,
+        "start": 103.648,
+        "end": 105.312,
+        "start_time": "01:43",
+        "end_time": "01:45",
+        "chord": "C#m",
+        "confidence": 0.2600359150442041,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 56,
+        "start": 105.312,
+        "end": 106.976,
+        "start_time": "01:45",
+        "end_time": "01:46",
+        "chord": "D",
+        "confidence": 0.4154371141499632,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 57,
+        "start": 106.976,
+        "end": 108.65066666666667,
+        "start_time": "01:46",
+        "end_time": "01:48",
+        "chord": "A",
+        "confidence": 0.18255265668800646,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 58,
+        "start": 108.65066666666667,
+        "end": 110.31466666666667,
+        "start_time": "01:48",
+        "end_time": "01:50",
+        "chord": "A",
+        "confidence": 0.2822631597635565,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 59,
+        "start": 110.31466666666667,
+        "end": 111.97866666666667,
+        "start_time": "01:50",
+        "end_time": "01:51",
+        "chord": "A",
+        "confidence": 0.8393880641415316,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 60,
+        "start": 111.97866666666667,
+        "end": 113.65333333333334,
+        "start_time": "01:51",
+        "end_time": "01:53",
+        "chord": "A",
+        "confidence": 0.1523496696472963,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 61,
+        "start": 113.65333333333334,
+        "end": 115.31733333333334,
+        "start_time": "01:53",
+        "end_time": "01:55",
+        "chord": "A",
+        "confidence": 0.45812773174515375,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 62,
+        "start": 115.31733333333334,
+        "end": 116.98133333333334,
+        "start_time": "01:55",
+        "end_time": "01:56",
+        "chord": "D",
+        "confidence": 0.14270811244717482,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 63,
+        "start": 116.98133333333334,
+        "end": 118.64533333333334,
+        "start_time": "01:56",
+        "end_time": "01:58",
+        "chord": "A",
+        "confidence": 0.6801976724943386,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 64,
+        "start": 118.64533333333334,
+        "end": 120.32,
+        "start_time": "01:58",
+        "end_time": "02:00",
+        "chord": "A",
+        "confidence": 0.48594547616668116,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 65,
+        "start": 120.32,
+        "end": 121.984,
+        "start_time": "02:00",
+        "end_time": "02:01",
+        "chord": "A",
+        "confidence": 0.3058446760684971,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 66,
+        "start": 121.984,
+        "end": 123.648,
+        "start_time": "02:01",
+        "end_time": "02:03",
+        "chord": "A",
+        "confidence": 0.4349684103464572,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 67,
+        "start": 123.648,
+        "end": 125.312,
+        "start_time": "02:03",
+        "end_time": "02:05",
+        "chord": "A",
+        "confidence": 0.25126743828648734,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 68,
+        "start": 125.312,
+        "end": 126.98666666666666,
+        "start_time": "02:05",
+        "end_time": "02:06",
+        "chord": "A",
+        "confidence": 0.0848288809973552,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 69,
+        "start": 126.98666666666666,
+        "end": 128.64,
+        "start_time": "02:06",
+        "end_time": "02:08",
+        "chord": "A",
+        "confidence": 0.5777035496753843,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 70,
+        "start": 128.64,
+        "end": 130.304,
+        "start_time": "02:08",
+        "end_time": "02:10",
+        "chord": "A",
+        "confidence": 0.6502645400676751,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 71,
+        "start": 130.304,
+        "end": 131.94666666666666,
+        "start_time": "02:10",
+        "end_time": "02:11",
+        "chord": "A",
+        "confidence": 0.9614437200176462,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 72,
+        "start": 131.94666666666666,
+        "end": 133.632,
+        "start_time": "02:11",
+        "end_time": "02:13",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 73,
+        "start": 133.632,
+        "end": 135.28533333333334,
+        "start_time": "02:13",
+        "end_time": "02:15",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 74,
+        "start": 135.28533333333334,
+        "end": 136.96,
+        "start_time": "02:15",
+        "end_time": "02:16",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 75,
+        "start": 136.96,
+        "end": 138.61333333333334,
+        "start_time": "02:16",
+        "end_time": "02:18",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 76,
+        "start": 138.61333333333334,
+        "end": 140.288,
+        "start_time": "02:18",
+        "end_time": "02:20",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 77,
+        "start": 140.288,
+        "end": 141.952,
+        "start_time": "02:20",
+        "end_time": "02:21",
+        "chord": "A",
+        "confidence": 0.7435611614664791,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 78,
+        "start": 141.952,
+        "end": 143.62666666666667,
+        "start_time": "02:21",
+        "end_time": "02:23",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 79,
+        "start": 143.62666666666667,
+        "end": 145.28,
+        "start_time": "02:23",
+        "end_time": "02:25",
+        "chord": "A",
+        "confidence": 0.8975614717480422,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 80,
+        "start": 145.28,
+        "end": 146.96533333333332,
+        "start_time": "02:25",
+        "end_time": "02:26",
+        "chord": "A",
+        "confidence": 0.31271233172393076,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 81,
+        "start": 146.96533333333332,
+        "end": 148.64,
+        "start_time": "02:26",
+        "end_time": "02:28",
+        "chord": "A",
+        "confidence": 0.9436208946252308,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 82,
+        "start": 148.64,
+        "end": 150.304,
+        "start_time": "02:28",
+        "end_time": "02:30",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 83,
+        "start": 150.304,
+        "end": 151.968,
+        "start_time": "02:30",
+        "end_time": "02:31",
+        "chord": "C#m",
+        "confidence": 0.6580335547558707,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 84,
+        "start": 151.968,
+        "end": 153.632,
+        "start_time": "02:31",
+        "end_time": "02:33",
+        "chord": "C#m",
+        "confidence": 0.7720531845564135,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 85,
+        "start": 153.632,
+        "end": 155.296,
+        "start_time": "02:33",
+        "end_time": "02:35",
+        "chord": "F#m",
+        "confidence": 0.9854476215289839,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 86,
+        "start": 155.296,
+        "end": 156.97066666666666,
+        "start_time": "02:35",
+        "end_time": "02:36",
+        "chord": "F#m",
+        "confidence": 0.7191898109280367,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 87,
+        "start": 156.97066666666666,
+        "end": 158.63466666666667,
+        "start_time": "02:36",
+        "end_time": "02:38",
+        "chord": "D",
+        "confidence": 0.9113377935302255,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 88,
+        "start": 158.63466666666667,
+        "end": 160.29866666666666,
+        "start_time": "02:38",
+        "end_time": "02:40",
+        "chord": "D",
+        "confidence": 0.7435135785128626,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 89,
+        "start": 160.29866666666666,
+        "end": 161.96266666666668,
+        "start_time": "02:40",
+        "end_time": "02:41",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 90,
+        "start": 161.96266666666668,
+        "end": 163.63733333333334,
+        "start_time": "02:41",
+        "end_time": "02:43",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 91,
+        "start": 163.63733333333334,
+        "end": 165.30133333333333,
+        "start_time": "02:43",
+        "end_time": "02:45",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 92,
+        "start": 165.30133333333333,
+        "end": 166.976,
+        "start_time": "02:45",
+        "end_time": "02:46",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 93,
+        "start": 166.976,
+        "end": 168.64,
+        "start_time": "02:46",
+        "end_time": "02:48",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 94,
+        "start": 168.64,
+        "end": 170.31466666666665,
+        "start_time": "02:48",
+        "end_time": "02:50",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 95,
+        "start": 170.31466666666665,
+        "end": 171.97866666666667,
+        "start_time": "02:50",
+        "end_time": "02:51",
+        "chord": "F#m",
+        "confidence": 0.36238724631601604,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 96,
+        "start": 171.97866666666667,
+        "end": 173.65333333333334,
+        "start_time": "02:51",
+        "end_time": "02:53",
+        "chord": "F#m",
+        "confidence": 0.9407289188271517,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 97,
+        "start": 173.65333333333334,
+        "end": 175.31733333333332,
+        "start_time": "02:53",
+        "end_time": "02:55",
+        "chord": "D",
+        "confidence": 0.9648489163951224,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 98,
+        "start": 175.31733333333332,
+        "end": 176.98133333333334,
+        "start_time": "02:55",
+        "end_time": "02:56",
+        "chord": "D",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 99,
+        "start": 176.98133333333334,
+        "end": 178.64533333333333,
+        "start_time": "02:56",
+        "end_time": "02:58",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 100,
+        "start": 178.64533333333333,
+        "end": 180.30933333333334,
+        "start_time": "02:58",
+        "end_time": "03:00",
+        "chord": "A",
+        "confidence": 0.9632376858899854,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 101,
+        "start": 180.30933333333334,
+        "end": 181.96266666666668,
+        "start_time": "03:00",
+        "end_time": "03:01",
+        "chord": "A",
+        "confidence": 0.29990181620095113,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 102,
+        "start": 181.96266666666668,
+        "end": 183.63733333333334,
+        "start_time": "03:01",
+        "end_time": "03:03",
+        "chord": "F#m",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 103,
+        "start": 183.63733333333334,
+        "end": 185.32266666666666,
+        "start_time": "03:03",
+        "end_time": "03:05",
+        "chord": "F#m",
+        "confidence": 0.9454836485407618,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 104,
+        "start": 185.32266666666666,
+        "end": 186.98666666666668,
+        "start_time": "03:05",
+        "end_time": "03:06",
+        "chord": "D",
+        "confidence": 0.19120882340055786,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 105,
+        "start": 186.98666666666668,
+        "end": 188.62933333333334,
+        "start_time": "03:06",
+        "end_time": "03:08",
+        "chord": "F#m",
+        "confidence": 0.42524466606642664,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 106,
+        "start": 188.62933333333334,
+        "end": 190.31466666666665,
+        "start_time": "03:08",
+        "end_time": "03:10",
+        "chord": "F#m",
+        "confidence": 0.16044213161247045,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 107,
+        "start": 190.31466666666665,
+        "end": 191.98933333333332,
+        "start_time": "03:10",
+        "end_time": "03:11",
+        "chord": "F#m",
+        "confidence": 0.11602720656325913,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 108,
+        "start": 191.98933333333332,
+        "end": 193.62133333333333,
+        "start_time": "03:11",
+        "end_time": "03:13",
+        "chord": "F#m",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 109,
+        "start": 193.62133333333333,
+        "end": 195.30666666666667,
+        "start_time": "03:13",
+        "end_time": "03:15",
+        "chord": "F#m",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 110,
+        "start": 195.30666666666667,
+        "end": 196.98133333333334,
+        "start_time": "03:15",
+        "end_time": "03:16",
+        "chord": "F#m",
+        "confidence": 0.8075309652421059,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 111,
+        "start": 196.98133333333334,
+        "end": 198.64533333333333,
+        "start_time": "03:16",
+        "end_time": "03:18",
+        "chord": "A",
+        "confidence": 0.5648087289900028,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 112,
+        "start": 198.64533333333333,
+        "end": 200.30933333333334,
+        "start_time": "03:18",
+        "end_time": "03:20",
+        "chord": "A",
+        "confidence": 0.9273434782693698,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 113,
+        "start": 200.30933333333334,
+        "end": 201.984,
+        "start_time": "03:20",
+        "end_time": "03:21",
+        "chord": "C#m",
+        "confidence": 0.08210657075103638,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 114,
+        "start": 201.984,
+        "end": 203.648,
+        "start_time": "03:21",
+        "end_time": "03:23",
+        "chord": "A",
+        "confidence": 0.3221443647888626,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 115,
+        "start": 203.648,
+        "end": 205.312,
+        "start_time": "03:23",
+        "end_time": "03:25",
+        "chord": "F#m",
+        "confidence": 0.626697824707616,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 116,
+        "start": 205.312,
+        "end": 206.976,
+        "start_time": "03:25",
+        "end_time": "03:26",
+        "chord": "A",
+        "confidence": 0.5561300199473711,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 117,
+        "start": 206.976,
+        "end": 208.65066666666667,
+        "start_time": "03:26",
+        "end_time": "03:28",
+        "chord": "E",
+        "confidence": 0.4181332265960595,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 118,
+        "start": 208.65066666666667,
+        "end": 210.31466666666665,
+        "start_time": "03:28",
+        "end_time": "03:30",
+        "chord": "E",
+        "confidence": 0.2893896560125542,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 119,
+        "start": 210.31466666666665,
+        "end": 211.97866666666667,
+        "start_time": "03:30",
+        "end_time": "03:31",
+        "chord": "F#m",
+        "confidence": 0.7529761884616792,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 120,
+        "start": 211.97866666666667,
+        "end": 213.64266666666666,
+        "start_time": "03:31",
+        "end_time": "03:33",
+        "chord": "F#m",
+        "confidence": 0.6181821724707878,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 121,
+        "start": 213.64266666666666,
+        "end": 215.30666666666667,
+        "start_time": "03:33",
+        "end_time": "03:35",
+        "chord": "A",
+        "confidence": 0.1786210627765798,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 122,
+        "start": 215.30666666666667,
+        "end": 216.98133333333334,
+        "start_time": "03:35",
+        "end_time": "03:36",
+        "chord": "A",
+        "confidence": 0.552192686532097,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 123,
+        "start": 216.98133333333334,
+        "end": 218.64533333333333,
+        "start_time": "03:36",
+        "end_time": "03:38",
+        "chord": "A",
+        "confidence": 0.47431387942677133,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 124,
+        "start": 218.64533333333333,
+        "end": 220.30933333333334,
+        "start_time": "03:38",
+        "end_time": "03:40",
+        "chord": "E",
+        "confidence": 0.2250929210267864,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 125,
+        "start": 220.30933333333334,
+        "end": 221.984,
+        "start_time": "03:40",
+        "end_time": "03:41",
+        "chord": "E",
+        "confidence": 0.8168737050959274,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 126,
+        "start": 221.984,
+        "end": 223.648,
+        "start_time": "03:41",
+        "end_time": "03:43",
+        "chord": "A",
+        "confidence": 0.41242994760091006,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 127,
+        "start": 223.648,
+        "end": 225.312,
+        "start_time": "03:43",
+        "end_time": "03:45",
+        "chord": "A",
+        "confidence": 0.6576645736914999,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 128,
+        "start": 225.312,
+        "end": 226.976,
+        "start_time": "03:45",
+        "end_time": "03:46",
+        "chord": "A",
+        "confidence": 0.96096967701081,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 129,
+        "start": 226.976,
+        "end": 228.64,
+        "start_time": "03:46",
+        "end_time": "03:48",
+        "chord": "Bm",
+        "confidence": 0.10773577778846097,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 130,
+        "start": 228.64,
+        "end": 230.31466666666665,
+        "start_time": "03:48",
+        "end_time": "03:50",
+        "chord": "D",
+        "confidence": 0.9676390119729417,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 131,
+        "start": 230.31466666666665,
+        "end": 231.97866666666667,
+        "start_time": "03:50",
+        "end_time": "03:51",
+        "chord": "Bm",
+        "confidence": 0.1694789483490152,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 132,
+        "start": 231.97866666666667,
+        "end": 233.62133333333333,
+        "start_time": "03:51",
+        "end_time": "03:53",
+        "chord": "C#m",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 133,
+        "start": 233.62133333333333,
+        "end": 235.31733333333332,
+        "start_time": "03:53",
+        "end_time": "03:55",
+        "chord": "C#m",
+        "confidence": 0.029121681895163398,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 134,
+        "start": 235.31733333333332,
+        "end": 236.992,
+        "start_time": "03:55",
+        "end_time": "03:56",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 135,
+        "start": 236.992,
+        "end": 238.656,
+        "start_time": "03:56",
+        "end_time": "03:58",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 136,
+        "start": 238.656,
+        "end": 240.30933333333334,
+        "start_time": "03:58",
+        "end_time": "04:00",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 137,
+        "start": 240.30933333333334,
+        "end": 241.99466666666666,
+        "start_time": "04:00",
+        "end_time": "04:01",
+        "chord": "A",
+        "confidence": 0.9276086296719681,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 138,
+        "start": 241.99466666666666,
+        "end": 243.65866666666668,
+        "start_time": "04:01",
+        "end_time": "04:03",
+        "chord": "A",
+        "confidence": 0.8371533221349292,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 139,
+        "start": 243.65866666666668,
+        "end": 245.312,
+        "start_time": "04:03",
+        "end_time": "04:05",
+        "chord": "A",
+        "confidence": 0.19288019377249593,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 140,
+        "start": 245.312,
+        "end": 246.98666666666668,
+        "start_time": "04:05",
+        "end_time": "04:06",
+        "chord": "A",
+        "confidence": 0.9653779013903848,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 141,
+        "start": 246.98666666666668,
+        "end": 248.65066666666667,
+        "start_time": "04:06",
+        "end_time": "04:08",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 142,
+        "start": 248.65066666666667,
+        "end": 250.31466666666665,
+        "start_time": "04:08",
+        "end_time": "04:10",
+        "chord": "A",
+        "confidence": 0.7952431942419255,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 143,
+        "start": 250.31466666666665,
+        "end": 251.98933333333332,
+        "start_time": "04:10",
+        "end_time": "04:11",
+        "chord": "A",
+        "confidence": 0.8877988907748354,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 144,
+        "start": 251.98933333333332,
+        "end": 253.65333333333334,
+        "start_time": "04:11",
+        "end_time": "04:13",
+        "chord": "A",
+        "confidence": 0.9282257013155523,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 145,
+        "start": 253.65333333333334,
+        "end": 255.31733333333332,
+        "start_time": "04:13",
+        "end_time": "04:15",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 146,
+        "start": 255.31733333333332,
+        "end": 256.992,
+        "start_time": "04:15",
+        "end_time": "04:16",
+        "chord": "A",
+        "confidence": 0.9352647432154819,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 147,
+        "start": 256.992,
+        "end": 258.656,
+        "start_time": "04:16",
+        "end_time": "04:18",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 148,
+        "start": 258.656,
+        "end": 260.32,
+        "start_time": "04:18",
+        "end_time": "04:20",
+        "chord": "A",
+        "confidence": 0.721472580097432,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 149,
+        "start": 260.32,
+        "end": 261.984,
+        "start_time": "04:20",
+        "end_time": "04:21",
+        "chord": "A",
+        "confidence": 0.816995984885861,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 150,
+        "start": 261.984,
+        "end": 263.65866666666665,
+        "start_time": "04:21",
+        "end_time": "04:23",
+        "chord": "Bm",
+        "confidence": 0.8610766614487364,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 151,
+        "start": 263.65866666666665,
+        "end": 265.3226666666667,
+        "start_time": "04:23",
+        "end_time": "04:25",
+        "chord": "Bm",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 152,
+        "start": 265.3226666666667,
+        "end": 266.9866666666667,
+        "start_time": "04:25",
+        "end_time": "04:26",
+        "chord": "D",
+        "confidence": 0.14040969758467656,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 153,
+        "start": 266.9866666666667,
+        "end": 268.66133333333335,
+        "start_time": "04:26",
+        "end_time": "04:28",
+        "chord": "D",
+        "confidence": 0.5962044964981091,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 154,
+        "start": 268.66133333333335,
+        "end": 270.31466666666665,
+        "start_time": "04:28",
+        "end_time": "04:30",
+        "chord": "A",
+        "confidence": 0.4873713908201427,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 155,
+        "start": 270.31466666666665,
+        "end": 271.95733333333334,
+        "start_time": "04:30",
+        "end_time": "04:31",
+        "chord": "C#m",
+        "confidence": 0.9029893346630129,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 156,
+        "start": 271.95733333333334,
+        "end": 273.6533333333333,
+        "start_time": "04:31",
+        "end_time": "04:33",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 157,
+        "start": 273.6533333333333,
+        "end": 275.328,
+        "start_time": "04:33",
+        "end_time": "04:35",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 158,
+        "start": 275.328,
+        "end": 276.992,
+        "start_time": "04:35",
+        "end_time": "04:36",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 159,
+        "start": 276.992,
+        "end": 278.6453333333333,
+        "start_time": "04:36",
+        "end_time": "04:38",
+        "chord": "A",
+        "confidence": 0.5605809172990122,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 160,
+        "start": 278.6453333333333,
+        "end": 280.32,
+        "start_time": "04:38",
+        "end_time": "04:40",
+        "chord": "A",
+        "confidence": 0.8494770266080736,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 161,
+        "start": 280.32,
+        "end": 281.99466666666666,
+        "start_time": "04:40",
+        "end_time": "04:41",
+        "chord": "A",
+        "confidence": 0.3899799322546612,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 162,
+        "start": 281.99466666666666,
+        "end": 283.648,
+        "start_time": "04:41",
+        "end_time": "04:43",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 163,
+        "start": 283.648,
+        "end": 285.30133333333333,
+        "start_time": "04:43",
+        "end_time": "04:45",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 164,
+        "start": 285.30133333333333,
+        "end": 286.9866666666667,
+        "start_time": "04:45",
+        "end_time": "04:46",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 165,
+        "start": 286.9866666666667,
+        "end": 288.64,
+        "start_time": "04:46",
+        "end_time": "04:48",
+        "chord": "A",
+        "confidence": 0.37097288098205117,
+        "confidence_label": "Low"
+      },
+      {
+        "bar": 166,
+        "start": 288.64,
+        "end": 290.31466666666665,
+        "start_time": "04:48",
+        "end_time": "04:50",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 167,
+        "start": 290.31466666666665,
+        "end": 291.95733333333334,
+        "start_time": "04:50",
+        "end_time": "04:51",
+        "chord": "A",
+        "confidence": 0.7568466610348694,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 168,
+        "start": 291.95733333333334,
+        "end": 293.6533333333333,
+        "start_time": "04:51",
+        "end_time": "04:53",
+        "chord": "A",
+        "confidence": 0.48307376451056316,
+        "confidence_label": "Moderate"
+      },
+      {
+        "bar": 169,
+        "start": 293.6533333333333,
+        "end": 295.3066666666667,
+        "start_time": "04:53",
+        "end_time": "04:55",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 170,
+        "start": 295.3066666666667,
+        "end": 296.98133333333334,
+        "start_time": "04:55",
+        "end_time": "04:56",
+        "chord": "A",
+        "confidence": 0.9296379647883002,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 171,
+        "start": 296.98133333333334,
+        "end": 298.656,
+        "start_time": "04:56",
+        "end_time": "04:58",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "bar": 172,
+        "start": 298.656,
+        "end": 308.5809791666667,
+        "start_time": "04:58",
+        "end_time": "05:08",
+        "chord": "A",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      }
+    ],
+    "progression": [
+      {
+        "chord": "A",
+        "start": 13.642666666666667,
+        "end": 40.32,
+        "start_time": "00:13",
+        "end_time": "00:40",
+        "confidence": 0.9902100632099946,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "Bm",
+        "start": 40.32,
+        "end": 43.648,
+        "start_time": "00:40",
+        "end_time": "00:43",
+        "confidence": 0.9590013060723477,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "D",
+        "start": 43.648,
+        "end": 46.976,
+        "start_time": "00:43",
+        "end_time": "00:46",
+        "confidence": 0.589854328086725,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "A",
+        "start": 46.976,
+        "end": 48.650666666666666,
+        "start_time": "00:46",
+        "end_time": "00:48",
+        "confidence": 0.7058640955411548,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "C#m",
+        "start": 48.650666666666666,
+        "end": 50.31466666666667,
+        "start_time": "00:48",
+        "end_time": "00:50",
+        "confidence": 0.4488816366269832,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "A",
+        "start": 50.31466666666667,
+        "end": 91.97866666666667,
+        "start_time": "00:50",
+        "end_time": "01:31",
+        "confidence": 0.9626209460660833,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "D",
+        "start": 91.97866666666667,
+        "end": 93.65333333333334,
+        "start_time": "01:31",
+        "end_time": "01:33",
+        "confidence": 0.595917573956724,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "E",
+        "start": 93.65333333333334,
+        "end": 95.31733333333334,
+        "start_time": "01:33",
+        "end_time": "01:35",
+        "confidence": 0.14446180932728722,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "D",
+        "start": 95.31733333333334,
+        "end": 96.98133333333334,
+        "start_time": "01:35",
+        "end_time": "01:36",
+        "confidence": 0.05050089729269125,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "A",
+        "start": 96.98133333333334,
+        "end": 98.64533333333334,
+        "start_time": "01:36",
+        "end_time": "01:38",
+        "confidence": 0.5558368139484356,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "D",
+        "start": 98.64533333333334,
+        "end": 100.30933333333333,
+        "start_time": "01:38",
+        "end_time": "01:40",
+        "confidence": 0.7677998090314619,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "C#m",
+        "start": 100.30933333333333,
+        "end": 101.984,
+        "start_time": "01:40",
+        "end_time": "01:41",
+        "confidence": 0.0913558862370012,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "A",
+        "start": 101.984,
+        "end": 103.648,
+        "start_time": "01:41",
+        "end_time": "01:43",
+        "confidence": 0.11429129471539698,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "C#m",
+        "start": 103.648,
+        "end": 105.312,
+        "start_time": "01:43",
+        "end_time": "01:45",
+        "confidence": 0.2600359150442041,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "D",
+        "start": 105.312,
+        "end": 106.976,
+        "start_time": "01:45",
+        "end_time": "01:46",
+        "confidence": 0.4154371141499632,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "A",
+        "start": 106.976,
+        "end": 115.31733333333334,
+        "start_time": "01:46",
+        "end_time": "01:55",
+        "confidence": 0.40112577983031505,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "D",
+        "start": 115.31733333333334,
+        "end": 116.98133333333334,
+        "start_time": "01:55",
+        "end_time": "01:56",
+        "confidence": 0.14270811244717482,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "A",
+        "start": 116.98133333333334,
+        "end": 150.304,
+        "start_time": "01:56",
+        "end_time": "02:30",
+        "confidence": 0.8894592169975503,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "C#m",
+        "start": 150.304,
+        "end": 153.632,
+        "start_time": "02:30",
+        "end_time": "02:33",
+        "confidence": 0.715043369656142,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "F#m",
+        "start": 153.632,
+        "end": 156.97066666666666,
+        "start_time": "02:33",
+        "end_time": "02:36",
+        "confidence": 0.8523187162285103,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "D",
+        "start": 156.97066666666666,
+        "end": 160.29866666666666,
+        "start_time": "02:36",
+        "end_time": "02:40",
+        "confidence": 0.8274256860215441,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "A",
+        "start": 160.29866666666666,
+        "end": 170.31466666666665,
+        "start_time": "02:40",
+        "end_time": "02:50",
+        "confidence": 1.0,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "F#m",
+        "start": 170.31466666666665,
+        "end": 173.65333333333334,
+        "start_time": "02:50",
+        "end_time": "02:53",
+        "confidence": 0.6515580825715839,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "D",
+        "start": 173.65333333333334,
+        "end": 176.98133333333334,
+        "start_time": "02:53",
+        "end_time": "02:56",
+        "confidence": 0.9824244581975612,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "A",
+        "start": 176.98133333333334,
+        "end": 181.96266666666668,
+        "start_time": "02:56",
+        "end_time": "03:01",
+        "confidence": 0.6407603295729719,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "F#m",
+        "start": 181.96266666666668,
+        "end": 185.32266666666666,
+        "start_time": "03:01",
+        "end_time": "03:05",
+        "confidence": 0.9727418242703809,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "D",
+        "start": 185.32266666666666,
+        "end": 186.98666666666668,
+        "start_time": "03:05",
+        "end_time": "03:06",
+        "confidence": 0.19120882340055786,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "F#m",
+        "start": 186.98666666666668,
+        "end": 196.98133333333334,
+        "start_time": "03:06",
+        "end_time": "03:16",
+        "confidence": 0.8043198954587222,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "A",
+        "start": 196.98133333333334,
+        "end": 200.30933333333334,
+        "start_time": "03:16",
+        "end_time": "03:20",
+        "confidence": 0.7460761036296863,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "C#m",
+        "start": 200.30933333333334,
+        "end": 201.984,
+        "start_time": "03:20",
+        "end_time": "03:21",
+        "confidence": 0.08210657075103638,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "A",
+        "start": 201.984,
+        "end": 203.648,
+        "start_time": "03:21",
+        "end_time": "03:23",
+        "confidence": 0.3221443647888626,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "F#m",
+        "start": 203.648,
+        "end": 205.312,
+        "start_time": "03:23",
+        "end_time": "03:25",
+        "confidence": 0.626697824707616,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "A",
+        "start": 205.312,
+        "end": 206.976,
+        "start_time": "03:25",
+        "end_time": "03:26",
+        "confidence": 0.5561300199473711,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "E",
+        "start": 206.976,
+        "end": 210.31466666666665,
+        "start_time": "03:26",
+        "end_time": "03:30",
+        "confidence": 0.35376144130430687,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "F#m",
+        "start": 210.31466666666665,
+        "end": 213.64266666666666,
+        "start_time": "03:30",
+        "end_time": "03:33",
+        "confidence": 0.6855791804662335,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "A",
+        "start": 213.64266666666666,
+        "end": 218.64533333333333,
+        "start_time": "03:33",
+        "end_time": "03:38",
+        "confidence": 0.4198603770405549,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "E",
+        "start": 218.64533333333333,
+        "end": 221.984,
+        "start_time": "03:38",
+        "end_time": "03:41",
+        "confidence": 0.5209833130613569,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "A",
+        "start": 221.984,
+        "end": 226.976,
+        "start_time": "03:41",
+        "end_time": "03:46",
+        "confidence": 0.7480084688285076,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "Bm",
+        "start": 226.976,
+        "end": 228.64,
+        "start_time": "03:46",
+        "end_time": "03:48",
+        "confidence": 0.10773577778846097,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "D",
+        "start": 228.64,
+        "end": 230.31466666666665,
+        "start_time": "03:48",
+        "end_time": "03:50",
+        "confidence": 0.9676390119729417,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "Bm",
+        "start": 230.31466666666665,
+        "end": 231.97866666666667,
+        "start_time": "03:50",
+        "end_time": "03:51",
+        "confidence": 0.1694789483490152,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "C#m",
+        "start": 231.97866666666667,
+        "end": 235.31733333333332,
+        "start_time": "03:51",
+        "end_time": "03:55",
+        "confidence": 0.5145608409475817,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "A",
+        "start": 235.31733333333332,
+        "end": 261.984,
+        "start_time": "03:55",
+        "end_time": "04:21",
+        "confidence": 0.8315458016250281,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "Bm",
+        "start": 261.984,
+        "end": 265.3226666666667,
+        "start_time": "04:21",
+        "end_time": "04:25",
+        "confidence": 0.9305383307243682,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "D",
+        "start": 265.3226666666667,
+        "end": 268.66133333333335,
+        "start_time": "04:25",
+        "end_time": "04:28",
+        "confidence": 0.36830709704139286,
+        "confidence_label": "Low"
+      },
+      {
+        "chord": "A",
+        "start": 268.66133333333335,
+        "end": 270.31466666666665,
+        "start_time": "04:28",
+        "end_time": "04:30",
+        "confidence": 0.4873713908201427,
+        "confidence_label": "Moderate"
+      },
+      {
+        "chord": "C#m",
+        "start": 270.31466666666665,
+        "end": 271.95733333333334,
+        "start_time": "04:30",
+        "end_time": "04:31",
+        "confidence": 0.9029893346630129,
+        "confidence_label": "High"
+      },
+      {
+        "chord": "A",
+        "start": 271.95733333333334,
+        "end": 308.5809791666667,
+        "start_time": "04:31",
+        "end_time": "05:08",
+        "confidence": 0.9686002675551244,
+        "confidence_label": "High"
+      }
+    ],
+    "repeated_progressions": [
+      {
+        "progression": "D → A",
+        "chords": [
+          "D",
+          "A"
+        ],
+        "occurrences": 7
+      },
+      {
+        "progression": "A → C#m",
+        "chords": [
+          "A",
+          "C#m"
+        ],
+        "occurrences": 5
+      },
+      {
+        "progression": "C#m → A",
+        "chords": [
+          "C#m",
+          "A"
+        ],
+        "occurrences": 5
+      },
+      {
+        "progression": "A → Bm → D",
+        "chords": [
+          "A",
+          "Bm",
+          "D"
+        ],
+        "occurrences": 3
+      },
+      {
+        "progression": "D → A → C#m",
+        "chords": [
+          "D",
+          "A",
+          "C#m"
+        ],
+        "occurrences": 3
+      },
+      {
+        "progression": "A → C#m → A",
+        "chords": [
+          "A",
+          "C#m",
+          "A"
+        ],
+        "occurrences": 3
+      }
+    ]
+  },
+  "structure": {
+    "type": "Energy-based sections",
+    "sections": [
+      {
+        "section": 1,
+        "start": 0.0,
+        "end": 20.192,
+        "start_time": "00:00",
+        "end_time": "00:20"
+      },
+      {
+        "section": 2,
+        "start": 20.192,
+        "end": 40.21333333333333,
+        "start_time": "00:20",
+        "end_time": "00:40"
+      },
+      {
+        "section": 3,
+        "start": 40.21333333333333,
+        "end": 60.448,
+        "start_time": "00:40",
+        "end_time": "01:00"
+      },
+      {
+        "section": 4,
+        "start": 60.448,
+        "end": 80.45866666666667,
+        "start_time": "01:00",
+        "end_time": "01:20"
+      },
+      {
+        "section": 5,
+        "start": 80.45866666666667,
+        "end": 100.45866666666667,
+        "start_time": "01:20",
+        "end_time": "01:40"
+      },
+      {
+        "section": 6,
+        "start": 100.45866666666667,
+        "end": 121.01333333333334,
+        "start_time": "01:40",
+        "end_time": "02:01"
+      },
+      {
+        "section": 7,
+        "start": 121.01333333333334,
+        "end": 141.45066666666668,
+        "start_time": "02:01",
+        "end_time": "02:21"
+      },
+      {
+        "section": 8,
+        "start": 141.45066666666668,
+        "end": 161.45066666666668,
+        "start_time": "02:21",
+        "end_time": "02:41"
+      },
+      {
+        "section": 9,
+        "start": 161.45066666666668,
+        "end": 181.45066666666668,
+        "start_time": "02:41",
+        "end_time": "03:01"
+      },
+      {
+        "section": 10,
+        "start": 181.45066666666668,
+        "end": 201.92,
+        "start_time": "03:01",
+        "end_time": "03:21"
+      },
+      {
+        "section": 11,
+        "start": 201.92,
+        "end": 221.94133333333335,
+        "start_time": "03:21",
+        "end_time": "03:41"
+      },
+      {
+        "section": 12,
+        "start": 221.94133333333335,
+        "end": 241.94133333333335,
+        "start_time": "03:41",
+        "end_time": "04:01"
+      },
+      {
+        "section": 13,
+        "start": 241.94133333333335,
+        "end": 262.208,
+        "start_time": "04:01",
+        "end_time": "04:22"
+      },
+      {
+        "section": 14,
+        "start": 262.208,
+        "end": 282.208,
+        "start_time": "04:22",
+        "end_time": "04:42"
+      },
+      {
+        "section": 15,
+        "start": 282.208,
+        "end": 308.5809791666667,
+        "start_time": "04:42",
+        "end_time": "05:08"
+      }
+    ]
+  },
+  "beginner_guide": {
+    "key": "A Major",
+    "start_here": [
+      "A",
+      "D",
+      "E"
+    ],
+    "learn_next": [],
+    "learn_last": [
+      "F#m",
+      "C#m",
+      "Bm"
+    ],
+    "practice_order": [
+      "A",
+      "D",
+      "E",
+      "F#m",
+      "C#m",
+      "Bm"
+    ],
+    "common_progressions": [
+      {
+        "progression": "D → A",
+        "chords": [
+          "D",
+          "A"
+        ],
+        "occurrences": 7
+      },
+      {
+        "progression": "A → C#m",
+        "chords": [
+          "A",
+          "C#m"
+        ],
+        "occurrences": 5
+      },
+      {
+        "progression": "C#m → A",
+        "chords": [
+          "C#m",
+          "A"
+        ],
+        "occurrences": 5
+      },
+      {
+        "progression": "A → Bm → D",
+        "chords": [
+          "A",
+          "Bm",
+          "D"
+        ],
+        "occurrences": 3
+      },
+      {
+        "progression": "D → A → C#m",
+        "chords": [
+          "D",
+          "A",
+          "C#m"
+        ],
+        "occurrences": 3
+      },
+      {
+        "progression": "A → C#m → A",
+        "chords": [
+          "A",
+          "C#m",
+          "A"
+        ],
+        "occurrences": 3
+      }
+    ]
+  },
+  "summary": {
+    "text": "The song is most likely in A Major with low key confidence. The detected tempo is approximately 144 BPM, which is fast. The most important detected chords are A, F#m, D. For a beginner, start with A, D, E, then gradually add the remaining chords."
+  }
+}

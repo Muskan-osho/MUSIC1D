@@ -1,0 +1,37 @@
+
+Hindi: दम दरा, दम दरा, मस्त-मस्त दरा
+दम -> dam
+दरा, -> daraa,
+दम -> dam
+दरा, -> daraa,
+मस्त-मस्त -> masta-masta
+दरा -> daraa
+
+Hindi: दम दरा, दम दरा, मस्त-मस्त दरा
+दम -> dam
+दरा, -> daraa,
+दम -> dam
+दरा, -> daraa,
+मस्त-मस्त -> masta-masta
+दरा -> daraa
+
+Hindi: दम दरा, दम-दम
+दम -> dam
+दरा, -> daraa,
+दम-दम -> dam-dam
+
+Hindi: ओ, हम-दम बिन तेरे क्या जीना?
+ओ, -> o,
+हम-दम -> ham-dam
+बिन -> bin
+तेरे -> tere
+क्या -> kyaa
+जीना? -> jiinaa?
+
+Hindi: दम दरा, दम दरा, मस्त-मस्त दरा
+दम -> dam
+दरा, -> daraa,
+दम -> dam
+दरा, -> daraa,
+मस्त-मस्त -> masta-masta
+दरा -> daraa
