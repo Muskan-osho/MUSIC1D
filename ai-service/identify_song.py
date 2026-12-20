@@ -36,6 +36,7 @@ TIE_TOLERANCE = 0.005
 MUSICBRAINZ_REQUEST_INTERVAL = 1.1
 
 SOURCE = "AcoustID + MusicBrainz"
+_last_musicbrainz_request = 0.0
 
 
 # ============================================================
@@ -149,6 +150,24 @@ def get_album(releases):
 # FPCALC VALIDATION
 # ============================================================
 
+def get_audio_duration(audio_file):
+
+    result = subprocess.run(
+        [
+            "ffprobe", "-v", "error",
+            "-show_entries", "format=duration",
+            "-of", "default=noprint_wrappers=1:nokey=1",
+            str(audio_file)
+        ],
+        capture_output=True,
+        text=True,
+        timeout=20,
+        check=True
+    )
+
+    return float(result.stdout.strip())
+
+
 def check_fpcalc(fpcalc_path):
 
     if not fpcalc_path.is_file():
@@ -201,6 +220,16 @@ def retrieve_musicbrainz_metadata(recording_id):
         )
 
         try:
+
+            global _last_musicbrainz_request
+
+            elapsed = time.monotonic() - _last_musicbrainz_request
+            wait = MUSICBRAINZ_REQUEST_INTERVAL - elapsed
+
+            if wait > 0:
+                time.sleep(wait)
+
+            _last_musicbrainz_request = time.monotonic()
 
             response = requests.get(
                 url,
@@ -355,6 +384,15 @@ def identify_song(audio_file, fpcalc_path=None, api_key=None):
             error="Audio file is empty."
         )
 
+    try:
+        audio_duration = get_audio_duration(audio_file)
+        print(f"Uploaded audio duration: {audio_duration:.3f}s", flush=True)
+    except Exception as error:
+        return make_result(
+            audio_file,
+            error=f"Could not read audio duration: {error}"
+        )
+
     # --------------------------------------------------------
     # CHECK API KEY
     # --------------------------------------------------------
@@ -439,137 +477,160 @@ def identify_song(audio_file, fpcalc_path=None, api_key=None):
 
     highest_score = selected_matches[0]["score"]
 
-    top_matches = [
-        item for item in selected_matches
-        if highest_score - item["score"] <= TIE_TOLERANCE
-    ]
-
-    ambiguous = len(top_matches) > 1
-
     print(
-        f"Fingerprint confidence: "
-        f"{get_confidence_label(highest_score)}",
+        f"Fingerprint confidence: {get_confidence_label(highest_score)}",
         flush=True
     )
 
-    # --------------------------------------------------------
-    # AMBIGUOUS MATCH
-    # Do not select or display any alternative recording.
-    # --------------------------------------------------------
+    # Retrieve metadata for every candidate.
+    metadata_candidates = []
+    last_metadata_error = None
 
-    if ambiguous:
+    for candidate in selected_matches:
 
         print(
-            "\nSONG NOT IDENTIFIED",
+            f"\\nChecking recording: {candidate['recording_id']}",
             flush=True
         )
 
-        return make_result(
-            audio_file,
-            identified=False,
-            match_score=0,
-            acoustid_match_found=True,
-            ambiguous=True,
-            identification_status="needs_review",
-            error=(
-                "The original recording could not be verified. "
-                "Multiple recordings have similar fingerprint "
-                "scores. Additional audio verification is required."
-            )
+        metadata, metadata_error = retrieve_musicbrainz_metadata(
+            candidate["recording_id"]
         )
 
-    # --------------------------------------------------------
-    # UNIQUE TOP MATCH
-    # --------------------------------------------------------
+        if not metadata:
+            last_metadata_error = metadata_error
+            continue
 
-    best_match = selected_matches[0]
+        title = metadata.get("title")
+        artist = get_artist_name(metadata.get("artist-credit"))
 
-    print(
-        "\nVerifying original recording metadata...",
-        flush=True
-    )
+        if not title or not artist:
+            continue
 
-    metadata, metadata_error = retrieve_musicbrainz_metadata(
-        best_match["recording_id"]
-    )
+        album = get_album(metadata.get("releases", []))
+        length_ms = metadata.get("length")
 
-    # --------------------------------------------------------
-    # REQUIRE MUSICBRAINZ METADATA
-    # --------------------------------------------------------
+        duration_seconds = (
+            round(length_ms / 1000, 3)
+            if isinstance(length_ms, (int, float))
+            else None
+        )
 
-    if not metadata:
+        # Normalize punctuation and spacing for metadata comparison.
+        normalize = lambda value: "".join(
+            char.casefold() for char in value if char.isalnum()
+        )
+
+        key = (normalize(title), normalize(artist))
+
+        metadata_candidates.append({
+            "key": key,
+            "title": title,
+            "artist": artist,
+            "album": album,
+            "duration_seconds": duration_seconds,
+            "recording_id": candidate["recording_id"],
+            "score": candidate["score"],
+            "duration_difference": (
+                abs(duration_seconds - audio_duration)
+                if duration_seconds is not None
+                else None
+            )
+        })
+
+    if not metadata_candidates:
 
         return make_result(
             audio_file,
             identified=False,
-            match_score=0,
+            match_score=highest_score,
             acoustid_match_found=True,
             identification_status="metadata_unavailable",
             error=(
-                "The original recording could not be verified "
-                "because MusicBrainz metadata is unavailable. "
-                + str(metadata_error)
+                "No candidate returned usable MusicBrainz metadata. "
+                + str(last_metadata_error or "Metadata unavailable.")
             )
         )
 
-    title = metadata.get("title")
+    # Group candidates that agree on title and artist.
+    groups = {}
 
-    artist = get_artist_name(
-        metadata.get("artist-credit")
+    for candidate in metadata_candidates:
+        groups.setdefault(candidate["key"], []).append(candidate)
+
+    def group_duration_difference(group):
+        differences = [
+            item["duration_difference"]
+            for item in group
+            if item["duration_difference"] is not None
+        ]
+        return min(differences) if differences else None
+
+    ranked_groups = sorted(
+        groups.values(),
+        key=lambda group: (
+            len(group),
+            group_duration_difference(group) is not None,
+            -(group_duration_difference(group) or 0),
+            max(item["score"] for item in group)
+        ),
+        reverse=True
     )
 
-    album = get_album(
-        metadata.get("releases", [])
-    )
+    best_group = ranked_groups[0]
 
-    length_ms = metadata.get("length")
+    # Keep ambiguity when the available evidence is still effectively tied.
+    if len(ranked_groups) > 1:
 
-    duration_seconds = None
+        second_group = ranked_groups[1]
+        best_duration_diff = group_duration_difference(best_group)
+        second_duration_diff = group_duration_difference(second_group)
 
-    if isinstance(length_ms, (int, float)):
-
-        duration_seconds = round(
-            length_ms / 1000,
-            3
+        duration_is_tied = (
+            best_duration_diff is None
+            or second_duration_diff is None
+            or abs(best_duration_diff - second_duration_diff) <= 5.0
         )
 
-    # Require at least title and artist.
-    if not title or not artist:
-
-        return make_result(
-            audio_file,
-            identified=False,
-            match_score=0,
-            acoustid_match_found=True,
-            metadata_retrieved=True,
-            metadata_source="MusicBrainz",
-            identification_status="incomplete_metadata",
-            error=(
-                "The recording metadata is incomplete. "
-                "The original song cannot be verified."
+        if (
+            len(best_group) == len(second_group)
+            and abs(
+                max(item["score"] for item in best_group)
+                - max(item["score"] for item in second_group)
+            ) <= TIE_TOLERANCE
+            and duration_is_tied
+        ):
+            return make_result(
+                audio_file,
+                identified=False,
+                match_score=highest_score,
+                acoustid_match_found=True,
+                metadata_retrieved=True,
+                metadata_source="MusicBrainz",
+                ambiguous=True,
+                identification_status="needs_review",
+                error="Multiple songs have equally strong metadata support."
             )
-        )
 
-    # --------------------------------------------------------
-    # SUCCESSFUL METADATA MATCH
-    # --------------------------------------------------------
+    # Select the highest-scoring recording within the consensus group.
+    best_match = max(best_group, key=lambda item: item["score"])
 
     print(
-        "\nORIGINAL RECORDING METADATA RETRIEVED",
+        f"\\nIDENTIFIED: {best_match['title']} - {best_match['artist']}",
         flush=True
     )
 
     return make_result(
         audio_file,
         identified=True,
-        artist=artist,
-        title=title,
-        album=album,
+        artist=best_match["artist"],
+        title=best_match["title"],
+        album=best_match["album"],
         recording_id=best_match["recording_id"],
         match_score=best_match["score"],
-        duration_seconds=duration_seconds,
+        duration_seconds=best_match["duration_seconds"],
         metadata_retrieved=True,
-        metadata_source="MusicBrainz + AcoustID",
+        metadata_source="MusicBrainz + AcoustID consensus",
         acoustid_match_found=True,
         ambiguous=False,
         identification_status="identified",

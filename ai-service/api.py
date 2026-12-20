@@ -837,7 +837,7 @@ def get_pipeline_job_status(job_id: str):
 
 @app.get("/api/jobs/{job_id}/karaoke")
 def get_pipeline_job_karaoke(job_id: str):
-    """Return hybrid karaoke for a completed upload."""
+    """Return hybrid karaoke and song metadata for a completed upload."""
 
     status_data = read_job_status(job_id)
 
@@ -866,6 +866,8 @@ def get_pipeline_job_karaoke(job_id: str):
         )
 
     output_dir = PIPELINE_JOBS_DIR / pipeline_job_id
+
+    # Load karaoke data.
     karaoke_file = output_dir / "hybrid_karaoke.json"
 
     data = load_json_file(
@@ -873,12 +875,23 @@ def get_pipeline_job_karaoke(job_id: str):
         "Processed hybrid karaoke data",
     )
 
+    # Load song identification metadata.
+    metadata_file = output_dir / "song_identification.json"
+
+    metadata = {}
+
+    if metadata_file.exists():
+        metadata = load_json_file(
+            metadata_file,
+            "Song identification metadata",
+        )
+
     return {
         "success": True,
         "job_id": job_id,
         "data": data,
+        "metadata": metadata,
     }
-
 
 # ============================================================
 # PLAY AUDIO FOR A SPECIFIC UPLOAD

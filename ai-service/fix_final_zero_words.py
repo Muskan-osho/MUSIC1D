@@ -139,7 +139,7 @@ for line in data["lines"]:
 # ------------------------------------------------------------
 
 data["refinement_version"] = "V3.1-final-zero-fix"
-data["production_ready"] = len(invalid) == 0
+data["production_ready"] = False
 
 
 # ------------------------------------------------------------

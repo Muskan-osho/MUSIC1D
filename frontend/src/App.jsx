@@ -5,6 +5,7 @@ const API_URL = "http://127.0.0.1:8000";
 
 function App() {
   const audioRef = useRef(null);
+  const uploadInputRef = useRef(null);
   const lyricsContainerRef = useRef(null);
 
   const [lines, setLines] = useState([]);
@@ -18,17 +19,148 @@ function App() {
   const [error, setError] = useState("");
 
   const [isPlaying, setIsPlaying] = useState(false);
+  const [audioSrc, setAudioSrc] = useState(`${API_URL}/api/audio`);
+  const [uploading, setUploading] = useState(false);
+  const [uploadStatus, setUploadStatus] = useState("");
+
+  // DYNAMIC SONG METADATA
+  const [songMetadata, setSongMetadata] = useState({
+    title: "Tere Bina",
+    artist: "A. R. Rahman",
+    album: "Guru",
+  });
+
+  // ============================================================
+  // UPLOAD AND PROCESS AUDIO
+  // ============================================================
+
+  async function handleUpload(event) {
+    const file = event.target.files?.[0];
+    if (!file) return;
+
+    setUploading(true);
+    setUploadStatus("Uploading audio...");
+
+    try {
+      const formData = new FormData();
+      formData.append("file", file);
+
+      const uploadResponse = await fetch(`${API_URL}/api/jobs`, {
+        method: "POST",
+        body: formData,
+      });
+
+      const uploadResult = await uploadResponse.json();
+
+      if (!uploadResponse.ok) {
+        throw new Error(uploadResult.detail || "Upload failed.");
+      }
+
+      const jobId = uploadResult.job_id;
+      let jobStatus = null;
+
+      for (let attempt = 0; attempt < 240; attempt++) {
+        setUploadStatus("Processing audio...");
+
+        await new Promise(resolve => setTimeout(resolve, 3000));
+
+        const statusResponse = await fetch(`${API_URL}/api/jobs/${jobId}`);
+        jobStatus = await statusResponse.json();
+
+        if (!statusResponse.ok) {
+          throw new Error(jobStatus.detail || "Could not check job status.");
+        }
+
+        if (jobStatus.status === "failed") {
+          throw new Error(jobStatus.message || "Audio processing failed.");
+        }
+
+        if (jobStatus.status === "completed") break;
+      }
+
+      if (jobStatus?.status !== "completed") {
+        throw new Error("Processing timed out. Check the job status.");
+      }
+
+      setUploadStatus("Loading synchronized lyrics...");
+
+      const karaokeResponse = await fetch(
+        `${API_URL}/api/jobs/${jobId}/karaoke`
+      );
+
+      const karaokeResult = await karaokeResponse.json();
+
+      if (!karaokeResponse.ok) {
+        throw new Error(karaokeResult.detail || "Could not load karaoke.");
+      }
+
+      const data = karaokeResult.data;
+      const metadata = karaokeResult.metadata || {};
+
+      // UPDATE SONG INFORMATION
+      const identified = metadata.identified === true;
+
+      setSongMetadata({
+        title: identified
+          ? metadata.title || file.name.replace(/\.[^/.]+$/, "")
+          : file.name.replace(/\.[^/.]+$/, ""),
+        artist: identified
+          ? metadata.artist || "Unknown artist"
+          : "Unknown artist",
+        album: identified
+          ? metadata.album || ""
+          : "",
+      });
+
+      // NORMALIZE LYRICS
+      const normalizedLines = (data.lines || []).map((line, lineIndex) => ({
+        ...line,
+        lineIndex,
+        line_number: line.line_number || lineIndex + 1,
+        start: Number(line.start),
+        end: Number(line.end),
+        words: (line.words || []).map((word, wordIndex) => ({
+          ...word,
+          wordIndex,
+          start: Number(word.start),
+          end: Number(word.end),
+        })),
+      }));
+
+      setLines(normalizedLines);
+      setDuration(Number(data.duration_seconds || 0));
+      setCurrentTime(0);
+      setCurrentLineIndex(-1);
+      setCurrentWordIndex(-1);
+
+      setAudioSrc(`${API_URL}/api/jobs/${jobId}/audio`);
+      setIsPlaying(false);
+
+      setUploadStatus(
+        jobStatus.production_ready === false
+          ? "Ready to play - timing quality needs review."
+          : "Processing complete. Ready to play."
+      );
+
+    } catch (err) {
+      console.error("Audio upload error:", err);
+      setUploadStatus(`Error: ${err.message}`);
+    } finally {
+      setUploading(false);
+      event.target.value = "";
+    }
+  }
 
   // ============================================================
   // LANGUAGE
   // false = Hindi
-  // true  = Roman / English letters
+  // true = Roman / English letters
   // ============================================================
 
   const [isEnglish, setIsEnglish] = useState(false);
 
   // ============================================================
-  // GET DISPLAYED LYRIC TEXT (Roman)
+  // GET DISPLAYED LYRIC TEXT
   // ============================================================
 
   function getDisplayedText(line) {
@@ -38,17 +170,15 @@ function App() {
       return line.text || "";
     }
 
-    // 1. Prefer backend pre-calculated roman_text if available
     if (line.roman_text) {
       return line.roman_text;
     }
 
-    // 2. Absolute fallback if missing
     return line.text || "";
   }
 
   // ============================================================
-  // LOAD KARAOKE DATA
+  // LOAD INITIAL KARAOKE DATA
   // ============================================================
 
   useEffect(() => {
@@ -57,14 +187,10 @@ function App() {
         setLoading(true);
         setError("");
 
-        const response = await fetch(
-          `${API_URL}/api/karaoke`
-        );
+        const response = await fetch(`${API_URL}/api/karaoke`);
 
         if (!response.ok) {
-          throw new Error(
-            `Karaoke API returned ${response.status}`
-          );
+          throw new Error(`Karaoke API returned ${response.status}`);
         }
 
         const data = await response.json();
@@ -83,8 +209,7 @@ function App() {
             return {
               ...line,
               lineIndex,
-              line_number:
-                line.line_number || lineIndex + 1,
+              line_number: line.line_number || lineIndex + 1,
               start: Number(line.start),
               end: Number(line.end),
               words,
@@ -97,11 +222,9 @@ function App() {
         if (data.duration) {
           setDuration(Number(data.duration));
         }
+
       } catch (err) {
-        console.error(
-          "Karaoke loading error:",
-          err
-        );
+        console.error("Karaoke loading error:", err);
 
         setError(
           "Unable to connect to Music1D AI service. Make sure FastAPI is running."
@@ -130,7 +253,7 @@ function App() {
     }
 
     const lineIndex = lines.findIndex(
-      (line) =>
+      line =>
         safeTime >= Number(line.start) &&
         safeTime < Number(line.end)
     );
@@ -144,10 +267,8 @@ function App() {
 
     const activeLine = lines[lineIndex];
 
-    const wordIndex = (
-      activeLine.words || []
-    ).findIndex(
-      (word) =>
+    const wordIndex = (activeLine.words || []).findIndex(
+      word =>
         safeTime >= Number(word.start) &&
         safeTime < Number(word.end)
     );
@@ -167,17 +288,12 @@ function App() {
     }
 
     const handleTimeUpdate = () => {
-      updateLyricPosition(
-        audio.currentTime
-      );
+      updateLyricPosition(audio.currentTime);
     };
 
     const handleLoadedMetadata = () => {
       setDuration(audio.duration || 0);
-
-      updateLyricPosition(
-        audio.currentTime
-      );
+      updateLyricPosition(audio.currentTime);
     };
 
     const handleDurationChange = () => {
@@ -186,155 +302,58 @@ function App() {
 
     const handlePlay = () => {
       setIsPlaying(true);
-
-      updateLyricPosition(
-        audio.currentTime
-      );
+      updateLyricPosition(audio.currentTime);
     };
 
     const handlePlaying = () => {
       setIsPlaying(true);
-
-      updateLyricPosition(
-        audio.currentTime
-      );
+      updateLyricPosition(audio.currentTime);
     };
 
     const handlePause = () => {
       setIsPlaying(false);
-
-      updateLyricPosition(
-        audio.currentTime
-      );
+      updateLyricPosition(audio.currentTime);
     };
 
     const handleSeeking = () => {
-      updateLyricPosition(
-        audio.currentTime
-      );
+      updateLyricPosition(audio.currentTime);
     };
 
     const handleSeeked = () => {
-      updateLyricPosition(
-        audio.currentTime
-      );
+      updateLyricPosition(audio.currentTime);
     };
 
     const handleEnded = () => {
       setIsPlaying(false);
-
-      updateLyricPosition(
-        audio.currentTime
-      );
+      updateLyricPosition(audio.currentTime);
     };
 
-    const handleError = (event) => {
-      console.error(
-        "Audio error:",
-        event
-      );
+    const handleError = event => {
+      console.error("Audio error:", event);
     };
 
-    audio.addEventListener(
-      "timeupdate",
-      handleTimeUpdate
-    );
-
-    audio.addEventListener(
-      "loadedmetadata",
-      handleLoadedMetadata
-    );
-
-    audio.addEventListener(
-      "durationchange",
-      handleDurationChange
-    );
-
-    audio.addEventListener(
-      "play",
-      handlePlay
-    );
-
-    audio.addEventListener(
-      "playing",
-      handlePlaying
-    );
-
-    audio.addEventListener(
-      "pause",
-      handlePause
-    );
-
-    audio.addEventListener(
-      "seeking",
-      handleSeeking
-    );
-
-    audio.addEventListener(
-      "seeked",
-      handleSeeked
-    );
-
-    audio.addEventListener(
-      "ended",
-      handleEnded
-    );
-
-    audio.addEventListener(
-      "error",
-      handleError
-    );
+    audio.addEventListener("timeupdate", handleTimeUpdate);
+    audio.addEventListener("loadedmetadata", handleLoadedMetadata);
+    audio.addEventListener("durationchange", handleDurationChange);
+    audio.addEventListener("play", handlePlay);
+    audio.addEventListener("playing", handlePlaying);
+    audio.addEventListener("pause", handlePause);
+    audio.addEventListener("seeking", handleSeeking);
+    audio.addEventListener("seeked", handleSeeked);
+    audio.addEventListener("ended", handleEnded);
+    audio.addEventListener("error", handleError);
 
     return () => {
-      audio.removeEventListener(
-        "timeupdate",
-        handleTimeUpdate
-      );
-
-      audio.removeEventListener(
-        "loadedmetadata",
-        handleLoadedMetadata
-      );
-
-      audio.removeEventListener(
-        "durationchange",
-        handleDurationChange
-      );
-
-      audio.removeEventListener(
-        "play",
-        handlePlay
-      );
-
-      audio.removeEventListener(
-        "playing",
-        handlePlaying
-      );
-
-      audio.removeEventListener(
-        "pause",
-        handlePause
-      );
-
-      audio.removeEventListener(
-        "seeking",
-        handleSeeking
-      );
-
-      audio.removeEventListener(
-        "seeked",
-        handleSeeked
-      );
-
-      audio.removeEventListener(
-        "ended",
-        handleEnded
-      );
-
-      audio.removeEventListener(
-        "error",
-        handleError
-      );
+      audio.removeEventListener("timeupdate", handleTimeUpdate);
+      audio.removeEventListener("loadedmetadata", handleLoadedMetadata);
+      audio.removeEventListener("durationchange", handleDurationChange);
+      audio.removeEventListener("play", handlePlay);
+      audio.removeEventListener("playing", handlePlaying);
+      audio.removeEventListener("pause", handlePause);
+      audio.removeEventListener("seeking", handleSeeking);
+      audio.removeEventListener("seeked", handleSeeked);
+      audio.removeEventListener("ended", handleEnded);
+      audio.removeEventListener("error", handleError);
     };
   }, [lines]);
 
@@ -355,9 +374,7 @@ function App() {
         `[data-line-index="${currentLineIndex}"]`
       );
 
-    if (!activeLine) {
-      return;
-    }
+    if (!activeLine) return;
 
     activeLine.scrollIntoView({
       behavior: "smooth",
@@ -370,18 +387,10 @@ function App() {
   // ============================================================
 
   function formatTime(seconds) {
-    const safeSeconds = Math.max(
-      0,
-      Number(seconds) || 0
-    );
+    const safeSeconds = Math.max(0, Number(seconds) || 0);
 
-    const minutes = Math.floor(
-      safeSeconds / 60
-    );
-
-    const secs = Math.floor(
-      safeSeconds % 60
-    );
+    const minutes = Math.floor(safeSeconds / 60);
+    const secs = Math.floor(safeSeconds % 60);
 
     return (
       String(minutes).padStart(2, "0") +
@@ -397,9 +406,7 @@ function App() {
   async function togglePlay() {
     const audio = audioRef.current;
 
-    if (!audio) {
-      return;
-    }
+    if (!audio) return;
 
     try {
       if (audio.paused) {
@@ -408,10 +415,7 @@ function App() {
         audio.pause();
       }
     } catch (err) {
-      console.error(
-        "Play error:",
-        err
-      );
+      console.error("Play error:", err);
     }
   }
 
@@ -422,9 +426,7 @@ function App() {
   function seekTo(time) {
     const audio = audioRef.current;
 
-    if (!audio) {
-      return;
-    }
+    if (!audio) return;
 
     const safeDuration =
       Number(audio.duration) ||
@@ -433,14 +435,10 @@ function App() {
 
     const safeTime = Math.max(
       0,
-      Math.min(
-        Number(time) || 0,
-        safeDuration
-      )
+      Math.min(Number(time) || 0, safeDuration)
     );
 
     audio.currentTime = safeTime;
-
     updateLyricPosition(safeTime);
   }
 
@@ -451,13 +449,9 @@ function App() {
   function skip(seconds) {
     const audio = audioRef.current;
 
-    if (!audio) {
-      return;
-    }
+    if (!audio) return;
 
-    seekTo(
-      Number(audio.currentTime) + seconds
-    );
+    seekTo(Number(audio.currentTime) + seconds);
   }
 
   // ============================================================
@@ -465,11 +459,7 @@ function App() {
   // ============================================================
 
   function handleProgressChange(event) {
-    const value = Number(
-      event.target.value
-    );
-
-    seekTo(value);
+    seekTo(Number(event.target.value));
   }
 
   // ============================================================
@@ -488,12 +478,8 @@ function App() {
     return (
       <div className="app">
         <div className="loading-screen">
-          <div className="loading-title">
-            Music1D
-          </div>
-          <div className="loading-text">
-            Loading lyrics...
-          </div>
+          <div className="loading-title">Music1D</div>
+          <div className="loading-text">Loading lyrics...</div>
         </div>
       </div>
     );
@@ -507,13 +493,9 @@ function App() {
     return (
       <div className="app">
         <div className="error-screen">
-          <h1>
-            Music1D AI Service
-          </h1>
+          <h1>Music1D AI Service</h1>
           <p>{error}</p>
-          <p className="error-url">
-            {API_URL}
-          </p>
+          <p className="error-url">{API_URL}</p>
         </div>
       </div>
     );
@@ -529,34 +511,69 @@ function App() {
       {/* HEADER */}
       <header className="app-header">
         <div className="brand">
-          <div className="brand-icon">
-            🎵
-          </div>
+          <div className="brand-icon">🎵</div>
           <div>
-            <h1>
-              Music1D
-            </h1>
-            <p>
-              AI Music Learning
-            </p>
+            <h1>Music1D</h1>
+            <p>AI Music Learning</p>
           </div>
+        </div>
+
+        <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: "10px" }}>
+          <input
+            ref={uploadInputRef}
+            type="file"
+            accept="audio/*"
+            onChange={handleUpload}
+            style={{ display: "none" }}
+          />
+
+          <button
+            type="button"
+            onClick={() => uploadInputRef.current?.click()}
+            disabled={uploading}
+            style={{
+              padding: "10px 16px",
+              borderRadius: "9px",
+              border: "1px solid rgba(255,255,255,0.18)",
+              background: uploading ? "#333" : "#ffffff",
+              color: uploading ? "#aaa" : "#111",
+              fontWeight: 600,
+              cursor: uploading ? "wait" : "pointer"
+            }}
+          >
+            {uploading ? "Processing..." : "Upload Song"}
+          </button>
         </div>
       </header>
 
-      {/* SONG INFORMATION */}
+      {uploadStatus && (
+        <div style={{
+          padding: "8px 28px",
+          color: uploadStatus.startsWith("Error:") ? "#ff7777" : "#aaa",
+          fontSize: "13px",
+          background: "rgba(0,0,0,0.25)"
+        }}>
+          {uploadStatus}
+        </div>
+      )}
+
+      {/* DYNAMIC SONG INFORMATION */}
       <section className="song-info">
         <div className="song-cover">
           🎧
         </div>
+
         <div className="song-details">
           <h2>
-            Tere Bina
+            {songMetadata.title}
           </h2>
+
           <p>
-            A. R. Rahman
+            {songMetadata.artist}
           </p>
+
           <span>
-            Guru
+            {songMetadata.album}
           </span>
         </div>
       </section>
@@ -565,37 +582,19 @@ function App() {
       <div className="language-switcher">
         <button
           type="button"
-          className={
-            "language-button " +
-            (!isEnglish
-              ? "active"
-              : "")
-          }
-          onClick={() =>
-            setIsEnglish(false)
-          }
+          className={"language-button " + (!isEnglish ? "active" : "")}
+          onClick={() => setIsEnglish(false)}
         >
-          <span className="language-symbol">
-            अ
-          </span>
+          <span className="language-symbol">अ</span>
           Hindi
         </button>
 
         <button
           type="button"
-          className={
-            "language-button " +
-            (isEnglish
-              ? "active"
-              : "")
-          }
-          onClick={() =>
-            setIsEnglish(true)
-          }
+          className={"language-button " + (isEnglish ? "active" : "")}
+          onClick={() => setIsEnglish(true)}
         >
-          <span className="language-symbol">
-            A
-          </span>
+          <span className="language-symbol">A</span>
           Roman
         </button>
       </div>
@@ -607,82 +606,55 @@ function App() {
       >
         <div className="lyrics-top-space" />
 
-        {lines.map(
-          (line, lineIndex) => {
-            const isCurrentLine =
-              lineIndex ===
-              currentLineIndex;
+        {lines.map((line, lineIndex) => {
+          const isCurrentLine = lineIndex === currentLineIndex;
 
-            return (
-              <div
-                key={
-                  `${lineIndex}-${line.line_number}`
-                }
-                data-line-index={
-                  lineIndex
-                }
-                className={
-                  "lyric-line " +
-                  (
-                    isCurrentLine
-                      ? "current-line"
-                      : ""
-                  )
-                }
-                onClick={() =>
-                  handleLyricClick(line)
-                }
-              >
-                {isEnglish ? (
-                  <span className="translated-line">
-                    {getDisplayedText(line)}
-                  </span>
+          return (
+            <div
+              key={`${lineIndex}-${line.line_number}`}
+              data-line-index={lineIndex}
+              className={
+                "lyric-line " +
+                (isCurrentLine ? "current-line" : "")
+              }
+              onClick={() => handleLyricClick(line)}
+            >
+              {isEnglish ? (
+                <span className="translated-line">
+                  {getDisplayedText(line)}
+                </span>
+              ) : (
+                line.words && line.words.length > 0 ? (
+                  line.words.map((word, wordIndex) => {
+                    const active =
+                      isCurrentLine &&
+                      wordIndex === currentWordIndex;
+
+                    return (
+                      <span
+                        key={`${lineIndex}-${wordIndex}`}
+                        className={
+                          "lyric-word " +
+                          (active ? "active-word" : "")
+                        }
+                      >
+                        {word.word}
+
+                        {wordIndex < line.words.length - 1
+                          ? "\u00A0"
+                          : ""}
+                      </span>
+                    );
+                  })
                 ) : (
-                  line.words && line.words.length > 0 ? (
-                    line.words.map(
-                      (
-                        word,
-                        wordIndex
-                      ) => {
-                        const active =
-                          isCurrentLine &&
-                          wordIndex ===
-                            currentWordIndex;
-
-                        return (
-                          <span
-                            key={
-                              `${lineIndex}-${wordIndex}`
-                            }
-                            className={
-                              "lyric-word " +
-                              (
-                                active
-                                  ? "active-word"
-                                  : ""
-                              )
-                            }
-                          >
-                            {word.word}
-
-                            {wordIndex <
-                              line.words.length - 1
-                              ? "\u00A0"
-                              : ""}
-                          </span>
-                        );
-                      }
-                    )
-                  ) : (
-                    <span className="translated-line">
-                      {line.text || ""}
-                    </span>
-                  )
-                )}
-              </div>
-            );
-          }
-        )}
+                  <span className="translated-line">
+                    {line.text || ""}
+                  </span>
+                )
+              )}
+            </div>
+          );
+        })}
 
         <div className="lyrics-bottom-space" />
       </main>
@@ -691,7 +663,7 @@ function App() {
       <section className="player">
         <audio
           ref={audioRef}
-          src={`${API_URL}/api/audio`}
+          src={audioSrc}
           preload="metadata"
         />
 
@@ -707,15 +679,8 @@ function App() {
             min="0"
             max={duration || 0}
             step="0.01"
-            value={
-              Math.min(
-                currentTime,
-                duration || currentTime
-              )
-            }
-            onChange={
-              handleProgressChange
-            }
+            value={Math.min(currentTime, duration || currentTime)}
+            onChange={handleProgressChange}
           />
 
           <span className="time">
@@ -727,44 +692,28 @@ function App() {
         <div className="player-controls">
           <button
             className="control-button"
-            onClick={() =>
-              skip(-10)
-            }
+            onClick={() => skip(-10)}
             title="Back 10 seconds"
           >
             ↶
-            <span>
-              10
-            </span>
+            <span>10</span>
           </button>
 
           <button
             className="play-button"
-            onClick={
-              togglePlay
-            }
-            aria-label={
-              isPlaying
-                ? "Pause"
-                : "Play"
-            }
+            onClick={togglePlay}
+            aria-label={isPlaying ? "Pause" : "Play"}
           >
-            {isPlaying
-              ? "❚❚"
-              : "▶"}
+            {isPlaying ? "❚❚" : "▶"}
           </button>
 
           <button
             className="control-button"
-            onClick={() =>
-              skip(10)
-            }
+            onClick={() => skip(10)}
             title="Forward 10 seconds"
           >
             ↷
-            <span>
-              10
-            </span>
+            <span>10</span>
           </button>
         </div>
       </section>
